@@ -74,7 +74,7 @@ Cuándo una familia de funciones es densa y cuándo es relativamente compacta en
 
 - El teorema de Dini sobre la convergencia uniforme
 - Álgebras y subálgebras de C(K)
-- El teorema de Stone-Weierstrass, versión real y versión compleja (el caso de los polinomios con Bernstein está en Topología)
+- El teorema de Stone-Weierstrass, versión real y versión compleja (el caso de los polinomios en [a, b], con la demostración de Bernstein, está en Sucesiones y series)
 - Polinomios trigonométricos densos en las funciones periódicas continuas
 - Equicontinuidad
 - El teorema de Arzelà-Ascoli, demostrado

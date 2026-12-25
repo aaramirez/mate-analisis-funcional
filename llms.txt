@@ -9,3 +9,26 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-analisis-funcional/temario.md)
+
+## Parte 1 · Espacios normados y operadores
+
+- [01. Espacios de Banach](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.md)
+- [02. Operadores acotados](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.md)
+- [03. Funciones continuas](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.md)
+
+## Parte 2 · Los grandes principios
+
+- [04. Hahn-Banach](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.md)
+- [05. Baire y Banach-Steinhaus](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.md)
+- [06. Aplicación abierta](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.md)
+
+## Parte 3 · Dualidad, bases y topologías débiles
+
+- [07. El espacio dual](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.md)
+- [08. Bases de Schauder](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.md)
+- [09. Topologías débiles](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.md)
+
+## Parte 4 · Espacios de Hilbert
+
+- [10. Espacios de Hilbert](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.md)
+- [11. Operadores en Hilbert](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.md)
