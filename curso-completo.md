@@ -331,7 +331,7 @@ En $\mathbb R^n$ hay tres normas que ya conoces: $\|x\|_1=\sum|x_i|$, $\|x\|_2=\
 
 **Demostración · [Proposición 1.2](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-distancia).** $d(x,y)=0$ si y solo si $x=y$ por (N1); $d(y,x)=\|(-1)(x-y)\|=d(x,y)$ por (N2); y $d(x,z)=\|(x-y)+(y-z)\|\le d(x,y)+d(y,z)$ por (N3). Las dos propiedades extra son evidentes porque $(x+z)-(y+z)=x-y$ y $\lambda x-\lambda y=\lambda(x-y)$.
 
-Al revés, sea $d$ una métrica con las dos propiedades y $\|x\|:=d(x,0)$. (N1) es la de $d$. (N2): $d(\lambda x,0)=|\lambda|d(x,0)$. (N3): trasladando por $y$, $\|x+y\|=d(x+y,0)\le d(x+y,y)+d(y,0)=d(x,0)+d(y,0)$. Por la invariancia, $d(x,y)=d(x-y,0)=\|x-y\|$. $\blacksquare$
+Al revés, sea $d$ una métrica con las dos propiedades y $\|x\|:=d(x,0)$. (N1) es la de $d$. (N2): $d(\lambda x,0)=|\lambda|d(x,0)$. (N3): trasladando por $y$, $\|x+y\|=d(x+y,0)\le d(x+y,y)+d(y,0)=d(x,0)+d(y,0)$. Por la invariancia, $d(x,y)=d(x-y,0)=\|x-y\|$.
 
 ∎
 
@@ -339,7 +339,7 @@ No toda métrica viene de una norma: la métrica discreta ($d=1$ si $x\ne y$) no
 
 **Proposición 1.3** (la norma y las operaciones son continuas). En un espacio normado, $\big|\|x\|-\|y\|\big|\le\|x-y\|$, así que la norma es continua. La suma $(x,y)\mapsto x+y$ y el producto por escalares $(\lambda,x)\mapsto\lambda x$ también lo son.
 
-**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-continuidad).** $\|x\|=\|(x-y)+y\|\le\|x-y\|+\|y\|$; intercambiando $x$ e $y$ queda la otra desigualdad. Para la suma, $\|(x+y)-(x_0+y_0)\|\le\|x-x_0\|+\|y-y_0\|$. Para el producto, $\|\lambda x-\lambda_0x_0\|\le|\lambda|\,\|x-x_0\|+|\lambda-\lambda_0|\,\|x_0\|$, que es chico si $x$ está cerca de $x_0$ y $\lambda$ de $\lambda_0$ (con $|\lambda|\le|\lambda_0|+1$). $\blacksquare$
+**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-continuidad).** $\|x\|=\|(x-y)+y\|\le\|x-y\|+\|y\|$; intercambiando $x$ e $y$ queda la otra desigualdad. Para la suma, $\|(x+y)-(x_0+y_0)\|\le\|x-x_0\|+\|y-y_0\|$. Para el producto, $\|\lambda x-\lambda_0x_0\|\le|\lambda|\,\|x-x_0\|+|\lambda-\lambda_0|\,\|x_0\|$, que es chico si $x$ está cerca de $x_0$ y $\lambda$ de $\lambda_0$ (con $|\lambda|\le|\lambda_0|+1$).
 
 ∎
 
@@ -355,7 +355,7 @@ Toda sucesión convergente es de Cauchy: $\|x_n-x_m\|\le\|x_n-x\|+\|x-x_m\|$. La
 
 **Lema 1.5** (una subsucesión que converge). Si $(x_n)$ es de Cauchy y una subsucesión $(x_{n_k})$ converge a $x$, entonces $x_n\to x$.
 
-**Demostración · [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion).** Dado $\varepsilon>0$, sea $N$ con $\|x_n-x_m\|<\varepsilon/2$ si $n,m\ge N$, y sea $k$ con $n_k\ge N$ y $\|x_{n_k}-x\|<\varepsilon/2$. Para $n\ge N$, $\|x_n-x\|\le\|x_n-x_{n_k}\|+\|x_{n_k}-x\|<\varepsilon$. $\blacksquare$
+**Demostración · [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion).** Dado $\varepsilon>0$, sea $N$ con $\|x_n-x_m\|<\varepsilon/2$ si $n,m\ge N$, y sea $k$ con $n_k\ge N$ y $\|x_{n_k}-x\|<\varepsilon/2$. Para $n\ge N$, $\|x_n-x\|\le\|x_n-x_{n_k}\|+\|x_{n_k}-x\|<\varepsilon$.
 
 ∎
 
@@ -387,7 +387,7 @@ Hay dos reglas de lectura. Un subespacio de un Banach es de Banach exactamente c
 
 **Proposición 1.8** (subespacio completo y subespacio cerrado). Sea $Y$ un subespacio de un espacio normado $X$. (a) Si $X$ es de Banach e $Y$ es cerrado, $Y$ es de Banach. (b) Si $Y$ es completo (con la norma de $X$), $Y$ es cerrado en $X$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado).** (a) Una sucesión de Cauchy en $Y$ lo es en $X$, converge a un $x\in X$, y $x\in Y$ por ser $Y$ cerrado. (b) Si $y_n\in Y$ y $y_n\to x\in X$, $(y_n)$ es de Cauchy, converge a algún $y\in Y$ por completitud de $Y$, y por la unicidad del límite $x=y\in Y$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado).** (a) Una sucesión de Cauchy en $Y$ lo es en $X$, converge a un $x\in X$, y $x\in Y$ por ser $Y$ cerrado. (b) Si $y_n\in Y$ y $y_n\to x\in X$, $(y_n)$ es de Cauchy, converge a algún $y\in Y$ por completitud de $Y$, y por la unicidad del límite $x=y\in Y$.
 
 ∎
 
@@ -417,7 +417,7 @@ $$
 
 con todas las inclusiones estrictas. En $[0,1]$, con la medida de Lebesgue, la cadena de $L^p$ va al revés.
 
-**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-inclusiones).** Si $x\ne0$, $y=x/\|x\|_p$ cumple $\|y\|_p=1$, así que $|y_k|\le1$ y $|y_k|^q\le|y_k|^p$; sumando, $\|y\|_q^q\le1$, es decir $\|x\|_q\le\|x\|_p$. Cada $|x_k|\le\|x\|_q$, de donde $\|x\|_\infty\le\|x\|_q$. Si $x\in\ell^q$, $|x_k|^q\to0$ (término de una serie convergente), luego $x\in c_0$; $c_0\subset c\subset\ell^\infty$ porque una sucesión convergente está acotada. Estrictas: para $p<q$, $x_n=n^{-2/(p+q)}$ está en $\ell^q$ (porque $2q/(p+q)>1$) y no en $\ell^p$ (porque $2p/(p+q)<1$), por el criterio $\sum n^{-s}<\infty\iff s>1$ de la nota de abajo; $(1/n^2)\in\ell^1\setminus c_{00}$; $(1/\ln(n+1))$ está en $c_0$ y en ningún $\ell^p$; $(1,1,1,\dots)\in c\setminus c_0$ y $((-1)^n)\in\ell^\infty\setminus c$. $\blacksquare$
+**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-inclusiones).** Si $x\ne0$, $y=x/\|x\|_p$ cumple $\|y\|_p=1$, así que $|y_k|\le1$ y $|y_k|^q\le|y_k|^p$; sumando, $\|y\|_q^q\le1$, es decir $\|x\|_q\le\|x\|_p$. Cada $|x_k|\le\|x\|_q$, de donde $\|x\|_\infty\le\|x\|_q$. Si $x\in\ell^q$, $|x_k|^q\to0$ (término de una serie convergente), luego $x\in c_0$; $c_0\subset c\subset\ell^\infty$ porque una sucesión convergente está acotada. Estrictas: para $p<q$, $x_n=n^{-2/(p+q)}$ está en $\ell^q$ (porque $2q/(p+q)>1$) y no en $\ell^p$ (porque $2p/(p+q)<1$), por el criterio $\sum n^{-s}<\infty\iff s>1$ de la nota de abajo; $(1/n^2)\in\ell^1\setminus c_{00}$; $(1/\ln(n+1))$ está en $c_0$ y en ningún $\ell^p$; $(1,1,1,\dots)\in c\setminus c_0$ y $((-1)^n)\in\ell^\infty\setminus c$.
 
 ∎
 
@@ -509,7 +509,7 @@ La forma de la bola cuenta qué espacio es. Un **punto extremo** (*extreme point
 
 (b) Si $\|x\|_\infty=1$ y algún $|x_i|<1$, $x$ es el punto medio de $x\pm te_i$ para $t$ pequeño, ambos en la bola. Un vértice $v$ con $v_i=\pm1$ en todas las coordenadas es extremo: $v_i=\frac12(u_i+w_i)$ con $|u_i|,|w_i|\le1$ fuerza $u_i=w_i=v_i$.
 
-(c) Sean $\|x\|_p=\|y\|_p=1$ con $x\ne y$. Como $t\mapsto|t|^p$ es estrictamente convexa en $\mathbb K$ para $p>1$, $\big|\frac{x_i+y_i}2\big|^p<\frac12(|x_i|^p+|y_i|^p)$ en toda coordenada con $x_i\ne y_i$ (hay alguna) y $\le$ en las demás. Sumando, $\|\frac{x+y}2\|_p^p<1$. Entonces un punto $z$ con $\|z\|_p=1$ no es el punto medio de dos puntos distintos de la bola: si lo fuera con alguno de norma menor que $1$, la desigualdad triangular daría $\|z\|_p<1$; y si los dos tuvieran norma $1$, acabamos de ver que $\|z\|_p<1$. $\blacksquare$
+(c) Sean $\|x\|_p=\|y\|_p=1$ con $x\ne y$. Como $t\mapsto|t|^p$ es estrictamente convexa en $\mathbb K$ para $p>1$, $\big|\frac{x_i+y_i}2\big|^p<\frac12(|x_i|^p+|y_i|^p)$ en toda coordenada con $x_i\ne y_i$ (hay alguna) y $\le$ en las demás. Sumando, $\|\frac{x+y}2\|_p^p<1$. Entonces un punto $z$ con $\|z\|_p=1$ no es el punto medio de dos puntos distintos de la bola: si lo fuera con alguno de norma menor que $1$, la desigualdad triangular daría $\|z\|_p<1$; y si los dos tuvieran norma $1$, acabamos de ver que $\|z\|_p<1$.
 
 ∎
 
@@ -533,7 +533,7 @@ La completitud de la lista es el otro hecho que se necesita. Para no repetir pru
 
 *$c_0$ es cerrado en $c$.* Con las mismas $x^{(n)}\in c_0$ y $\|x^{(n)}-x\|_\infty\to0$: para cada $n$, $\limsup_k|x_k|\le\|x-x^{(n)}\|_\infty+\limsup_k|x^{(n)}_k|=\|x-x^{(n)}\|_\infty$, que tiende a $0$ con $n$; luego $x_k\to0$.
 
-*$C(K)$ es cerrado en $B(K)$.* Una función continua en un compacto está acotada, y un límite uniforme de continuas es continuo (argumento de $\varepsilon/3$ del [cap. 10 de Topología](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html), donde también está la completitud de $C[a,b]$). $\blacksquare$
+*$C(K)$ es cerrado en $B(K)$.* Una función continua en un compacto está acotada, y un límite uniforme de continuas es continuo (argumento de $\varepsilon/3$ del [cap. 10 de Topología](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html), donde también está la completitud de $C[a,b]$).
 
 ∎
 
@@ -549,7 +549,7 @@ $$
 
 con igualdad si y solo si $a^p=b^q$.
 
-**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-young).** Si $a=0$ o $b=0$ es trivial. Si no, el logaritmo es estrictamente cóncavo, y con los pesos $\frac1p$ y $\frac1q$ (que suman $1$): $\log\!\big(\frac1pa^p+\frac1qb^q\big)\ge\frac1p\log a^p+\frac1q\log b^q=\log a+\log b=\log(ab)$. La igualdad en una función estrictamente cóncava ocurre solo si los dos puntos coinciden: $a^p=b^q$. $\blacksquare$
+**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-young).** Si $a=0$ o $b=0$ es trivial. Si no, el logaritmo es estrictamente cóncavo, y con los pesos $\frac1p$ y $\frac1q$ (que suman $1$): $\log\!\big(\frac1pa^p+\frac1qb^q\big)\ge\frac1p\log a^p+\frac1q\log b^q=\log a+\log b=\log(ab)$. La igualdad en una función estrictamente cóncava ocurre solo si los dos puntos coinciden: $a^p=b^q$.
 
 ∎
 
@@ -561,7 +561,7 @@ $$
 
 Si $1<p<\infty$ y ninguno es cero, hay igualdad si y solo si $|x_k|^p/\|x\|_p^p=|y_k|^q/\|y\|_q^q$ para todo $k$. Con $p=q=2$ es la desigualdad de **Cauchy-Schwarz** (*Cauchy-Schwarz inequality*).
 
-**Demostración · [Teorema 1.15](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-holder).** Para $p=1$: $\sum|x_ky_k|\le\sup_k|y_k|\sum|x_k|$ (y simétricamente para $p=\infty$). Sea $1<p<\infty$ y sean $x,y$ no nulos (si no, es trivial). Con $a_k=|x_k|/\|x\|_p$ y $b_k=|y_k|/\|y\|_q$, la desigualdad de Young da $a_kb_k\le a_k^p/p+b_k^q/q$ para cada $k$. Sumando, $\sum a_kb_k\le\frac1p\sum a_k^p+\frac1q\sum b_k^q=\frac1p+\frac1q=1$, y multiplicar por $\|x\|_p\|y\|_q$ es [(1.4)](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#eq:af01-holder). La igualdad exige igualdad en cada término de Young, es decir $a_k^p=b_k^q$. $\blacksquare$
+**Demostración · [Teorema 1.15](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-holder).** Para $p=1$: $\sum|x_ky_k|\le\sup_k|y_k|\sum|x_k|$ (y simétricamente para $p=\infty$). Sea $1<p<\infty$ y sean $x,y$ no nulos (si no, es trivial). Con $a_k=|x_k|/\|x\|_p$ y $b_k=|y_k|/\|y\|_q$, la desigualdad de Young da $a_kb_k\le a_k^p/p+b_k^q/q$ para cada $k$. Sumando, $\sum a_kb_k\le\frac1p\sum a_k^p+\frac1q\sum b_k^q=\frac1p+\frac1q=1$, y multiplicar por $\|x\|_p\|y\|_q$ es [(1.4)](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#eq:af01-holder). La igualdad exige igualdad en cada término de Young, es decir $a_k^p=b_k^q$.
 
 ∎
 
@@ -573,7 +573,7 @@ $$
 \sum_{k\le N}s_k^p\le\sum_{k\le N}|x_k|\,s_k^{p-1}+\sum_{k\le N}|y_k|\,s_k^{p-1}\le\big(\|x\|_p+\|y\|_p\big)\Big(\sum_{k\le N}s_k^{p}\Big)^{1/q},\tag{1.5}
 $$
 
-donde cada sumando usa Hölder con los exponentes $p$ y $q$ (y $\sum s_k^{(p-1)q}=\sum s_k^p$). Si la suma es $>0$, se divide por $(\sum_{k\le N}s_k^p)^{1/q}$ y queda $(\sum_{k\le N}s_k^p)^{1/p}\le\|x\|_p+\|y\|_p$. Como la cota no depende de $N$, la serie $\sum s_k^p$ converge y se pasa al límite. $\blacksquare$
+donde cada sumando usa Hölder con los exponentes $p$ y $q$ (y $\sum s_k^{(p-1)q}=\sum s_k^p$). Si la suma es $>0$, se divide por $(\sum_{k\le N}s_k^p)^{1/q}$ y queda $(\sum_{k\le N}s_k^p)^{1/p}\le\|x\|_p+\|y\|_p$. Como la cota no depende de $N$, la serie $\sum s_k^p$ converge y se pasa al límite.
 
 ∎
 
@@ -593,7 +593,7 @@ Con Minkowski en la mano, la completitud de $\ell^p$ sigue el mismo guion que la
 
 **Teorema 1.19** (ℓᵖ es de Banach). Para $1\le p<\infty$, $\ell^p$ es un espacio de Banach.
 
-**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-lp-banach).** Sea $(x^{(n)})$ de Cauchy en $\ell^p$ y $\varepsilon>0$: hay $N$ con $\|x^{(n)}-x^{(m)}\|_p<\varepsilon$ si $n,m\ge N$. Para cada coordenada $k$, $|x^{(n)}_k-x^{(m)}_k|\le\|x^{(n)}-x^{(m)}\|_p$: $(x^{(n)}_k)_n$ es de Cauchy en $\mathbb K$ y converge a un $x_k$. Sea $x=(x_k)$. Para todo $K$ y $n,m\ge N$, $\sum_{k\le K}|x^{(n)}_k-x^{(m)}_k|^p<\varepsilon^p$; como es una suma **finita**, se puede hacer $m\to\infty$ término a término: $\sum_{k\le K}|x^{(n)}_k-x_k|^p\le\varepsilon^p$. La cota no depende de $K$; con $K\to\infty$, $x^{(n)}-x\in\ell^p$ y $\|x^{(n)}-x\|_p\le\varepsilon$ para $n\ge N$. Entonces $x=x^{(N)}-(x^{(N)}-x)\in\ell^p$ (Minkowski) y $x^{(n)}\to x$ en $\ell^p$. $\blacksquare$
+**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-lp-banach).** Sea $(x^{(n)})$ de Cauchy en $\ell^p$ y $\varepsilon>0$: hay $N$ con $\|x^{(n)}-x^{(m)}\|_p<\varepsilon$ si $n,m\ge N$. Para cada coordenada $k$, $|x^{(n)}_k-x^{(m)}_k|\le\|x^{(n)}-x^{(m)}\|_p$: $(x^{(n)}_k)_n$ es de Cauchy en $\mathbb K$ y converge a un $x_k$. Sea $x=(x_k)$. Para todo $K$ y $n,m\ge N$, $\sum_{k\le K}|x^{(n)}_k-x^{(m)}_k|^p<\varepsilon^p$; como es una suma **finita**, se puede hacer $m\to\infty$ término a término: $\sum_{k\le K}|x^{(n)}_k-x_k|^p\le\varepsilon^p$. La cota no depende de $K$; con $K\to\infty$, $x^{(n)}-x\in\ell^p$ y $\|x^{(n)}-x\|_p\le\varepsilon$ para $n\ge N$. Entonces $x=x^{(N)}-(x^{(N)}-x)\in\ell^p$ (Minkowski) y $x^{(n)}\to x$ en $\ell^p$.
 
 ∎
 
@@ -609,7 +609,7 @@ Una **serie** $\sum x_k$ en un normado converge si lo hacen sus sumas parciales 
 
 **Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series).** (⇒) Sea $\sum\|x_k\|<\infty$. Para $N<M$, $\|S_M-S_N\|=\big\|\sum_{N<k\le M}x_k\big\|\le\sum_{N<k\le M}\|x_k\|$, que es chico para $N$ grande porque es un trozo de la cola de una serie convergente. Entonces $(S_N)$ es de Cauchy y converge por completitud.
 
-(⇐) Sea $(x_n)$ de Cauchy. Elige $n_1<n_2<\cdots$ tales que $\|x_m-x_n\|<2^{-k}$ si $m,n\ge n_k$. Sean $y_1=x_{n_1}$ y $y_k=x_{n_k}-x_{n_{k-1}}$ para $k\ge2$. Como $n_k,n_{k-1}\ge n_{k-1}$, $\|y_k\|<2^{-(k-1)}$, y $\sum\|y_k\|\le\|x_{n_1}\|+\sum_{k\ge2}2^{-(k-1)}<\infty$. Por hipótesis $\sum y_k$ converge; sus sumas parciales son $y_1+\dots+y_k=x_{n_k}$ (se telescopan), así que $x_{n_k}\to x$ para algún $x$. Por el [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion), toda la sucesión $x_n\to x$. $\blacksquare$
+(⇐) Sea $(x_n)$ de Cauchy. Elige $n_1<n_2<\cdots$ tales que $\|x_m-x_n\|<2^{-k}$ si $m,n\ge n_k$. Sean $y_1=x_{n_1}$ y $y_k=x_{n_k}-x_{n_{k-1}}$ para $k\ge2$. Como $n_k,n_{k-1}\ge n_{k-1}$, $\|y_k\|<2^{-(k-1)}$, y $\sum\|y_k\|\le\|x_{n_1}\|+\sum_{k\ge2}2^{-(k-1)}<\infty$. Por hipótesis $\sum y_k$ converge; sus sumas parciales son $y_1+\dots+y_k=x_{n_k}$ (se telescopan), así que $x_{n_k}\to x$ para algún $x$. Por el [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion), toda la sucesión $x_n\to x$.
 
 ∎
 
@@ -639,7 +639,7 @@ $$
 
 **Demostración · [Teorema 1.21](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cociente).** *Es una norma.* (N2): para $\lambda\ne0$, $\inf_m\|\lambda x+m\|=\inf_m|\lambda|\,\|x+m/\lambda\|=|\lambda|\,\|x+M\|$, y $\lambda=0$ es trivial. (N3): dados $\varepsilon>0$ y $m_1,m_2\in M$ con $\|x+m_1\|<\|x+M\|+\varepsilon$ y $\|y+m_2\|<\|y+M\|+\varepsilon$, $\|(x+y)+M\|\le\|x+y+m_1+m_2\|<\|x+M\|+\|y+M\|+2\varepsilon$. (N1): si $\|x+M\|=0$, hay $m_n\in M$ con $\|x+m_n\|\to0$, o sea $-m_n\to x$; como $M$ es cerrado, $x\in M$ y $x+M=M=0$ en el cociente. Aquí se usa que $M$ sea cerrado.
 
-*Es completo.* Sea $\sum(x_n+M)$ absolutamente convergente, $\sum\|x_n+M\|<\infty$. Elige $m_n\in M$ con $\|x_n+m_n\|<\|x_n+M\|+2^{-n}$. Entonces $\sum\|x_n+m_n\|<\infty$, y por el [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series) la serie $\sum(x_n+m_n)$ converge en $X$ a un $s$. La aplicación $\pi(y)=y+M$ cumple $\|\pi(y)\|\le\|y\|$ y es lineal, así que $\big\|\sum_{n\le N}(x_n+M)-(s+M)\big\|=\|\pi(\sum_{n\le N}(x_n+m_n)-s)\|\le\|\sum_{n\le N}(x_n+m_n)-s\|\to0$. La serie del cociente converge a $s+M$, y el criterio da que $X/M$ es de Banach. $\blacksquare$
+*Es completo.* Sea $\sum(x_n+M)$ absolutamente convergente, $\sum\|x_n+M\|<\infty$. Elige $m_n\in M$ con $\|x_n+m_n\|<\|x_n+M\|+2^{-n}$. Entonces $\sum\|x_n+m_n\|<\infty$, y por el [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series) la serie $\sum(x_n+m_n)$ converge en $X$ a un $s$. La aplicación $\pi(y)=y+M$ cumple $\|\pi(y)\|\le\|y\|$ y es lineal, así que $\big\|\sum_{n\le N}(x_n+M)-(s+M)\big\|=\|\pi(\sum_{n\le N}(x_n+m_n)-s)\|\le\|\sum_{n\le N}(x_n+m_n)-s\|\to0$. La serie del cociente converge a $s+M$, y el criterio da que $X/M$ es de Banach.
 
 ∎
 
@@ -657,7 +657,7 @@ La segunda construcción es la suma directa. En $X\times Y$ (la suma coordenada 
 
 **Teorema 1.24** (los polinomios no son completos con el supremo). $(\mathcal P[0,1],\|\cdot\|_\infty)$ no es un espacio de Banach.
 
-**Demostración · [Teorema 1.24](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-polinomios).** Sean $p_N(x)=\sum_{k\le N}x^k/k!$. Para $N<M$, $\|p_M-p_N\|_\infty\le\sum_{N<k\le M}1/k!$ (porque $|x^k|\le1$ en $[0,1]$), que tiende a $0$: la sucesión es de Cauchy en $\mathcal P[0,1]$; es decir, la serie $\sum x^k/k!$ es absolutamente convergente. Converge en $C[0,1]$, que es de Banach, a una función $f$; veamos que $f=e^x$: por el desarrollo de Taylor con resto de Lagrange, $|e^x-p_N(x)|\le e^{\xi}x^{N+1}/(N+1)!\le e/(N+1)!\to0$ en $[0,1]$. Si $p_N\to q$ en $\mathcal P[0,1]$, también $p_N\to q$ en $C[0,1]$ y por la unicidad del límite $q=e^x$. Pero un polinomio de grado $d$ tiene derivada de orden $d+1$ igual a cero y la de $e^x$ no se anula nunca: $e^x$ no es un polinomio. La sucesión de Cauchy $(p_N)$ no tiene límite en $\mathcal P[0,1]$. $\blacksquare$
+**Demostración · [Teorema 1.24](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-polinomios).** Sean $p_N(x)=\sum_{k\le N}x^k/k!$. Para $N<M$, $\|p_M-p_N\|_\infty\le\sum_{N<k\le M}1/k!$ (porque $|x^k|\le1$ en $[0,1]$), que tiende a $0$: la sucesión es de Cauchy en $\mathcal P[0,1]$; es decir, la serie $\sum x^k/k!$ es absolutamente convergente. Converge en $C[0,1]$, que es de Banach, a una función $f$; veamos que $f=e^x$: por el desarrollo de Taylor con resto de Lagrange, $|e^x-p_N(x)|\le e^{\xi}x^{N+1}/(N+1)!\le e/(N+1)!\to0$ en $[0,1]$. Si $p_N\to q$ en $\mathcal P[0,1]$, también $p_N\to q$ en $C[0,1]$ y por la unicidad del límite $q=e^x$. Pero un polinomio de grado $d$ tiene derivada de orden $d+1$ igual a cero y la de $e^x$ no se anula nunca: $e^x$ no es un polinomio. La sucesión de Cauchy $(p_N)$ no tiene límite en $\mathcal P[0,1]$.
 
 ∎
 
@@ -667,7 +667,7 @@ El mismo patrón explica a $c_{00}$.
 
 **Proposición 1.25** (c₀₀: denso en unos, no en otros, y nunca completo). $c_{00}$ es denso en $\ell^p$ ($1\le p<\infty$) y en $c_0$, no es denso en $c$ ni en $\ell^\infty$, y con la norma del supremo no es completo: su completación es $c_0$.
 
-**Demostración · [Proposición 1.25](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-c00).** Sea $P_Nx=(x_1,\dots,x_N,0,0,\dots)\in c_{00}$. Si $x\in\ell^p$, $\|x-P_Nx\|_p^p=\sum_{k>N}|x_k|^p\to0$. Si $x\in c_0$ y $\varepsilon>0$, $|x_k|<\varepsilon$ para $k>N$ grande, y $\|x-P_Nx\|_\infty\le\varepsilon$. En cambio, para $y\in c_{00}$ la sucesión $(1,1,\dots)$ cumple $\|(1,1,\dots)-y\|_\infty\ge1$ (donde $y_k=0$, la diferencia es $1$): la constante $1$ no está en la clausura de $c_{00}$ aunque esté en $c$ y en $\ell^\infty$. Como $c_{00}\subset c_0$ es denso y $c_0$ es de Banach, $c_{00}$ no es completo si $c_{00}\ne c_0$ (un completo es cerrado, [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado)); y $(1/k)_k\in c_0\setminus c_{00}$. Concretamente, $x^{(n)}=(1,\tfrac12,\dots,\tfrac1n,0,\dots)$ es de Cauchy ($\|x^{(n)}-x^{(m)}\|_\infty=\frac1{n+1}$ para $n<m$) y su único límite posible es $(1/k)$. $\blacksquare$
+**Demostración · [Proposición 1.25](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-c00).** Sea $P_Nx=(x_1,\dots,x_N,0,0,\dots)\in c_{00}$. Si $x\in\ell^p$, $\|x-P_Nx\|_p^p=\sum_{k>N}|x_k|^p\to0$. Si $x\in c_0$ y $\varepsilon>0$, $|x_k|<\varepsilon$ para $k>N$ grande, y $\|x-P_Nx\|_\infty\le\varepsilon$. En cambio, para $y\in c_{00}$ la sucesión $(1,1,\dots)$ cumple $\|(1,1,\dots)-y\|_\infty\ge1$ (donde $y_k=0$, la diferencia es $1$): la constante $1$ no está en la clausura de $c_{00}$ aunque esté en $c$ y en $\ell^\infty$. Como $c_{00}\subset c_0$ es denso y $c_0$ es de Banach, $c_{00}$ no es completo si $c_{00}\ne c_0$ (un completo es cerrado, [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado)); y $(1/k)_k\in c_0\setminus c_{00}$. Concretamente, $x^{(n)}=(1,\tfrac12,\dots,\tfrac1n,0,\dots)$ es de Cauchy ($\|x^{(n)}-x^{(m)}\|_\infty=\frac1{n+1}$ para $n<m$) y su único límite posible es $(1/k)$.
 
 ∎
 
@@ -840,7 +840,7 @@ La demostración es un ciclo: se prueba (a)⇒(c)⇒(b)⇒(d)⇒(f)⇒(a), y des
 
 (f)⇒(a). Dado $\varepsilon$, se toma $\delta=\varepsilon/(M+1)$.
 
-(d)⇔(e). Si vale (d), $T(B_X)$ está en la bola de radio $M$. Si vale (e), hay $K$ con $\|Tu\|\le K$ para $\|u\|\le1$; para $x\ne0$, $u=x/\|x\|$ está en $B_X$ y $\|Tx\|=\|x\|\,\|Tu\|\le K\|x\|$. $\blacksquare$
+(d)⇔(e). Si vale (d), $T(B_X)$ está en la bola de radio $M$. Si vale (e), hay $K$ con $\|Tu\|\le K$ para $\|u\|\le1$; para $x\ne0$, $u=x/\|x\|$ está en $B_X$ y $\|Tx\|=\|x\|\,\|Tu\|\le K\|x\|$.
 
 ∎
 
@@ -868,7 +868,7 @@ $$
 
 En particular $\|Tx\|\le\|T\|\,\|x\|$ para todo $x$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-formulas).** Para $x\ne0$, $\|Tx\|/\|x\|=\|T(x/\|x\|)\|$ y $x/\|x\|$ tiene norma 1: así el tercer supremo es igual al segundo. El primero es mayor o igual que el segundo (la esfera está en la bola) y no es mayor: si $0<\|x\|\le1$, $\|Tx\|\le\|Tx\|/\|x\|$. Para el último, $M$ sirve si y solo si $M\ge\|Tx\|/\|x\|$ para todo $x\ne0$, es decir, si y solo si $M\ge\sup\|Tx\|/\|x\|$; el menor $M$ es ese supremo, y se alcanza porque la desigualdad no es estricta. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-formulas).** Para $x\ne0$, $\|Tx\|/\|x\|=\|T(x/\|x\|)\|$ y $x/\|x\|$ tiene norma 1: así el tercer supremo es igual al segundo. El primero es mayor o igual que el segundo (la esfera está en la bola) y no es mayor: si $0<\|x\|\le1$, $\|Tx\|\le\|Tx\|/\|x\|$. Para el último, $M$ sirve si y solo si $M\ge\|Tx\|/\|x\|$ para todo $x\ne0$, es decir, si y solo si $M\ge\sup\|Tx\|/\|x\|$; el menor $M$ es ese supremo, y se alcanza porque la desigualdad no es estricta.
 
 ∎
 
@@ -876,7 +876,7 @@ Con el tercer supremo, «$\|T\|$ es lo máximo que $T$ estira un vector». Para 
 
 **Teorema 2.6** (L(X, Y) es un espacio normado). La [(2.2)](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#eq:af02-normaop) es una norma en $L(X,Y)$. Además, si $S\in L(Y,Z)$ y $T\in L(X,Y)$, entonces $ST\in L(X,Z)$ y $\|ST\|\le\|S\|\,\|T\|$.
 
-**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-norma-es-norma).** Si $\|T\|=0$, $\|Tx\|\le0$ para todo $x$: $T=0$. Para escalares, $\|\alpha T\|=\sup\|\alpha Tx\|=|\alpha|\,\|T\|$. Para la suma, $\|(S+T)x\|\le\|Sx\|+\|Tx\|\le(\|S\|+\|T\|)\|x\|$, y la mejor constante es $\|S+T\|$. Para la composición, $\|STx\|\le\|S\|\,\|Tx\|\le\|S\|\,\|T\|\,\|x\|$. $\blacksquare$
+**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-norma-es-norma).** Si $\|T\|=0$, $\|Tx\|\le0$ para todo $x$: $T=0$. Para escalares, $\|\alpha T\|=\sup\|\alpha Tx\|=|\alpha|\,\|T\|$. Para la suma, $\|(S+T)x\|\le\|Sx\|+\|Tx\|\le(\|S\|+\|T\|)\|x\|$, y la mejor constante es $\|S+T\|$. Para la composición, $\|STx\|\le\|S\|\,\|Tx\|\le\|S\|\,\|T\|\,\|x\|$.
 
 ∎
 
@@ -896,7 +896,7 @@ El ejemplo con el que se estudian todas las ideas del capítulo es una matriz. U
 
 *Norma $\infty$.* $\|Ax\|_\infty=\max_i\bigl|\sum_ja_{ij}x_j\bigr|\le\max_i\sum_j|a_{ij}|\,\|x\|_\infty$. Si $i^*$ es la fila de mayor suma, el vector con $x_j=\operatorname{signo}(a_{i^*j})$ tiene norma 1 y da $(Ax)_{i^*}=\sum_j|a_{i^*j}|$.
 
-*Norma 2.* $\|Ax\|_2^2=x^{\!\top}A^{\!\top}\!Ax$, y $A^{\!\top}\!A$ es simétrica semidefinida positiva. Por el teorema espectral en dimensión finita ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), $x^{\!\top}A^{\!\top}\!Ax\le\lambda_{\max}\|x\|_2^2$, con igualdad en un vector propio del mayor valor propio. Los valores singulares están en el [cap. 12 del mismo curso](https://aaramirez.github.io/mate-algebra-lineal-avanzada/12-valores-singulares.html). $\blacksquare$
+*Norma 2.* $\|Ax\|_2^2=x^{\!\top}A^{\!\top}\!Ax$, y $A^{\!\top}\!A$ es simétrica semidefinida positiva. Por el teorema espectral en dimensión finita ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), $x^{\!\top}A^{\!\top}\!Ax\le\lambda_{\max}\|x\|_2^2$, con igualdad en un vector propio del mayor valor propio. Los valores singulares están en el [cap. 12 del mismo curso](https://aaramirez.github.io/mate-algebra-lineal-avanzada/12-valores-singulares.html).
 
 ∎
 
@@ -936,7 +936,7 @@ La idea: una sucesión de Cauchy de operadores es de Cauchy en cada punto, la co
 
 *$T$ es acotada.* Una sucesión de Cauchy está acotada: $\|T_n\|\le C$ para todo $n$ ($\bigl|\|T_n\|-\|T_N\|\bigr|\le\|T_n-T_N\|<1$ a partir de un $N$). Entonces $\|Tx\|=\lim\|T_nx\|\le C\|x\|$.
 
-*$T_n\to T$ en norma.* Dado $\varepsilon>0$, sea $N$ con $\|T_n-T_m\|<\varepsilon$ si $n,m\ge N$. Para $\|x\|\le1$ y $n\ge N$, $\|T_nx-T_mx\|<\varepsilon$ para todo $m\ge N$, y al hacer $m\to\infty$ queda $\|T_nx-Tx\|\le\varepsilon$. Tomando el supremo en $x$, $\|T_n-T\|\le\varepsilon$ para $n\ge N$. $\blacksquare$
+*$T_n\to T$ en norma.* Dado $\varepsilon>0$, sea $N$ con $\|T_n-T_m\|<\varepsilon$ si $n,m\ge N$. Para $\|x\|\le1$ y $n\ge N$, $\|T_nx-T_mx\|<\varepsilon$ para todo $m\ge N$, y al hacer $m\to\infty$ queda $\|T_nx-Tx\|\le\varepsilon$. Tomando el supremo en $x$, $\|T_n-T\|\le\varepsilon$ para $n\ge N$.
 
 ∎
 
@@ -954,7 +954,7 @@ Todos los ejemplos de esta sección siguen el procedimiento de la figura anterio
 
 **Proposición 2.12** (los desplazamientos). En $\ell^p$, $1\le p\le\infty$: $\|Sx\|_p=\|x\|_p$ (es una **isometría**, *isometry*), $\|Tx\|_p\le\|x\|_p$ y $\|S\|=\|T\|=1$. Además $TS=I$, pero $ST\ne I$: $ST(x)=(0,x_2,x_3,\dots)$. $S$ es inyectivo y no sobreyectivo; $T$ es sobreyectivo y no inyectivo.
 
-**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-desplazamientos).** $Sx$ tiene los mismos términos que $x$ más un cero: misma norma $\ell^p$. $Tx$ pierde el término $x_1$: $\|Tx\|_p\le\|x\|_p$. Con $x=e_2$ se ve que $\|T\|\ge\|Te_2\|=\|e_1\|=1$, y $\|S\|\ge1$ por ser isometría. Las demás afirmaciones son cálculo directo: $T(Sx)=x$; $T(e_1)=0$; $e_1\notin\operatorname{im}S$ porque todo $Sx$ tiene primera coordenada $0$. $\blacksquare$
+**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-desplazamientos).** $Sx$ tiene los mismos términos que $x$ más un cero: misma norma $\ell^p$. $Tx$ pierde el término $x_1$: $\|Tx\|_p\le\|x\|_p$. Con $x=e_2$ se ve que $\|T\|\ge\|Te_2\|=\|e_1\|=1$, y $\|S\|\ge1$ por ser isometría. Las demás afirmaciones son cálculo directo: $T(Sx)=x$; $T(e_1)=0$; $e_1\notin\operatorname{im}S$ porque todo $Sx$ tiene primera coordenada $0$.
 
 ∎
 
@@ -966,7 +966,7 @@ El desplazamiento da el primer ejemplo de algo que en dimensión finita no pasa:
 
 **Proposición 2.14** (norma de la multiplicación). Si $g\in C[0,1]$, $M_g$ es acotada en $(C[0,1],\|\cdot\|_\infty)$ y $\|M_g\|=\|g\|_\infty$. En particular $\|M_x\|=1$ para $g(x)=x$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-multiplicacion).** $\|gf\|_\infty\le\|g\|_\infty\|f\|_\infty$ da $\|M_g\|\le\|g\|_\infty$. Con $f\equiv1$, $\|M_g1\|_\infty=\|g\|_\infty$ y $\|1\|_\infty=1$: igualdad. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-multiplicacion).** $\|gf\|_\infty\le\|g\|_\infty\|f\|_\infty$ da $\|M_g\|\le\|g\|_\infty$. Con $f\equiv1$, $\|M_g1\|_\infty=\|g\|_\infty$ y $\|1\|_\infty=1$: igualdad.
 
 ∎
 
@@ -976,7 +976,7 @@ Este operador, con $g(x)=x$, es muy educativo: $M_x$ no tiene valores propios (s
 
 **Proposición 2.16** (norma de la diagonal). $\|D_\lambda\|=\sup_n|\lambda_n|$. Para $\lambda_n=1/n$, $\|D_\lambda\|=1$, y se alcanza en $e_1$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-diagonal).** $\|D_\lambda x\|_2^2=\sum|\lambda_n|^2|x_n|^2\le(\sup|\lambda_n|)^2\|x\|_2^2$. Por otro lado $\|D_\lambda e_n\|=|\lambda_n|$ con $\|e_n\|=1$, así que $\|D_\lambda\|\ge|\lambda_n|$ para todo $n$. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-diagonal).** $\|D_\lambda x\|_2^2=\sum|\lambda_n|^2|x_n|^2\le(\sup|\lambda_n|)^2\|x\|_2^2$. Por otro lado $\|D_\lambda e_n\|=|\lambda_n|$ con $\|e_n\|=1$, así que $\|D_\lambda\|\ge|\lambda_n|$ para todo $n$.
 
 ∎
 
@@ -998,7 +998,7 @@ $$
 
 *Cota superior.* $|Kf(x)|\le\int|k(x,y)||f(y)|\,dy\le\Phi(x)\|f\|_\infty$, de modo que $\|K\|\le\max\Phi$.
 
-*Cota inferior.* Sea $x_0$ donde $\Phi$ alcanza el máximo $B$, y $\delta>0$. Sea $h(y)=\dfrac{\overline{k(x_0,y)}}{|k(x_0,y)|+\delta}$ (si $\mathbb K=\mathbb R$, la conjugación no hace nada): es continua y $|h|<1$, luego $\|h\|_\infty\le1$. Como $\dfrac{|k|^2}{|k|+\delta}\ge|k|-\delta$ (equivale a $|k|^2\ge|k|^2-\delta^2$), se tiene $(Kh)(x_0)=\int\dfrac{|k(x_0,y)|^2}{|k(x_0,y)|+\delta}\,dy\ge B-\delta$. Entonces $\|K\|\ge B-\delta$ para todo $\delta>0$. $\blacksquare$
+*Cota inferior.* Sea $x_0$ donde $\Phi$ alcanza el máximo $B$, y $\delta>0$. Sea $h(y)=\dfrac{\overline{k(x_0,y)}}{|k(x_0,y)|+\delta}$ (si $\mathbb K=\mathbb R$, la conjugación no hace nada): es continua y $|h|<1$, luego $\|h\|_\infty\le1$. Como $\dfrac{|k|^2}{|k|+\delta}\ge|k|-\delta$ (equivale a $|k|^2\ge|k|^2-\delta^2$), se tiene $(Kh)(x_0)=\int\dfrac{|k(x_0,y)|^2}{|k(x_0,y)|+\delta}\,dy\ge B-\delta$. Entonces $\|K\|\ge B-\delta$ para todo $\delta>0$.
 
 ∎
 
@@ -1022,7 +1022,7 @@ Queda la derivada, que es el operador que más aparece en las ecuaciones diferen
 
 **Proposición 2.22** (la derivada no es acotada). La derivada $D$ no es acotada con la norma del supremo: (a) en $C^1[0,\pi]$, $f_n(x)=\operatorname{sen}(nx)/n$ cumple $\|f_n\|_\infty=1/n$ y $\|Df_n\|_\infty=\|\cos(nx)\|_\infty=1$, de modo que $\|Df_n\|/\|f_n\|=n$; (b) en $\mathcal P[0,1]$, $\|x^n\|_\infty=1$ y $\|D(x^n)\|_\infty=n$. Más precisamente, si $D_n$ es la restricción de $D$ a los polinomios de grado $\le n$ en $[0,1]$, $\|D_n\|=2n^2$.
 
-**Demostración · [Proposición 2.22](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-derivada).** (a) y (b) son los cálculos escritos. Para la última afirmación, la cota $\|p'\|_\infty\le2n^2\|p\|_\infty$ es la **desigualdad de Markov** (*Markov brothers' inequality*), que no se demuestra aquí (véase «Para saber más»): lo que se demuestra a continuación es $\|D_n\|\ge2n^2$, y la desigualdad contraria es el teorema de Markov. La igualdad se alcanza en $p(x)=T_n(2x-1)$, donde $T_n(\cos\theta)=\cos n\theta$ es el polinomio de Chebyshev. Se tiene $\|p\|_\infty=1$, y como $T_n'(\cos\theta)=n\operatorname{sen}(n\theta)/\operatorname{sen}\theta\to n^2$ cuando $\theta\to0$, resulta $p'(1)=2T_n'(1)=2n^2$. $\blacksquare$
+**Demostración · [Proposición 2.22](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-derivada).** (a) y (b) son los cálculos escritos. Para la última afirmación, la cota $\|p'\|_\infty\le2n^2\|p\|_\infty$ es la **desigualdad de Markov** (*Markov brothers' inequality*), que no se demuestra aquí (véase «Para saber más»): lo que se demuestra a continuación es $\|D_n\|\ge2n^2$, y la desigualdad contraria es el teorema de Markov. La igualdad se alcanza en $p(x)=T_n(2x-1)$, donde $T_n(\cos\theta)=\cos n\theta$ es el polinomio de Chebyshev. Se tiene $\|p\|_\infty=1$, y como $T_n'(\cos\theta)=n\operatorname{sen}(n\theta)/\operatorname{sen}\theta\to n^2$ cuando $\theta\to0$, resulta $p'(1)=2T_n'(1)=2n^2$.
 
 ∎
 
@@ -1036,7 +1036,7 @@ Queda la derivada, que es el operador que más aparece en las ecuaciones diferen
 >
 > Se usa en la página: https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#02-lab-3
 
-Hay que mirar bien la lección. La derivada no es acotada **de $(C^1,\|\cdot\|_\infty)$ en $(C,\|\cdot\|_\infty)$**, pero con la norma $\|f\|_{C^1}=\|f\|_\infty+\|f'\|_\infty$ en el dominio, $\|Df\|_\infty\le\|f\|_{C^1}$ y $D$ es acotada de norma $1$. Esa es la idea de fondo de los espacios de Sobolev (los de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)): se agranda la norma del dominio para que la derivada sea acotada. En el [cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html) aparece el otro lado: $D$ con dominio $C^1[0,\pi]$ tiene gráfico cerrado en $C[0,\pi]\times C[0,\pi]$ y sin embargo no es acotada, porque el dominio no es completo con la norma del supremo.
+Hay que mirar bien la lección. La derivada no es acotada **de $(C^1,\|\cdot\|_\infty)$ en $(C,\|\cdot\|_\infty)$**, pero con la norma $\|f\|_{C^1}=\|f\|_\infty+\|f'\|_\infty$ en el dominio, $\|Df\|_\infty\le\|f\|_{C^1}$ y $D$ es acotada de norma $1$. Esa es la idea de fondo de los espacios de Sobolev (los de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/13-transformadas-integrales.html)): se agranda la norma del dominio para que la derivada sea acotada. En el [cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html) aparece el otro lado: $D$ con dominio $C^1[0,\pi]$ tiene gráfico cerrado en $C[0,\pi]\times C[0,\pi]$ y sin embargo no es acotada, porque el dominio no es completo con la norma del supremo.
 
 ### Práctica (en la terminal): La norma de la derivada en los polinomios de grado n
 
@@ -1122,7 +1122,7 @@ $$
 
 **Teorema 2.24** (caracterización de los isomorfismos). Una lineal biyectiva $T:X\to Y$ es un homeomorfismo si y solo si existen $0<m\le M$ con $m\|x\|\le\|Tx\|\le M\|x\|$ para todo $x$. Dos normas son equivalentes si y solo si la identidad entre los dos espacios normados es un homeomorfismo.
 
-**Demostración · [Teorema 2.24](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-equivalencia).** Si $T$ y $T^{-1}$ son continuas, por el [Teorema 2.2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-continuidad) hay $M$ con $\|Tx\|\le M\|x\|$ y $C$ con $\|x\|=\|T^{-1}Tx\|\le C\|Tx\|$: sirve $m=1/C$. Al revés, la cota superior da $T$ acotada y la inferior, $\|T^{-1}y\|\le\frac1m\|y\|$, da $T^{-1}$ acotada. La segunda afirmación es el caso $T=I$. $\blacksquare$
+**Demostración · [Teorema 2.24](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-equivalencia).** Si $T$ y $T^{-1}$ son continuas, por el [Teorema 2.2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-continuidad) hay $M$ con $\|Tx\|\le M\|x\|$ y $C$ con $\|x\|=\|T^{-1}Tx\|\le C\|Tx\|$: sirve $m=1/C$. Al revés, la cota superior da $T$ acotada y la inferior, $\|T^{-1}y\|\le\frac1m\|y\|$, da $T^{-1}$ acotada. La segunda afirmación es el caso $T=I$.
 
 ∎
 
@@ -1146,13 +1146,13 @@ $$
 
 *Cota superior.* $\|x\|\le\sum|x_i|\,\|e_i\|\le M\|x\|_1$, con $M=\max_i\|e_i\|$.
 
-*Cota inferior.* De la cota superior, $\bigl|\|x\|-\|y\|\bigr|\le\|x-y\|\le M\|x-y\|_1$: la función $x\mapsto\|x\|$ es continua para $\|\cdot\|_1$. La esfera $S=\{x:\|x\|_1=1\}$ es cerrada y acotada en $\mathbb K^n$, luego compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)), y la función continua $\|\cdot\|$ alcanza en ella un mínimo $m$. Como $0\notin S$ y $\|\cdot\|$ es norma, $m>0$. Para $x\ne0$, $x/\|x\|_1\in S$, así que $\|x\|\ge m\|x\|_1$. $\blacksquare$
+*Cota inferior.* De la cota superior, $\bigl|\|x\|-\|y\|\bigr|\le\|x-y\|\le M\|x-y\|_1$: la función $x\mapsto\|x\|$ es continua para $\|\cdot\|_1$. La esfera $S=\{x:\|x\|_1=1\}$ es cerrada y acotada en $\mathbb K^n$, luego compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)), y la función continua $\|\cdot\|$ alcanza en ella un mínimo $m$. Como $0\notin S$ y $\|\cdot\|$ es norma, $m>0$. Para $x\ne0$, $x/\|x\|_1\in S$, así que $\|x\|\ge m\|x\|_1$.
 
 ∎
 
 **Corolario 2.27** (consecuencias de la dimensión finita). (a) Toda lineal $T:X\to Y$ con $\dim X<\infty$ es continua, para cualquier norma de $Y$. (b) Todo espacio normado de dimensión finita es de Banach. (c) Todo subespacio de dimensión finita de un normado cualquiera es cerrado.
 
-**Demostración · [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias).** (a) Con la norma $\|\cdot\|_1$ de la demostración anterior, $\|Tx\|\le\sum|x_i|\,\|Te_i\|\le\max_i\|Te_i\|\,\|x\|_1$, y $\|\cdot\|_1$ es equivalente a la norma dada. (b) $\mathbb K^n$ con $\|\cdot\|_1$ es completo (una sucesión de Cauchy lo es coordenada a coordenada, y $\mathbb K$ es completo), y la completitud pasa por equivalencia. (c) Un subespacio $Y$ de dimensión finita es completo por (b); un subconjunto completo de un espacio métrico es cerrado. $\blacksquare$
+**Demostración · [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias).** (a) Con la norma $\|\cdot\|_1$ de la demostración anterior, $\|Tx\|\le\sum|x_i|\,\|Te_i\|\le\max_i\|Te_i\|\,\|x\|_1$, y $\|\cdot\|_1$ es equivalente a la norma dada. (b) $\mathbb K^n$ con $\|\cdot\|_1$ es completo (una sucesión de Cauchy lo es coordenada a coordenada, y $\mathbb K$ es completo), y la completitud pasa por equivalencia. (c) Un subespacio $Y$ de dimensión finita es completo por (b); un subconjunto completo de un espacio métrico es cerrado.
 
 ∎
 
@@ -1162,7 +1162,7 @@ Dos advertencias. La primera: «todas equivalentes» no quiere decir «da igual�
 
 **Proposición 2.29** (funcionales discontinuas en dimensión infinita). Si $X$ es un normado de dimensión infinita, existe una funcional lineal $f:X\to\mathbb K$ que no es continua.
 
-**Demostración · [Proposición 2.29](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-discontinua).** Por el lema de Zorn, $X$ tiene una **base de Hamel** (*Hamel basis*) $B$, un conjunto linealmente independiente que genera $X$ con combinaciones finitas ([Lógica y conjuntos, cap. 12](https://aaramirez.github.io/mate-logica-y-conjuntos/12-axioma-de-eleccion.html)), que es infinita. Se eligen vectores distintos $b_1,b_2,\dots$ de $B$ y se define $f(b_n)=n\|b_n\|$ y $f(b)=0$ para el resto de los elementos de $B$; la extensión lineal queda bien definida. Entonces $|f(b_n)|/\|b_n\|=n$ no está acotado y $f$ no es acotada. $\blacksquare$
+**Demostración · [Proposición 2.29](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-discontinua).** Por el lema de Zorn, $X$ tiene una **base de Hamel** (*Hamel basis*) $B$, un conjunto linealmente independiente que genera $X$ con combinaciones finitas ([Lógica y conjuntos, cap. 12](https://aaramirez.github.io/mate-logica-y-conjuntos/12-axioma-de-eleccion.html)), que es infinita. Se eligen vectores distintos $b_1,b_2,\dots$ de $B$ y se define $f(b_n)=n\|b_n\|$ y $f(b)=0$ para el resto de los elementos de $B$; la extensión lineal queda bien definida. Entonces $|f(b_n)|/\|b_n\|=n$ no está acotado y $f$ no es acotada.
 
 ∎
 
@@ -1177,7 +1177,7 @@ En $\mathbb R^n$, la bola cerrada es compacta (Heine-Borel). Es la propiedad que
 **Demostración · [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz).** Sea $z\in X\setminus Y$ y $d=d(z,Y)=\inf_{y\in Y}\|z-y\|$. Como $Y$ es cerrado, $d>0$ (si $d=0$, $z$ estaría en la clausura de $Y$). Como $d/\theta>d$, hay $y_0\in Y$ con $\|z-y_0\|\le d/\theta$. Sea $x=(z-y_0)/\|z-y_0\|$, de norma $1$. Para $y\in Y$, el vector $y_0+\|z-y_0\|\,y$ está en $Y$, luego
 
 $$
-\|x-y\|=\frac{\|z-(y_0+\|z-y_0\|\,y)\|}{\|z-y_0\|}\ge\frac d{\|z-y_0\|}\ge\theta .\qquad\blacksquare
+\|x-y\|=\frac{\|z-(y_0+\|z-y_0\|\,y)\|}{\|z-y_0\|}\ge\frac d{\|z-y_0\|}\ge\theta .
 $$
 
 ∎
@@ -1188,7 +1188,7 @@ $$
 
 **Demostración · [Teorema 2.31](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-bola-compacta).** (⇐) Si $\dim X=n$, la aplicación de coordenadas $\mathbb K^n\to X$ es un homeomorfismo con la norma $\|\cdot\|_1$ por el [Teorema 2.26](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin). $B_X$ es cerrada y acotada para esa norma (la norma de $X$ es continua y equivalente), luego compacta en $\mathbb K^n$ por Heine-Borel, y su imagen por el homeomorfismo inverso lo es en $X$.
 
-(⇒) Se supone $\dim X=\infty$ y se construye una sucesión en $B_X$ sin subsucesión convergente. Sea $x_1$ de norma $1$ y $X_1=\operatorname{span}\{x_1\}$. Dados $x_1,\dots,x_k$, el subespacio $X_k=\operatorname{span}\{x_1,\dots,x_k\}$ tiene dimensión finita: es cerrado por el [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias) y propio porque $\dim X=\infty$. Por el [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz) con $\theta=\tfrac12$ hay $x_{k+1}$ de norma $1$ con $d(x_{k+1},X_k)\ge\tfrac12$. Para $m<n$, $x_m\in X_{n-1}$ y entonces $\|x_n-x_m\|\ge\tfrac12$. Ninguna subsucesión es de Cauchy, así que ninguna converge, y $B_X$ no es secuencialmente compacta; en un espacio métrico, eso es no compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)). $\blacksquare$
+(⇒) Se supone $\dim X=\infty$ y se construye una sucesión en $B_X$ sin subsucesión convergente. Sea $x_1$ de norma $1$ y $X_1=\operatorname{span}\{x_1\}$. Dados $x_1,\dots,x_k$, el subespacio $X_k=\operatorname{span}\{x_1,\dots,x_k\}$ tiene dimensión finita: es cerrado por el [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias) y propio porque $\dim X=\infty$. Por el [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz) con $\theta=\tfrac12$ hay $x_{k+1}$ de norma $1$ con $d(x_{k+1},X_k)\ge\tfrac12$. Para $m<n$, $x_m\in X_{n-1}$ y entonces $\|x_n-x_m\|\ge\tfrac12$. Ninguna subsucesión es de Cauchy, así que ninguna converge, y $B_X$ no es secuencialmente compacta; en un espacio métrico, eso es no compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)).
 
 ∎
 
@@ -1353,7 +1353,7 @@ Recordamos que $f_n\to f$ **uniformemente** (*uniformly*) si $\|f_n-f\|_\infty\t
 
 La idea: el conjunto donde $f_n$ ya está a menos de $\varepsilon$ de $f$ es abierto, crece con $n$ y termina cubriendo $K$; la compacidad dice que un solo $n$ basta.
 
-**Demostración · [Teorema 3.2](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dini).** Sea $g_n=f_n-f\ge0$, continua, con $g_n\downarrow0$ en cada punto. Fijado $\varepsilon>0$, sea $U_n=\{x\in K:\ g_n(x)<\varepsilon\}$. Cada $U_n$ es abierto, porque $g_n$ es continua. Además $U_n\subseteq U_{n+1}$, porque $g_{n+1}\le g_n$. Y $\bigcup_nU_n=K$, porque $g_n(x)\to0$ para cada $x$. Por compacidad, finitos $U_{n_1},\dots,U_{n_r}$ cubren $K$, y como crecen, $K=U_N$ con $N=\max n_i$. Entonces, para $n\ge N$ y todo $x$, $0\le g_n(x)\le g_N(x)<\varepsilon$, o sea $\|f_n-f\|_\infty<\varepsilon$ para $n\ge N$. $\blacksquare$
+**Demostración · [Teorema 3.2](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dini).** Sea $g_n=f_n-f\ge0$, continua, con $g_n\downarrow0$ en cada punto. Fijado $\varepsilon>0$, sea $U_n=\{x\in K:\ g_n(x)<\varepsilon\}$. Cada $U_n$ es abierto, porque $g_n$ es continua. Además $U_n\subseteq U_{n+1}$, porque $g_{n+1}\le g_n$. Y $\bigcup_nU_n=K$, porque $g_n(x)\to0$ para cada $x$. Por compacidad, finitos $U_{n_1},\dots,U_{n_r}$ cubren $K$, y como crecen, $K=U_N$ con $N=\max n_i$. Entonces, para $n\ge N$ y todo $x$, $0\le g_n(x)\le g_N(x)<\varepsilon$, o sea $\|f_n-f\|_\infty<\varepsilon$ para $n\ge N$.
 
 ∎
 
@@ -1385,7 +1385,7 @@ Dentro de $C(K)$ hay una estructura más que la de espacio vectorial: se puede m
 
 **Proposición 3.5** (el cierre de una subálgebra es una subálgebra). Si $A\subseteq C(K)$ es una subálgebra, su cierre $\overline A$ también.
 
-**Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-cierre-alg).** Sean $f,g\in\overline A$ y $f_n\to f$, $g_n\to g$ con $f_n,g_n\in A$. Las sucesiones $(f_n)$ y $(g_n)$ están acotadas en norma, digamos por $R$, y $\|f_ng_n-fg\|_\infty\le\|f_n\|\,\|g_n-g\|+\|g\|\,\|f_n-f\|\to0$. Como $f_ng_n\in A$, el producto $fg$ está en $\overline A$. La suma y el producto por escalares se heredan igual. $\blacksquare$
+**Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-cierre-alg).** Sean $f,g\in\overline A$ y $f_n\to f$, $g_n\to g$ con $f_n,g_n\in A$. Las sucesiones $(f_n)$ y $(g_n)$ están acotadas en norma, digamos por $R$, y $\|f_ng_n-fg\|_\infty\le\|f_n\|\,\|g_n-g\|+\|g\|\,\|f_n-f\|\to0$. Como $f_ng_n\in A$, el producto $fg$ está en $\overline A$. La suma y el producto por escalares se heredan igual.
 
 ∎
 
@@ -1399,7 +1399,7 @@ $$
 \sqrt s-q_{n+1}(s)=\bigl(\sqrt s-q_n(s)\bigr)\Bigl(1-\tfrac{\sqrt s+q_n(s)}2\Bigr)\ge0,\tag{3.1}
 $$
 
-porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt s+q_n\le2$). Así $q_{n+1}\le\sqrt s$; y $q_{n+1}-q_n=\tfrac12(s-q_n^2)\ge0$ porque $q_n\le\sqrt s$. Entonces $(q_n(s))$ crece y está acotada por $\sqrt s$: tiene un límite $q(s)$, que cumple $q=q+\tfrac12(s-q^2)$, es decir $q^2=s$ y $q=\sqrt s$. Las $q_n$ son continuas, crecen y su límite $\sqrt s$ es continuo en el compacto $[0,1]$: por Dini la convergencia es uniforme. Por inducción cada $q_n$ es un polinomio en $s$ y $q_n(0)=0$. $\blacksquare$
+porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt s+q_n\le2$). Así $q_{n+1}\le\sqrt s$; y $q_{n+1}-q_n=\tfrac12(s-q_n^2)\ge0$ porque $q_n\le\sqrt s$. Entonces $(q_n(s))$ crece y está acotada por $\sqrt s$: tiene un límite $q(s)$, que cumple $q=q+\tfrac12(s-q^2)$, es decir $q^2=s$ y $q=\sqrt s$. Las $q_n$ son continuas, crecen y su límite $\sqrt s$ es continuo en el compacto $[0,1]$: por Dini la convergencia es uniforme. Por inducción cada $q_n$ es un polinomio en $s$ y $q_n(0)=0$.
 
 ∎
 
@@ -1407,7 +1407,7 @@ porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt
 
 **Corolario 3.7** (una subálgebra cerrada es un reticulado (lattice)). Sea $A\subseteq C(K)$ una subálgebra cerrada. Si $f,g\in A$, entonces $|f|$, $\max\{f,g\}$ y $\min\{f,g\}$ están en $A$.
 
-**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-reticulado).** Sea $M=\|f\|_\infty>0$ (si $f=0$ no hay nada que probar). Como $f^2/M^2$ toma valores en $[0,1]$, $q_n(f^2/M^2)\to\sqrt{f^2/M^2}=|f|/M$ uniformemente. Cada $q_n$ no tiene término constante, así que $q_n(f^2/M^2)$ es suma de potencias de $f^2$ y pertenece a $A$ aunque $A$ no tenga constantes. Como $A$ es cerrada, $|f|=M\lim q_n(f^2/M^2)\in A$. Las otras dos salen de $\max\{f,g\}=\tfrac12(f+g+|f-g|)$ y $\min\{f,g\}=\tfrac12(f+g-|f-g|)$. $\blacksquare$
+**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-reticulado).** Sea $M=\|f\|_\infty>0$ (si $f=0$ no hay nada que probar). Como $f^2/M^2$ toma valores en $[0,1]$, $q_n(f^2/M^2)\to\sqrt{f^2/M^2}=|f|/M$ uniformemente. Cada $q_n$ no tiene término constante, así que $q_n(f^2/M^2)$ es suma de potencias de $f^2$ y pertenece a $A$ aunque $A$ no tenga constantes. Como $A$ es cerrada, $|f|=M\lim q_n(f^2/M^2)\in A$. Las otras dos salen de $\max\{f,g\}=\tfrac12(f+g+|f-g|)$ y $\min\{f,g\}=\tfrac12(f+g-|f-g|)$.
 
 ∎
 
@@ -1419,7 +1419,7 @@ La idea: se «arma» una $F$ cualquiera con máximos y mínimos de funciones de 
 
 **Lema 3.9** (interpolar en dos puntos). Si $A$ contiene las constantes y separa puntos, para $x\neq y$ y reales $a,b$ hay $h\in A$ con $h(x)=a$ y $h(y)=b$.
 
-**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dos-puntos).** Sea $f\in A$ con $f(x)\neq f(y)$. Entonces $h=a+(b-a)\dfrac{f-f(x)}{f(y)-f(x)}$ está en $A$ (combinación de $f$ y constantes) y cumple $h(x)=a$, $h(y)=b$. $\blacksquare$
+**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dos-puntos).** Sea $f\in A$ con $f(x)\neq f(y)$. Entonces $h=a+(b-a)\dfrac{f-f(x)}{f(y)-f(x)}$ está en $A$ (combinación de $f$ y constantes) y cumple $h(x)=a$, $h(y)=b$.
 
 ∎
 
@@ -1427,7 +1427,7 @@ La idea: se «arma» una $F$ cualquiera con máximos y mínimos de funciones de 
 
 *Paso 1: una función que coincide con $F$ en $x$ y queda por debajo de $F+\varepsilon$.* Sea $x\in K$. Para cada $y\neq x$ el lema da $h_y\in A$ con $h_y(x)=F(x)$ y $h_y(y)=F(y)$ (y si $y=x$, la constante $F(x)$). El conjunto $V_y=\{z:\ h_y(z)<F(z)+\varepsilon\}$ es abierto y contiene a $y$. Por compacidad, finitos $V_{y_1},\dots,V_{y_m}$ cubren $K$. Sea $g_x=\min\{h_{y_1},\dots,h_{y_m}\}\in B$. Entonces $g_x(x)=F(x)$ y $g_x<F+\varepsilon$ en todo $K$.
 
-*Paso 2: subir hasta $F-\varepsilon$.* El conjunto $W_x=\{z:\ g_x(z)>F(z)-\varepsilon\}$ es abierto y contiene a $x$ (allí $g_x(x)=F(x)$). Por compacidad, finitos $W_{x_1},\dots,W_{x_l}$ cubren $K$. Sea $G=\max\{g_{x_1},\dots,g_{x_l}\}\in B$. En cada $z$, $G(z)>F(z)-\varepsilon$ (porque $z$ está en algún $W_{x_j}$) y $G(z)<F(z)+\varepsilon$ (porque cada $g_{x_j}<F+\varepsilon$). Así $\|F-G\|_\infty<\varepsilon$, con $G\in B$. Como $B$ es cerrado, $F\in B$; luego $B=C(K,\mathbb R)$ y $A$ es densa. $\blacksquare$
+*Paso 2: subir hasta $F-\varepsilon$.* El conjunto $W_x=\{z:\ g_x(z)>F(z)-\varepsilon\}$ es abierto y contiene a $x$ (allí $g_x(x)=F(x)$). Por compacidad, finitos $W_{x_1},\dots,W_{x_l}$ cubren $K$. Sea $G=\max\{g_{x_1},\dots,g_{x_l}\}\in B$. En cada $z$, $G(z)>F(z)-\varepsilon$ (porque $z$ está en algún $W_{x_j}$) y $G(z)<F(z)+\varepsilon$ (porque cada $g_{x_j}<F+\varepsilon$). Así $\|F-G\|_\infty<\varepsilon$, con $G\in B$. Como $B$ es cerrado, $F\in B$; luego $B=C(K,\mathbb R)$ y $A$ es densa.
 
 ∎
 
@@ -1451,7 +1451,7 @@ Hay una versión para funciones con valores complejos, y ahí la condición sobr
 
 **Teorema 3.11** (Stone-Weierstrass, versión compleja). Sea $K$ compacto y $A\subseteq C(K,\mathbb C)$ una subálgebra (compleja) que contiene las constantes, separa puntos y es **cerrada por conjugación** ($f\in A\Rightarrow\bar f\in A$). Entonces $A$ es densa en $C(K,\mathbb C)$.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-sw-complejo).** Sea $A_{\mathbb R}=A\cap C(K,\mathbb R)$, una subálgebra real con las constantes. Para $f\in A$, $\operatorname{Re}f=\tfrac12(f+\bar f)$ e $\operatorname{Im}f=\tfrac1{2i}(f-\bar f)$ están en $A$, luego en $A_{\mathbb R}$. $A_{\mathbb R}$ separa puntos: si $f(x)\ne f(y)$, alguna de $\operatorname{Re}f$, $\operatorname{Im}f$ los separa. Por la versión real, $A_{\mathbb R}$ es densa en $C(K,\mathbb R)$. Dada $F=u+iv$ y $\varepsilon>0$, hay $a,b\in A_{\mathbb R}$ con $\|u-a\|<\varepsilon/2$ y $\|v-b\|<\varepsilon/2$; entonces $a+ib\in A$ y $\|F-(a+ib)\|<\varepsilon$. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-sw-complejo).** Sea $A_{\mathbb R}=A\cap C(K,\mathbb R)$, una subálgebra real con las constantes. Para $f\in A$, $\operatorname{Re}f=\tfrac12(f+\bar f)$ e $\operatorname{Im}f=\tfrac1{2i}(f-\bar f)$ están en $A$, luego en $A_{\mathbb R}$. $A_{\mathbb R}$ separa puntos: si $f(x)\ne f(y)$, alguna de $\operatorname{Re}f$, $\operatorname{Im}f$ los separa. Por la versión real, $A_{\mathbb R}$ es densa en $C(K,\mathbb R)$. Dada $F=u+iv$ y $\varepsilon>0$, hay $a,b\in A_{\mathbb R}$ con $\|u-a\|<\varepsilon/2$ y $\|v-b\|<\varepsilon/2$; entonces $a+ib\in A$ y $\|F-(a+ib)\|<\varepsilon$.
 
 ∎
 
@@ -1463,7 +1463,7 @@ Una función continua $2\pi$-periódica es lo mismo que una continua en la circu
 
 **Teorema 3.13** (los polinomios trigonométricos son densos). Todo $f\in C(\mathbb R/2\pi\mathbb Z)$ es límite uniforme de polinomios trigonométricos.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-trig).** Sea $A$ el conjunto de los polinomios trigonométricos, visto como funciones sobre $S^1$ (que es compacto). Es un subespacio, y es cerrado por productos: $\cos j\theta\cos k\theta=\tfrac12[\cos(j+k)\theta+\cos(j-k)\theta]$, y fórmulas parecidas para $\operatorname{sen}\operatorname{sen}$ y $\operatorname{sen}\cos$. Contiene las constantes. Separa puntos: $\cos\theta$ y $\operatorname{sen}\theta$ son las coordenadas $x$ e $y$, que separan los puntos de $S^1$. Por Stone-Weierstrass real, $A$ es densa. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-trig).** Sea $A$ el conjunto de los polinomios trigonométricos, visto como funciones sobre $S^1$ (que es compacto). Es un subespacio, y es cerrado por productos: $\cos j\theta\cos k\theta=\tfrac12[\cos(j+k)\theta+\cos(j-k)\theta]$, y fórmulas parecidas para $\operatorname{sen}\operatorname{sen}$ y $\operatorname{sen}\cos$. Contiene las constantes. Separa puntos: $\cos\theta$ y $\operatorname{sen}\theta$ son las coordenadas $x$ e $y$, que separan los puntos de $S^1$. Por Stone-Weierstrass real, $A$ es densa.
 
 ∎
 
@@ -1473,7 +1473,7 @@ En forma compleja, $\{e^{ik\theta}\}_{k\in\mathbb Z}$ genera un álgebra cerrada
 
 **Proposición 3.14** (unicidad de los coeficientes). Si $f\in C(\mathbb R/2\pi\mathbb Z)$ cumple $\int_0^{2\pi}f(\theta)e^{-ik\theta}d\theta=0$ para todo $k\in\mathbb Z$, entonces $f=0$.
 
-**Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-unicidad-fourier).** Por hipótesis $\int f\,\overline T=0$ para todo polinomio trigonométrico $T$ (combinación lineal de las $e^{ik\theta}$, y la conjugación los deja en la misma clase). Tomamos $T_j\to f$ uniformemente. Entonces $\bigl|\int|f|^2\bigr|=\bigl|\int f\,\overline{(f-T_j)}\bigr|\le2\pi\|f\|_\infty\|f-T_j\|_\infty\to0$. Luego $\int|f|^2=0$ y, por continuidad, $f=0$. $\blacksquare$
+**Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-unicidad-fourier).** Por hipótesis $\int f\,\overline T=0$ para todo polinomio trigonométrico $T$ (combinación lineal de las $e^{ik\theta}$, y la conjugación los deja en la misma clase). Tomamos $T_j\to f$ uniformemente. Entonces $\bigl|\int|f|^2\bigr|=\bigl|\int f\,\overline{(f-T_j)}\bigr|\le2\pi\|f\|_\infty\|f-T_j\|_\infty\to0$. Luego $\int|f|^2=0$ y, por continuidad, $f=0$.
 
 ∎
 
@@ -1487,7 +1487,7 @@ Cada $f$ por separado es continua y el $\delta$ depende de $f$; la equicontinuid
 
 **Proposición 3.16** (en un compacto, equicontinua es uniformemente equicontinua). Si $K$ es un métrico compacto, toda familia equicontinua $\mathcal F\subseteq C(K)$ es uniformemente equicontinua.
 
-**Demostración · [Proposición 3.16](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-equi-uniforme).** Fijamos $\varepsilon>0$. Para cada $x\in K$ hay $\delta_x>0$ con $d(x,y)<\delta_x\Rightarrow|f(y)-f(x)|<\varepsilon/2$ para toda $f\in\mathcal F$. Las bolas $B(x,\delta_x/2)$ cubren $K$; por compacidad, finitas $B(x_i,\delta_{x_i}/2)$ también. Sea $\delta=\min_i\delta_{x_i}/2$. Si $d(y,z)<\delta$, con $y\in B(x_i,\delta_{x_i}/2)$ se tiene $d(z,x_i)<\delta_{x_i}$ y entonces $|f(y)-f(z)|\le|f(y)-f(x_i)|+|f(x_i)-f(z)|<\varepsilon$ para toda $f\in\mathcal F$. $\blacksquare$
+**Demostración · [Proposición 3.16](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-equi-uniforme).** Fijamos $\varepsilon>0$. Para cada $x\in K$ hay $\delta_x>0$ con $d(x,y)<\delta_x\Rightarrow|f(y)-f(x)|<\varepsilon/2$ para toda $f\in\mathcal F$. Las bolas $B(x,\delta_x/2)$ cubren $K$; por compacidad, finitas $B(x_i,\delta_{x_i}/2)$ también. Sea $\delta=\min_i\delta_{x_i}/2$. Si $d(y,z)<\delta$, con $y\in B(x_i,\delta_{x_i}/2)$ se tiene $d(z,x_i)<\delta_{x_i}$ y entonces $|f(y)-f(z)|\le|f(y)-f(x_i)|+|f(x_i)-f(z)|<\varepsilon$ para toda $f\in\mathcal F$.
 
 ∎
 
@@ -1523,7 +1523,7 @@ $$
 
 para $k,l\ge J$. Es decir, $\|g_k-g_l\|_\infty\le\varepsilon$: $(g_k)$ es de Cauchy en $C(K)$, que es completo, y converge a una $g\in C(K)$.
 
-**Paso 3, el cierre es compacto.** Toda sucesión de $\mathcal F$ tiene una subsucesión convergente en $C(K)$. Si $(h_n)$ está en $\overline{\mathcal F}$, elegimos $f_n\in\mathcal F$ con $\|h_n-f_n\|<1/n$; una subsucesión de $(f_n)$ converge a $g$ y la misma subsucesión de $(h_n)$ también. Así $\overline{\mathcal F}$ es secuencialmente compacto, y en un espacio métrico eso es compacto. $\blacksquare$
+**Paso 3, el cierre es compacto.** Toda sucesión de $\mathcal F$ tiene una subsucesión convergente en $C(K)$. Si $(h_n)$ está en $\overline{\mathcal F}$, elegimos $f_n\in\mathcal F$ con $\|h_n-f_n\|<1/n$; una subsucesión de $(f_n)$ converge a $g$ y la misma subsucesión de $(h_n)$ también. Así $\overline{\mathcal F}$ es secuencialmente compacto, y en un espacio métrico eso es compacto.
 
 ∎
 
@@ -1563,7 +1563,7 @@ $$
 \varphi(x)=y_0+\int_{x_0}^xf\bigl(t,\varphi(t)\bigr)\,dt .\tag{3.5}
 $$
 
-El integrando es continuo, así que $\varphi$ es $C^1$, $\varphi'(x)=f(x,\varphi(x))$ y $\varphi(x_0)=y_0$. $\blacksquare$
+El integrando es continuo, así que $\varphi$ es $C^1$, $\varphi'(x)=f(x,\varphi(x))$ y $\varphi(x_0)=y_0$.
 
 ∎
 
@@ -1853,7 +1853,7 @@ $$
 g(u)+g(v)=g(u+v)\le p(u+v)=p\bigl((u+x_0)+(v-x_0)\bigr)\le p(u+x_0)+p(v-x_0),\tag{4.2}
 $$
 
-es decir, $g(v)-p(v-x_0)\le p(u+x_0)-g(u)$. Toda cota inferior es menor que toda cota superior, así que el supremo $a$ no supera al ínfimo $b$ (y ambos son finitos, porque los conjuntos no son vacíos). $\blacksquare$
+es decir, $g(v)-p(v-x_0)\le p(u+x_0)-g(u)$. Toda cota inferior es menor que toda cota superior, así que el supremo $a$ no supera al ínfimo $b$ (y ambos son finitos, porque los conjuntos no son vacíos).
 
 ∎
 
@@ -1879,7 +1879,7 @@ Con el lema, el teorema sale por el lema de Zorn: si hubiera un subespacio maxim
 
 Toda cadena $\{(N_i,h_i)\}$ tiene cota superior. Sea $N=\bigcup_iN_i$. Dos vectores de $N$ están en algún $N_i$ común, porque es una cadena, y por eso $N$ es un subespacio. Se define $h(x)=h_i(x)$ si $x\in N_i$, lo cual no depende de $i$ porque los $h_i$ son compatibles; $h$ es lineal, extiende a $g$ y cumple $h\le p$. Así $(N,h)\in\mathcal P$ es cota de la cadena.
 
-Por el lema de Zorn, $\mathcal P$ tiene un elemento maximal $(N,f)$. Si $N\ne X$, hay $x_0\in X\setminus N$, y el [Lema 4.4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-paso) aplicado a $(N,f)$ produce $f'$ en $N\oplus\mathbb Rx_0$ con $(N,f)\prec(N\oplus\mathbb Rx_0,f')$ estrictamente, lo cual contradice la maximalidad. Por lo tanto $N=X$, y $f$ es la extensión buscada. $\blacksquare$
+Por el lema de Zorn, $\mathcal P$ tiene un elemento maximal $(N,f)$. Si $N\ne X$, hay $x_0\in X\setminus N$, y el [Lema 4.4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-paso) aplicado a $(N,f)$ produce $f'$ en $N\oplus\mathbb Rx_0$ con $(N,f)\prec(N\oplus\mathbb Rx_0,f')$ estrictamente, lo cual contradice la maximalidad. Por lo tanto $N=X$, y $f$ es la extensión buscada.
 
 ∎
 
@@ -1905,7 +1905,7 @@ $$
 
 *Extiende a $g$.* Para $m\in M$, $\operatorname{Im}g(m)=-\operatorname{Re}\bigl(ig(m)\bigr)=-\operatorname{Re}g(im)$, de modo que $g(m)=\operatorname{Re}g(m)-i\operatorname{Re}g(im)=F(m)-iF(im)=f(m)$.
 
-*$|f|\le p$.* Dado $x$, se elige $\theta$ con $e^{i\theta}f(x)=|f(x)|$. Entonces $|f(x)|=f(e^{i\theta}x)$ es real, y es igual a su parte real $F(e^{i\theta}x)\le p(e^{i\theta}x)=p(x)$. $\blacksquare$
+*$|f|\le p$.* Dado $x$, se elige $\theta$ con $e^{i\theta}f(x)=|f(x)|$. Entonces $|f(x)|=f(e^{i\theta}x)$ es real, y es igual a su parte real $F(e^{i\theta}x)\le p(e^{i\theta}x)=p(x)$.
 
 ∎
 
@@ -1913,7 +1913,7 @@ Para los espacios normados se toma como cota la propia norma de $g$.
 
 **Teorema 4.7** (Hahn-Banach para normados). Sea $X$ un espacio normado sobre $\mathbb K$, $M\subseteq X$ un subespacio y $g\in M^*$ (una funcional lineal continua en $M$). Existe $f\in X^*$ con $f|_M=g$ y $\|f\|=\|g\|$.
 
-**Demostración · [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado).** La función $p(x)=\|g\|\,\|x\|$ es una seminorma en $X$, y $|g(m)|\le\|g\|\,\|m\|=p(m)$ en $M$. Por el [Teorema 4.5](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-real) (si $\mathbb K=\mathbb R$) o el [Teorema 4.6](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-complejo) (si $\mathbb K=\mathbb C$) hay una extensión lineal $f$ con $|f(x)|\le\|g\|\,\|x\|$; en particular $f$ es continua con $\|f\|\le\|g\|$. Como $f$ extiende a $g$, el supremo que define $\|f\|$ corre sobre un conjunto mayor que el de $\|g\|$, y $\|f\|\ge\|g\|$. $\blacksquare$
+**Demostración · [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado).** La función $p(x)=\|g\|\,\|x\|$ es una seminorma en $X$, y $|g(m)|\le\|g\|\,\|m\|=p(m)$ en $M$. Por el [Teorema 4.5](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-real) (si $\mathbb K=\mathbb R$) o el [Teorema 4.6](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-complejo) (si $\mathbb K=\mathbb C$) hay una extensión lineal $f$ con $|f(x)|\le\|g\|\,\|x\|$; en particular $f$ es continua con $\|f\|\le\|g\|$. Como $f$ extiende a $g$, el supremo que define $\|f\|$ corre sobre un conjunto mayor que el de $\|g\|$, y $\|f\|\ge\|g\|$.
 
 ∎
 
@@ -1927,13 +1927,13 @@ La versión para normados convierte funcionales definidas en una recta en funcio
 
 **Corolario 4.9** (funcional que alcanza la norma). Sea $X$ normado y $x_0\in X$, $x_0\neq0$. Existe $f\in X^*$ con $\|f\|=1$ y $f(x_0)=\|x_0\|$.
 
-**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte).** En $M=\mathbb Kx_0$ se define $g(tx_0)=t\|x_0\|$. Como $|g(tx_0)|=\|tx_0\|$, $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) da $f\in X^*$ con $\|f\|=1$ que extiende a $g$, y $f(x_0)=g(x_0)=\|x_0\|$. $\blacksquare$
+**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte).** En $M=\mathbb Kx_0$ se define $g(tx_0)=t\|x_0\|$. Como $|g(tx_0)|=\|tx_0\|$, $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) da $f\in X^*$ con $\|f\|=1$ que extiende a $g$, y $f(x_0)=g(x_0)=\|x_0\|$.
 
 ∎
 
 **Corolario 4.10** (el dual separa puntos). Si $x\ne y$ en un normado $X$, existe $f\in X^*$ con $f(x)\ne f(y)$. En particular, $X\ne\{0\}$ implica $X^*\ne\{0\}$.
 
-**Demostración · [Corolario 4.10](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-separa).** Se aplica el [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) a $x_0=x-y\ne0$: $f(x)-f(y)=f(x-y)=\|x-y\|\ne0$. $\blacksquare$
+**Demostración · [Corolario 4.10](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-separa).** Se aplica el [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) a $x_0=x-y\ne0$: $f(x)-f(y)=f(x-y)=\|x-y\|\ne0$.
 
 ∎
 
@@ -1945,7 +1945,7 @@ $$
 
 y el máximo se alcanza.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-norma-max).** Para $\|f\|\le1$, $|f(x)|\le\|f\|\,\|x\|\le\|x\|$, así que el supremo no pasa de $\|x\|$. Si $x=0$ no hay nada más que ver; si no, la $f$ del [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) da $|f(x)|=\|x\|$, y el supremo se alcanza. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-norma-max).** Para $\|f\|\le1$, $|f(x)|\le\|f\|\,\|x\|\le\|x\|$, así que el supremo no pasa de $\|x\|$. Si $x=0$ no hay nada más que ver; si no, la $f$ del [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) da $|f(x)|=\|x\|$, y el supremo se alcanza.
 
 ∎
 
@@ -1967,13 +1967,13 @@ Un tercer corolario mide la distancia a un subespacio cerrado, y sirve para deci
 
 **Corolario 4.13** (funcional que anula un subespacio). Sea $M$ un subespacio cerrado de un normado $X$, $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$. Existe $f\in X^*$ con $f|_M=0$, $\|f\|=1$ y $f(x_0)=d$.
 
-**Demostración · [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia).** En $M\oplus\mathbb Kx_0$ se define $g(m+tx_0)=td$, que se anula en $M$. Para $t\ne0$, $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d=|g(m+tx_0)|$, y así $\|g\|\le1$. Si $m_k\in M$ con $\|x_0-m_k\|\to d$, entonces $|g(x_0-m_k)|=d$ da $\|g\|\ge d/\|x_0-m_k\|\to1$; luego $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) extiende $g$ a $X$ con la misma norma. $\blacksquare$
+**Demostración · [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia).** En $M\oplus\mathbb Kx_0$ se define $g(m+tx_0)=td$, que se anula en $M$. Para $t\ne0$, $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d=|g(m+tx_0)|$, y así $\|g\|\le1$. Si $m_k\in M$ con $\|x_0-m_k\|\to d$, entonces $|g(x_0-m_k)|=d$ da $\|g\|\ge d/\|x_0-m_k\|\to1$; luego $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) extiende $g$ a $X$ con la misma norma.
 
 ∎
 
 **Corolario 4.14** (criterio de densidad). Un subespacio $M$ de un normado $X$ es denso si y solo si la única $f\in X^*$ con $f|_M=0$ es $f=0$.
 
-**Demostración · [Corolario 4.14](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-denso).** Si $M$ es denso y $f|_M=0$, por continuidad $f=0$ en $\overline M=X$. Si $M$ no es denso, $\overline M$ es un subespacio cerrado distinto de $X$; el [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia) aplicado a un $x_0\notin\overline M$ da una $f\ne0$ que se anula en $M$. $\blacksquare$
+**Demostración · [Corolario 4.14](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-denso).** Si $M$ es denso y $f|_M=0$, por continuidad $f=0$ en $\overline M=X$. Si $M$ no es denso, $\overline M$ es un subespacio cerrado distinto de $X$; el [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia) aplicado a un $x_0\notin\overline M$ da una $f\ne0$ que se anula en $M$.
 
 ∎
 
@@ -2001,7 +2001,7 @@ $$
 
 de modo que $p_C(x+y)\le a+b=p_C(x)+p_C(y)+2\varepsilon$.
 
-(c) Si $x\in C$, como $C$ es abierto hay $\delta>0$ con $(1+\delta)x\in C$, es decir $x/\tfrac1{1+\delta}\in C$ y $p_C(x)\le\tfrac1{1+\delta}<1$. Si $p_C(x)<1$, hay $t<1$ con $x/t\in C$, y $x=t(x/t)+(1-t)0\in C$. $\blacksquare$
+(c) Si $x\in C$, como $C$ es abierto hay $\delta>0$ con $(1+\delta)x\in C$, es decir $x/\tfrac1{1+\delta}\in C$ y $p_C(x)\le\tfrac1{1+\delta}<1$. Si $p_C(x)<1$, hay $t<1$ con $x/t\in C$, y $x=t(x/t)+(1-t)0\in C$.
 
 ∎
 
@@ -2013,7 +2013,7 @@ En $M=\mathbb Ry_0$ se define $g(ty_0)=t$. Si $t>0$, $g(ty_0)=t\le t\,p(y_0)=p(t
 
 *$f$ es continua.* Con $r$ de la parte (a), $f(x)\le p(x)\le\|x\|/r$ y $-f(x)=f(-x)\le\|x\|/r$, de modo que $|f(x)|\le\|x\|/r$.
 
-*Separa.* Para $d\in D$, $f(d)\le p(d)<1=f(y_0)$ por (c). Entonces, para $c\in C$, $f(c)-f(c_0)=f(c-c_0)<f(y_0)=f(x_0)-f(c_0)$, que es $f(c)<f(x_0)$. $\blacksquare$
+*Separa.* Para $d\in D$, $f(d)\le p(d)<1=f(y_0)$ por (c). Entonces, para $c\in C$, $f(c)-f(c_0)=f(c-c_0)<f(y_0)=f(x_0)-f(c_0)$, que es $f(c)<f(x_0)$.
 
 ∎
 
@@ -2023,13 +2023,13 @@ De un punto se pasa a dos conjuntos con una resta.
 
 **Corolario 4.18** (separación de dos convexos). Sea $A$ un convexo abierto no vacío y $B$ un convexo no vacío, con $A\cap B=\varnothing$. Existen $f\in X^*$, $f\ne0$, y $\alpha\in\mathbb R$ con $f(a)<\alpha\le f(b)$ para todo $a\in A$, $b\in B$.
 
-**Demostración · [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos).** $A-B=\bigcup_{b\in B}(A-b)$ es abierto (unión de abiertos) y convexo, y $0\notin A-B$ porque $A\cap B=\varnothing$. El [Teorema 4.17](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-punto) con $x_0=0$ da $f$ con $f(z)<f(0)=0$ para todo $z\in A-B$; en particular $f\ne0$ y $f(a)<f(b)$ para todo $a,b$. Sea $\alpha=\sup_Af\le\inf_Bf$. Como $A$ es abierto y $f\ne0$, $f(A)$ es un intervalo abierto de $\mathbb R$ y su supremo no se alcanza: $f(a)<\alpha$. $\blacksquare$
+**Demostración · [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos).** $A-B=\bigcup_{b\in B}(A-b)$ es abierto (unión de abiertos) y convexo, y $0\notin A-B$ porque $A\cap B=\varnothing$. El [Teorema 4.17](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-punto) con $x_0=0$ da $f$ con $f(z)<f(0)=0$ para todo $z\in A-B$; en particular $f\ne0$ y $f(a)<f(b)$ para todo $a,b$. Sea $\alpha=\sup_Af\le\inf_Bf$. Como $A$ es abierto y $f\ne0$, $f(A)$ es un intervalo abierto de $\mathbb R$ y su supremo no se alcanza: $f(a)<\alpha$.
 
 ∎
 
 **Corolario 4.19** (separación estricta). Sea $A$ un convexo cerrado y $K$ un convexo compacto, ambos no vacíos y disjuntos. Existen $f\in X^*$ y $\alpha_1<\alpha_2$ con $f(a)\le\alpha_1$ y $f(k)\ge\alpha_2$ para todo $a\in A$, $k\in K$.
 
-**Demostración · [Corolario 4.19](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-estricta).** La función $x\mapsto\operatorname{dist}(x,A)$ es continua y positiva en el compacto $K$ (porque $A$ es cerrado y $K\cap A=\varnothing$), luego tiene un mínimo $\delta>0$. El conjunto $A_\delta=A+B(0,\delta/2)$ es abierto, convexo y disjunto de $K$. Por el [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos), $\sup_{A_\delta}f\le\inf_Kf$ con $f\ne0$. Pero $\sup_{A_\delta}f=\sup_Af+\tfrac\delta2\|f\|$, así que $\sup_Af+\tfrac\delta2\|f\|\le\inf_Kf$. Se toman $\alpha_1=\sup_Af$ y $\alpha_2=\inf_Kf$. $\blacksquare$
+**Demostración · [Corolario 4.19](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-estricta).** La función $x\mapsto\operatorname{dist}(x,A)$ es continua y positiva en el compacto $K$ (porque $A$ es cerrado y $K\cap A=\varnothing$), luego tiene un mínimo $\delta>0$. El conjunto $A_\delta=A+B(0,\delta/2)$ es abierto, convexo y disjunto de $K$. Por el [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos), $\sup_{A_\delta}f\le\inf_Kf$ con $f\ne0$. Pero $\sup_{A_\delta}f=\sup_Af+\tfrac\delta2\|f\|$, así que $\sup_Af+\tfrac\delta2\|f\|\le\inf_Kf$. Se toman $\alpha_1=\sup_Af$ y $\alpha_2=\inf_Kf$.
 
 ∎
 
@@ -2150,7 +2150,7 @@ La idea: la sublineal $p$ es el mayor promedio de $N$ términos seguidos (en el 
 
 *Positividad.* Si $x\ge0$, todos los promedios de $-x$ son $\le0$ y $p(-x)\le0$; luego $L(-x)\le0$ y $L(x)\ge0$. Además $L(1,1,\dots)=\lim(1,1,\dots)=1$.
 
-*La [(4.6)](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#eq:af04-banach-cota).* Sea $\ell=\limsup x_n$ y $\varepsilon>0$: hay $K$ con $x_m\le\ell+\varepsilon$ si $m\ge K$, y el mismo cálculo de arriba da $s_N(x)\le\ell+\varepsilon+2K\|x\|_\infty/N$, de modo que $L(x)\le p(x)\le\ell$. Aplicado a $-x$: $L(-x)\le\limsup(-x_n)=-\liminf x_n$, es decir $L(x)\ge\liminf x_n$. $\blacksquare$
+*La [(4.6)](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#eq:af04-banach-cota).* Sea $\ell=\limsup x_n$ y $\varepsilon>0$: hay $K$ con $x_m\le\ell+\varepsilon$ si $m\ge K$, y el mismo cálculo de arriba da $s_N(x)\le\ell+\varepsilon+2K\|x\|_\infty/N$, de modo que $L(x)\le p(x)\le\ell$. Aplicado a $-x$: $L(-x)\le\limsup(-x_n)=-\liminf x_n$, es decir $L(x)\ge\liminf x_n$.
 
 ∎
 
@@ -2323,7 +2323,7 @@ La idea es una escala de tamaños topológicos. Que un conjunto sea numerable lo
 
 **Proposición 5.3** (lo que se hereda y lo que se junta). (a) Un subconjunto de un conjunto denso en ninguna parte lo es. (b) La unión de dos conjuntos densos en ninguna parte lo es. (c) Un subconjunto de un conjunto flaco es flaco, y una unión numerable de conjuntos flacos es flaca. (d) Un cerrado $F$ es denso en ninguna parte si y solo si $X\setminus F$ es denso.
 
-**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab).** (a) Si $A\subseteq B$, entonces $\overline A\subseteq\overline B$ y el interior de la primera está en el de la segunda. (b) Supón que un abierto no vacío $U$ cumple $U\subseteq\overline A\cup\overline B$. Como $\operatorname{int}\overline B=\varnothing$, $U\not\subseteq\overline B$, y $U\setminus\overline B$ es un abierto no vacío contenido en $\overline A$: contradicción. (c) El subconjunto de una unión numerable $\bigcup A_n$ es la unión de sus intersecciones con cada $A_n$, densas en ninguna parte por (a); y una unión numerable de uniones numerables es numerable. (d) $X\setminus F$ es denso si y solo si todo abierto no vacío lo corta, es decir, si ningún abierto no vacío cabe en $F$. $\blacksquare$
+**Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab).** (a) Si $A\subseteq B$, entonces $\overline A\subseteq\overline B$ y el interior de la primera está en el de la segunda. (b) Supón que un abierto no vacío $U$ cumple $U\subseteq\overline A\cup\overline B$. Como $\operatorname{int}\overline B=\varnothing$, $U\not\subseteq\overline B$, y $U\setminus\overline B$ es un abierto no vacío contenido en $\overline A$: contradicción. (c) El subconjunto de una unión numerable $\bigcup A_n$ es la unión de sus intersecciones con cada $A_n$, densas en ninguna parte por (a); y una unión numerable de uniones numerables es numerable. (d) $X\setminus F$ es denso si y solo si todo abierto no vacío lo corta, es decir, si ningún abierto no vacío cabe en $F$.
 
 ∎
 
@@ -2333,7 +2333,7 @@ Los subespacios dan los ejemplos que importan en este curso.
 
 **Proposición 5.4** (un subespacio propio no tiene interior). Si $M$ es un subespacio vectorial propio de un normado $X$, entonces $\operatorname{int}M=\varnothing$. Si además $M$ es cerrado (por ejemplo, si tiene dimensión finita, por el [cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)), es denso en ninguna parte.
 
-**Demostración · [Proposición 5.4](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-subesp).** Si $M$ contuviera una bola $B(x,r)$, contendría $B(0,r)=B(x,r)-x$, porque $M$ es un subespacio. Todo $y\in X$ cumple $\tfrac{r}{2\|y\|+1}\,y\in B(0,r)\subseteq M$, y al multiplicar por un escalar queda $y\in M$: $M=X$. El caso cerrado es la [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab), parte (d), con la clausura igual al propio $M$. $\blacksquare$
+**Demostración · [Proposición 5.4](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-subesp).** Si $M$ contuviera una bola $B(x,r)$, contendría $B(0,r)=B(x,r)-x$, porque $M$ es un subespacio. Todo $y\in X$ cumple $\tfrac{r}{2\|y\|+1}\,y\in B(0,r)\subseteq M$, y al multiplicar por un escalar queda $y\in M$: $M=X$. El caso cerrado es la [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab), parte (d), con la clausura igual al propio $M$.
 
 ∎
 
@@ -2349,7 +2349,7 @@ La idea: se construye una cadena de bolas cerradas $\overline B_1\supset\overlin
 
 **Demostración · [Teorema 5.6](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire).** Sea $V$ un abierto no vacío; hay que hallar un punto de $V\cap\bigcap_nU_n$. Como $U_1$ es denso, $V\cap U_1$ es un abierto no vacío y contiene una bola cerrada $\overline B(x_1,r_1)$ con $0<r_1<1$. Supón elegida $\overline B(x_n,r_n)$. El abierto $B(x_n,r_n)$ es no vacío y $U_{n+1}$ es denso, así que $B(x_n,r_n)\cap U_{n+1}$ es un abierto no vacío, y contiene una bola cerrada $\overline B(x_{n+1},r_{n+1})$ con $0<r_{n+1}<\tfrac1{n+1}$.
 
-Para $m\ge n$ se tiene $x_m\in\overline B(x_m,r_m)\subseteq\overline B(x_n,r_n)$, luego $d(x_n,x_m)\le r_n<\tfrac1n$. Por tanto $(x_n)$ es de Cauchy, y converge a algún $x^*$ por la completitud. Fijado $n$, todos los $x_m$ con $m\ge n$ están en el cerrado $\overline B(x_n,r_n)$, así que $x^*\in\overline B(x_n,r_n)$. Esa bola está en $U_n$ (y la primera, en $V$). Entonces $x^*\in V\cap\bigcap_nU_n$. $\blacksquare$
+Para $m\ge n$ se tiene $x_m\in\overline B(x_m,r_m)\subseteq\overline B(x_n,r_n)$, luego $d(x_n,x_m)\le r_n<\tfrac1n$. Por tanto $(x_n)$ es de Cauchy, y converge a algún $x^*$ por la completitud. Fijado $n$, todos los $x_m$ con $m\ge n$ están en el cerrado $\overline B(x_n,r_n)$, así que $x^*\in\overline B(x_n,r_n)$. Esa bola está en $U_n$ (y la primera, en $V$). Entonces $x^*\in V\cap\bigcap_nU_n$.
 
 ∎
 
@@ -2357,7 +2357,7 @@ Pasando a complementos, el teorema dice que una unión numerable de cerrados sin
 
 **Corolario 5.7** (forma de uso). Sea $X\neq\varnothing$ un espacio métrico completo. (a) Si $X=\bigcup_nF_n$ con cada $F_n$ cerrado, algún $F_n$ contiene una bola. (b) $X$ es de segunda categoría en sí mismo, y el complemento de un conjunto flaco es denso.
 
-**Demostración · [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso).** (a) Si ningún $F_n$ contuviera una bola, los $U_n=X\setminus F_n$ serían abiertos densos por la [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab) (d), y $\bigcap_nU_n=X\setminus\bigcup_nF_n=\varnothing$ contradiría el [Teorema 5.6](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire). (b) Un conjunto flaco está en una unión $\bigcup_nF_n$ de cerrados densos en ninguna parte (las clausuras); su complemento contiene $\bigcap_n(X\setminus F_n)$, denso por el teorema. Así $X$ no es flaco. $\blacksquare$
+**Demostración · [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso).** (a) Si ningún $F_n$ contuviera una bola, los $U_n=X\setminus F_n$ serían abiertos densos por la [Proposición 5.3](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-estab) (d), y $\bigcap_nU_n=X\setminus\bigcup_nF_n=\varnothing$ contradiría el [Teorema 5.6](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire). (b) Un conjunto flaco está en una unión $\bigcup_nF_n$ de cerrados densos en ninguna parte (las clausuras); su complemento contiene $\bigcap_n(X\setminus F_n)$, denso por el teorema. Así $X$ no es flaco.
 
 ∎
 
@@ -2365,7 +2365,7 @@ Dos consecuencias confirman lo que anunció la galería y dan un resultado nuevo
 
 **Corolario 5.8** (no completos y bases de Hamel). (a) $c_{00}$ y $\mathcal P[0,1]$, con sus normas, no son completos. (b) Un espacio de Banach de dimensión infinita no tiene una base de Hamel numerable.
 
-**Demostración · [Corolario 5.8](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-hamel).** (a) Cada uno es unión numerable de subespacios cerrados y propios de dimensión finita ([Observación 5.5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-gal-c00)), todos sin interior por la [Proposición 5.4](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-subesp). Si fueran completos, el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (a) daría un $F_N$ con interior: absurdo. (b) Si $(e_n)$ fuera una base de Hamel numerable de $X$, $E_N=\operatorname{span}\{e_1,\dots,e_N\}$ sería un subespacio cerrado, de dimensión finita y propio (porque $\dim X=\infty$), y $X=\bigcup_NE_N$ contradiría el mismo corolario. $\blacksquare$
+**Demostración · [Corolario 5.8](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-hamel).** (a) Cada uno es unión numerable de subespacios cerrados y propios de dimensión finita ([Observación 5.5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-gal-c00)), todos sin interior por la [Proposición 5.4](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-prop-subesp). Si fueran completos, el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (a) daría un $F_N$ con interior: absurdo. (b) Si $(e_n)$ fuera una base de Hamel numerable de $X$, $E_N=\operatorname{span}\{e_1,\dots,e_N\}$ sería un subespacio cerrado, de dimensión finita y propio (porque $\dim X=\infty$), y $X=\bigcup_NE_N$ contradiría el mismo corolario.
 
 ∎
 
@@ -2399,11 +2399,11 @@ $$
 
 **Demostración · [Lema 5.10](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-lema-An).** *Cerrado.* Sean $f_k\in A_n$ con $f_k\to f$ uniformemente, y $x_k\in[0,1-\tfrac1n]$ los puntos de la [(5.1)](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#eq:af05-An). Por Bolzano-Weierstrass hay una subsucesión con $x_k\to x\in[0,1-\tfrac1n]$. Para $h\in(0,\tfrac1n)$ fijo, $f_k(x_k+h)\to f(x+h)$, porque $|f_k(x_k+h)-f(x+h)|\le\|f_k-f\|_\infty+|f(x_k+h)-f(x+h)|\to0$ por la convergencia uniforme y la continuidad de $f$; igual $f_k(x_k)\to f(x)$. Pasando al límite en $|f_k(x_k+h)-f_k(x_k)|\le nh$ queda $|f(x+h)-f(x)|\le nh$. Luego $f\in A_n$.
 
-*Complemento denso.* Sean $f\in C[0,1]$ y $\varepsilon>0$. Por Weierstrass ([Topología, cap. 10](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html)) hay un polinomio $p$ con $\|f-p\|_\infty<\varepsilon/2$; sea $M=\max|p'|$. Sea $s$ una onda triangular continua, lineal a trozos, con valores en $[0,\varepsilon/2]$ y pendientes $\pm m$, con $m>n+M$. Entonces $g=p+s$ cumple $\|f-g\|_\infty<\varepsilon$. En cada $x\in[0,1)$, $g$ tiene derivada por la derecha con $|g'_+(x)|\ge m-M>n$, así que existe $h\in(0,\tfrac1n)$ con $|g(x+h)-g(x)|>nh$: $g\notin A_n$. $\blacksquare$
+*Complemento denso.* Sean $f\in C[0,1]$ y $\varepsilon>0$. Por Weierstrass ([Topología, cap. 10](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html)) hay un polinomio $p$ con $\|f-p\|_\infty<\varepsilon/2$; sea $M=\max|p'|$. Sea $s$ una onda triangular continua, lineal a trozos, con valores en $[0,\varepsilon/2]$ y pendientes $\pm m$, con $m>n+M$. Entonces $g=p+s$ cumple $\|f-g\|_\infty<\varepsilon$. En cada $x\in[0,1)$, $g$ tiene derivada por la derecha con $|g'_+(x)|\ge m-M>n$, así que existe $h\in(0,\tfrac1n)$ con $|g(x+h)-g(x)|>nh$: $g\notin A_n$.
 
 ∎
 
-**Demostración · [Teorema 5.9](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-nada-derivable).** Si $f$ tiene derivada por la derecha finita $f'_+(x_0)$ en algún $x_0\in[0,1)$, hay $\delta>0$ con $|f(x_0+h)-f(x_0)|\le(|f'_+(x_0)|+1)\,h$ para $0<h<\delta$. Elige un entero $n$ con $n\ge|f'_+(x_0)|+1$, $n\ge 2\|f\|_\infty/\delta$ y $n\ge1/(1-x_0)$. Para $h<\delta$ vale la desigualdad $\le nh$; para $\delta\le h<\tfrac1n$, $|f(x_0+h)-f(x_0)|\le2\|f\|_\infty\le n\delta\le nh$. Luego $f\in A_n$. Así el conjunto del enunciado está en $\bigcup_nA_n$, que por el lema es unión numerable de cerrados sin interior: de primera categoría. Como $C[0,1]$ es completo ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)), el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b) da que el complemento es denso, y no vacío. Queda el otro extremo: la reflexión $(Rf)(x)=f(1-x)$ es una isometría de $C[0,1]$ sobre sí mismo que lleva las derivadas por la izquierda en derivadas por la derecha, así que el conjunto de las $f$ con derivada por la izquierda en algún punto de $(0,1]$ es $R$ del anterior, también flaco. La unión de dos conjuntos flacos es flaca, y su complemento (continuas sin derivada, ni lateral, en ningún punto de $[0,1]$) es residual. $\blacksquare$
+**Demostración · [Teorema 5.9](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-nada-derivable).** Si $f$ tiene derivada por la derecha finita $f'_+(x_0)$ en algún $x_0\in[0,1)$, hay $\delta>0$ con $|f(x_0+h)-f(x_0)|\le(|f'_+(x_0)|+1)\,h$ para $0<h<\delta$. Elige un entero $n$ con $n\ge|f'_+(x_0)|+1$, $n\ge 2\|f\|_\infty/\delta$ y $n\ge1/(1-x_0)$. Para $h<\delta$ vale la desigualdad $\le nh$; para $\delta\le h<\tfrac1n$, $|f(x_0+h)-f(x_0)|\le2\|f\|_\infty\le n\delta\le nh$. Luego $f\in A_n$. Así el conjunto del enunciado está en $\bigcup_nA_n$, que por el lema es unión numerable de cerrados sin interior: de primera categoría. Como $C[0,1]$ es completo ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)), el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b) da que el complemento es denso, y no vacío. Queda el otro extremo: la reflexión $(Rf)(x)=f(1-x)$ es una isometría de $C[0,1]$ sobre sí mismo que lleva las derivadas por la izquierda en derivadas por la derecha, así que el conjunto de las $f$ con derivada por la izquierda en algún punto de $(0,1]$ es $R$ del anterior, también flaco. La unión de dos conjuntos flacos es flaca, y su complemento (continuas sin derivada, ni lateral, en ningún punto de $[0,1]$) es residual.
 
 ∎
 
@@ -2433,7 +2433,7 @@ La idea: se parte $X$ en los cerrados $A_n=\{x:\ \|T_ix\|\le n\ \forall i\}$. Co
 
 **Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-acotacion).** Para $n\ge1$ sea $A_n=\bigcap_{i\in I}\{x\in X:\ \|T_ix\|\le n\}$. Cada $x\mapsto\|T_ix\|$ es continua, y una intersección de cerrados es cerrada: $A_n$ es cerrado. Por hipótesis, todo $x$ está en algún $A_n$, y $X=\bigcup_nA_n$. Como $X$ es completo, el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (a) da un $A_n$ que contiene una bola $B(x_0,r)$.
 
-Sea $\|u\|<r$. Entonces $x_0+u$ y $x_0$ están en $A_n$, y por la linealidad $\|T_iu\|\le\|T_i(x_0+u)\|+\|T_ix_0\|\le2n$ para todo $i$. Dado $v$ con $\|v\|=1$, $u=\tfrac r2v$ cumple $\|u\|<r$, luego $\|T_iv\|\le\tfrac2r\cdot2n=\tfrac{4n}r$. Entonces $\|T_i\|\le4n/r$ para todo $i$. $\blacksquare$
+Sea $\|u\|<r$. Entonces $x_0+u$ y $x_0$ están en $A_n$, y por la linealidad $\|T_iu\|\le\|T_i(x_0+u)\|+\|T_ix_0\|\le2n$ para todo $i$. Dado $v$ con $\|v\|=1$, $u=\tfrac r2v$ cumple $\|u\|<r$, luego $\|T_iv\|\le\tfrac2r\cdot2n=\tfrac{4n}r$. Entonces $\|T_i\|\le4n/r$ para todo $i$.
 
 ∎
 
@@ -2441,7 +2441,7 @@ Se puede decir más: lo que falla cuando la familia no es acotada no es un punto
 
 **Teorema 5.13** (condensación de singularidades). Es la **condensación de singularidades** (*condensation of singularities*). En las condiciones anteriores, si $\sup_i\|T_i\|=\infty$, el conjunto $R=\{x\in X:\ \sup_i\|T_ix\|=\infty\}$ es residual: su complemento es de primera categoría. En particular $R$ es denso (y no vacío).
 
-**Demostración · [Teorema 5.13](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-condensacion).** Con los $A_n$ de arriba, $X\setminus R=\bigcup_nA_n$. Si algún $A_n$ contuviera una bola $B(x_0,r)$, el cálculo de la demostración anterior daría $\|T_i\|\le4n/r$ para todo $i$, contra $\sup_i\|T_i\|=\infty$. Así cada $A_n$ es cerrado sin interior, y $X\setminus R$ es de primera categoría. El resto es el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b). $\blacksquare$
+**Demostración · [Teorema 5.13](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-condensacion).** Con los $A_n$ de arriba, $X\setminus R=\bigcup_nA_n$. Si algún $A_n$ contuviera una bola $B(x_0,r)$, el cálculo de la demostración anterior daría $\|T_i\|\le4n/r$ para todo $i$, contra $\sup_i\|T_i\|=\infty$. Así cada $A_n$ es cerrado sin interior, y $X\setminus R$ es de primera categoría. El resto es el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b).
 
 ∎
 
@@ -2449,7 +2449,7 @@ Una aplicación inmediata justifica una idea que el [cap. 9](https://aaramirez.g
 
 **Corolario 5.14** (débilmente acotado implica acotado). Sea $X$ un normado y $B\subseteq X$ tal que $\sup_{b\in B}|f(b)|<\infty$ para cada $f\in X^*$. Entonces $B$ es acotado en norma.
 
-**Demostración · [Corolario 5.14](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-debil-acotado).** El dual $X^*=L(X,\mathbb K)$ es de Banach ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). Cada $b\in B$ define $J_b\in L(X^*,\mathbb K)$, $J_b(f)=f(b)$. Por hipótesis, $\sup_b|J_b(f)|<\infty$ para cada $f\in X^*$, y el [Teorema 5.12](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-acotacion) da $\sup_b\|J_b\|<\infty$. Por Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)), $\|J_b\|=\|b\|$. Luego $\sup_{b\in B}\|b\|<\infty$. $\blacksquare$
+**Demostración · [Corolario 5.14](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-debil-acotado).** El dual $X^*=L(X,\mathbb K)$ es de Banach ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). Cada $b\in B$ define $J_b\in L(X^*,\mathbb K)$, $J_b(f)=f(b)$. Por hipótesis, $\sup_b|J_b(f)|<\infty$ para cada $f\in X^*$, y el [Teorema 5.12](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-acotacion) da $\sup_b\|J_b\|<\infty$. Por Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)), $\|J_b\|=\|b\|$. Luego $\sup_{b\in B}\|b\|<\infty$.
 
 ∎
 
@@ -2463,7 +2463,7 @@ La versión más usada del principio habla de sucesiones que convergen. **Conver
 
 **Teorema 5.15** (Banach-Steinhaus). Sean $X$ de Banach, $Y$ normado y $T_n\in L(X,Y)$ tales que para cada $x$ la sucesión $(T_nx)$ converge. Entonces $\sup_n\|T_n\|<\infty$, el límite $Tx=\lim_nT_nx$ define un operador lineal acotado $T\in L(X,Y)$ y $\|T\|\le\liminf_n\|T_n\|$.
 
-**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-bs).** Una sucesión convergente es acotada, así que $\sup_n\|T_nx\|<\infty$ para cada $x$ y el [Teorema 5.12](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-acotacion) da $M=\sup_n\|T_n\|<\infty$. La linealidad de $T$ sale de la de los $T_n$ al pasar al límite. Para todo $x$, $\|Tx\|=\lim_n\|T_nx\|\le\liminf_n\|T_n\|\,\|x\|$. $\blacksquare$
+**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-bs).** Una sucesión convergente es acotada, así que $\sup_n\|T_nx\|<\infty$ para cada $x$ y el [Teorema 5.12](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-acotacion) da $M=\sup_n\|T_n\|<\infty$. La linealidad de $T$ sale de la de los $T_n$ al pasar al límite. Para todo $x$, $\|Tx\|=\lim_n\|T_nx\|\le\liminf_n\|T_n\|\,\|x\|$.
 
 ∎
 
@@ -2473,7 +2473,7 @@ Para comprobar convergencia fuerte no hace falta mirar todos los vectores.
 
 **Proposición 5.16** (convergencia fuerte en un conjunto denso). Sean $X$ de Banach, $T_n,T\in L(X,Y)$ y $D\subseteq X$ con $\operatorname{span}D$ denso. Entonces $T_nx\to Tx$ para todo $x\in X$ si y solo si (a) $\sup_n\|T_n\|<\infty$ y (b) $T_nd\to Td$ para cada $d\in D$.
 
-**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-conv-densa).** (⇒) La (b) es obvia y la (a) es el [Teorema 5.15](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-bs). (⇐) Por linealidad, $T_nd\to Td$ en $\operatorname{span}D$. Sea $M\ge\sup_n\|T_n\|$ y $M\ge\|T\|$ ($T$ es acotado por hipótesis). Dados $x$ y $\varepsilon>0$, elige $d\in\operatorname{span}D$ con $\|x-d\|<\varepsilon/3M$ y luego $N$ con $\|T_nd-Td\|<\varepsilon/3$ para $n\ge N$. Entonces $\|T_nx-Tx\|\le\|T_n(x-d)\|+\|T_nd-Td\|+\|T(d-x)\|<\varepsilon$. $\blacksquare$
+**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-conv-densa).** (⇒) La (b) es obvia y la (a) es el [Teorema 5.15](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-bs). (⇐) Por linealidad, $T_nd\to Td$ en $\operatorname{span}D$. Sea $M\ge\sup_n\|T_n\|$ y $M\ge\|T\|$ ($T$ es acotado por hipótesis). Dados $x$ y $\varepsilon>0$, elige $d\in\operatorname{span}D$ con $\|x-d\|<\varepsilon/3M$ y luego $N$ con $\|T_nd-Td\|<\varepsilon/3$ para $n\ge N$. Entonces $\|T_nx-Tx\|\le\|T_n(x-d)\|+\|T_nd-Td\|+\|T(d-x)\|<\varepsilon$.
 
 ∎
 
@@ -2517,7 +2517,7 @@ $$
 
 **Lema 5.18** (la norma de $\varphi_n$ es la constante de Lebesgue). $\varphi_n\in L(C_{2\pi},\mathbb C)$ y $\|\varphi_n\|=L_n:=\dfrac1{2\pi}\displaystyle\int_{-\pi}^{\pi}|D_n(t)|\,dt=\dfrac1\pi\int_0^\pi|D_n(t)|\,dt$, la **constante de Lebesgue** (*Lebesgue constant*).
 
-**Demostración · [Lema 5.18](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-norma-phin).** De [(5.3)](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#eq:af05-phin), $|\varphi_n(f)|\le\|f\|_\infty\cdot\frac1{2\pi}\int|D_n|$: $\varphi_n$ es lineal y acotada con $\|\varphi_n\|\le L_n$. Para la desigualdad contraria, $D_n$ es real y tiene $2n$ ceros en un período, así que $\operatorname{sgn}D_n$ es continua salvo en esos puntos. Dado $\delta>0$, hay una $g$ continua y periódica con $|g|\le1$ que coincide con $\operatorname{sgn}D_n$ salvo en un conjunto de medida menor que $\delta$ (se redondean las esquinas en torno a los ceros). Como $|D_n|\le2n+1$, $\bigl|\int gD_n-\int|D_n|\bigr|\le2(2n+1)\delta$, y $\|\varphi_n\|\ge|\varphi_n(g)|\ge L_n-\frac{(2n+1)\delta}\pi$. Haciendo $\delta\to0$, $\|\varphi_n\|\ge L_n$. $\blacksquare$
+**Demostración · [Lema 5.18](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-norma-phin).** De [(5.3)](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#eq:af05-phin), $|\varphi_n(f)|\le\|f\|_\infty\cdot\frac1{2\pi}\int|D_n|$: $\varphi_n$ es lineal y acotada con $\|\varphi_n\|\le L_n$. Para la desigualdad contraria, $D_n$ es real y tiene $2n$ ceros en un período, así que $\operatorname{sgn}D_n$ es continua salvo en esos puntos. Dado $\delta>0$, hay una $g$ continua y periódica con $|g|\le1$ que coincide con $\operatorname{sgn}D_n$ salvo en un conjunto de medida menor que $\delta$ (se redondean las esquinas en torno a los ceros). Como $|D_n|\le2n+1$, $\bigl|\int gD_n-\int|D_n|\bigr|\le2(2n+1)\delta$, y $\|\varphi_n\|\ge|\varphi_n(g)|\ge L_n-\frac{(2n+1)\delta}\pi$. Haciendo $\delta\to0$, $\|\varphi_n\|\ge L_n$.
 
 ∎
 
@@ -2531,7 +2531,7 @@ En particular $L_n\to\infty$.
 
 **Demostración · [Proposición 5.19](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-cota-Ln).** *Cota inferior.* Como $\operatorname{sen}(t/2)\le t/2$ en $[0,\pi]$, $L_n\ge\frac2\pi\int_0^\pi\frac{|\operatorname{sen}((n+\frac12)t)|}{t}\,dt=\frac2\pi\int_0^{(n+\frac12)\pi}\frac{|\operatorname{sen}u|}u\,du$ (con $u=(n+\tfrac12)t$). Esa integral cubre los intervalos $[(k-1)\pi,k\pi]$ para $k=1,\dots,n$, y en cada uno $\frac1u\ge\frac1{k\pi}$ y $\int|\operatorname{sen}u|\,du=2$. Entonces $L_n\ge\frac2\pi\sum_{k=1}^n\frac2{k\pi}=\frac4{\pi^2}\sum_{k=1}^n\frac1k\ge\frac4{\pi^2}\ln(n+1)$, porque $\sum_{k\le n}1/k\ge\int_1^{n+1}dx/x$.
 
-*Cota superior.* En $[0,\pi]$, $\operatorname{sen}(t/2)\ge t/\pi$, y por tanto $|D_n(t)|\le\pi/t$; además $|D_n(t)|\le2n+1$. Partiendo en $t_0=\pi/(2n+1)$: $\int_0^\pi|D_n|\le\int_0^{t_0}(2n+1)\,dt+\int_{t_0}^\pi\frac\pi t\,dt=\pi+\pi\ln(2n+1)$. Dividiendo por $\pi$ queda la cota. $\blacksquare$
+*Cota superior.* En $[0,\pi]$, $\operatorname{sen}(t/2)\ge t/\pi$, y por tanto $|D_n(t)|\le\pi/t$; además $|D_n(t)|\le2n+1$. Partiendo en $t_0=\pi/(2n+1)$: $\int_0^\pi|D_n|\le\int_0^{t_0}(2n+1)\,dt+\int_{t_0}^\pi\frac\pi t\,dt=\pi+\pi\ln(2n+1)$. Dividiendo por $\pi$ queda la cota.
 
 ∎
 
@@ -2541,17 +2541,17 @@ Con los valores de la práctica: $L_{10}=2{,}223357$ cae entre $0{,}9718$ y $4{,
 
 **Teorema 5.20** (series de Fourier que divergen). Existe $f\in C_{2\pi}$ cuya sucesión de sumas parciales en el origen no está acotada: $\sup_n|S_nf(0)|=\infty$. Más aún, esas funciones forman un subconjunto residual de $C_{2\pi}$.
 
-**Demostración · [Teorema 5.20](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-fourier-diverge).** Los $\varphi_n=S_n(\cdot)(0)$ son funcionales acotadas en el Banach $C_{2\pi}$, con $\|\varphi_n\|=L_n\ge\frac4{\pi^2}\ln(n+1)\to\infty$ por el [Lema 5.18](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-norma-phin) y la [Proposición 5.19](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-cota-Ln). Así $\sup_n\|\varphi_n\|=\infty$, y la [Teorema 5.13](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-condensacion) da que $\{f:\ \sup_n|\varphi_n(f)|=\infty\}$ es residual. $\blacksquare$
+**Demostración · [Teorema 5.20](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-fourier-diverge).** Los $\varphi_n=S_n(\cdot)(0)$ son funcionales acotadas en el Banach $C_{2\pi}$, con $\|\varphi_n\|=L_n\ge\frac4{\pi^2}\ln(n+1)\to\infty$ por el [Lema 5.18](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-norma-phin) y la [Proposición 5.19](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-cota-Ln). Así $\sup_n\|\varphi_n\|=\infty$, y la [Teorema 5.13](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-condensacion) da que $\{f:\ \sup_n|\varphi_n(f)|=\infty\}$ es residual.
 
 ∎
 
 **Corolario 5.21** (divergencia en un conjunto numerable). Dado un conjunto numerable $Q\subseteq\mathbb R$ (por ejemplo, los racionales), existe $f\in C_{2\pi}$ cuya serie de Fourier tiene sumas parciales no acotadas, y por tanto diverge, en cada punto de $Q$.
 
-**Demostración · [Corolario 5.21](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-fourier-numerable).** Para $q\in Q$, la traslación $\tau_qf(x)=f(x+q)$ es una isometría lineal sobre $C_{2\pi}$, un homeomorfismo, y $S_nf(q)=S_n(\tau_qf)(0)$. Entonces $R_q=\{f:\ \sup_n|S_nf(q)|=\infty\}=\tau_q^{-1}(R_0)$ es residual si $R_0$ lo es. Una intersección numerable de residuales es residual (su complemento es unión numerable de flacos), y no vacía por el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b). $\blacksquare$
+**Demostración · [Corolario 5.21](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-fourier-numerable).** Para $q\in Q$, la traslación $\tau_qf(x)=f(x+q)$ es una isometría lineal sobre $C_{2\pi}$, un homeomorfismo, y $S_nf(q)=S_n(\tau_qf)(0)$. Entonces $R_q=\{f:\ \sup_n|S_nf(q)|=\infty\}=\tau_q^{-1}(R_0)$ es residual si $R_0$ lo es. Una intersección numerable de residuales es residual (su complemento es unión numerable de flacos), y no vacía por el [Corolario 5.7](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html#af05-baire-uso) (b).
 
 ∎
 
-Du Bois-Reymond dio en 1873 el primer ejemplo explícito; este argumento prescinde de construirlo. La culpa es del núcleo, que oscila y cambia de signo: Fejér mostró en 1904 que los **promedios de Cesàro** (*Cesàro means*) de las sumas parciales, que usan un núcleo positivo de integral 1, convergen uniformemente para toda $f\in C_{2\pi}$. Para funciones suaves, las propias sumas parciales convergen: eso está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html). Y entre las dos cosas, Kolmogorov dio en 1923 una $f\in L^1$ cuya serie de Fourier diverge en casi todo punto, mientras que Carleson probó en 1966 que para $f\in L^2$ la serie converge en casi todo punto.
+Du Bois-Reymond dio en 1873 el primer ejemplo explícito; este argumento prescinde de construirlo. La culpa es del núcleo, que oscila y cambia de signo: Fejér mostró en 1904 que los **promedios de Cesàro** (*Cesàro means*) de las sumas parciales, que usan un núcleo positivo de integral 1, convergen uniformemente para toda $f\in C_{2\pi}$. Para funciones suaves, las propias sumas parciales convergen: eso está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/04-series-de-fourier.html). Y entre las dos cosas, Kolmogorov dio en 1923 una $f\in L^1$ cuya serie de Fourier diverge en casi todo punto, mientras que Carleson probó en 1966 que para $f\in L^2$ la serie converge en casi todo punto.
 
 ### Práctica (en la terminal): Calcula la constante de Lebesgue y mira que no tiene cota
 
@@ -2789,7 +2789,7 @@ $$
 
 La serie $\sum x_k$ es absolutamente convergente, con $\sum\|x_k\|<\tfrac12+\tfrac12=1$ (la primera desigualdad es estricta). Como $X$ es de Banach, toda serie absolutamente convergente converge ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)): existe $x=\sum x_k$ y $\|x\|\le\sum\|x_k\|<1$, es decir, $x\in U_X$. Como $T$ es continua, $Tx=\lim_kT(x_1+\dots+x_k)=y$ por la [(6.3)](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#eq:af06-iteracion). Así $B_Y(0,\varepsilon/2)\subseteq T(U_X)$, que es la [(6.1)](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#eq:af06-bola) con $\delta=\varepsilon/2$.
 
-*Paso 3: $T$ es abierta.* Sea $U\subseteq X$ abierto y $x\in U$, con $B(x,r)\subseteq U$. Entonces $T(U)\supseteq Tx+T(B(0,r))=Tx+rT(U_X)\supseteq B_Y(Tx,r\delta)$. Cada punto de $T(U)$ tiene una bola dentro de $T(U)$, y $T(U)$ es abierto. $\blacksquare$
+*Paso 3: $T$ es abierta.* Sea $U\subseteq X$ abierto y $x\in U$, con $B(x,r)\subseteq U$. Entonces $T(U)\supseteq Tx+T(B(0,r))=Tx+rT(U_X)\supseteq B_Y(Tx,r\delta)$. Cada punto de $T(U)$ tiene una bola dentro de $T(U)$, y $T(U)$ es abierto.
 
 ∎
 
@@ -2797,7 +2797,7 @@ La serie $\sum x_k$ es absolutamente convergente, con $\sum\|x_k\|<\tfrac12+\tfr
 
 **Corolario 6.3** (preimágenes de tamaño controlado). Con las hipótesis del teorema, hay $M>0$ (basta $M=2/\delta$, con el $\delta$ del teorema) tal que para todo $y\in Y$ existe $x\in X$ con $Tx=y$ y $\|x\|\le M\|y\|$.
 
-**Demostración · [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada).** Si $y=0$, sirve $x=0$. Si $y\neq0$, sea $y'=\dfrac{\delta}{2\|y\|}\,y$, de norma $\delta/2<\delta$. Por el teorema hay $x'$ con $Tx'=y'$ y $\|x'\|<1$. Entonces $x=\dfrac{2\|y\|}{\delta}\,x'$ cumple $Tx=y$ y $\|x\|<\dfrac2\delta\|y\|$. $\blacksquare$
+**Demostración · [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada).** Si $y=0$, sirve $x=0$. Si $y\neq0$, sea $y'=\dfrac{\delta}{2\|y\|}\,y$, de norma $\delta/2<\delta$. Por el teorema hay $x'$ con $Tx'=y'$ y $\|x'\|<1$. Entonces $x=\dfrac{2\|y\|}{\delta}\,x'$ cumple $Tx=y$ y $\|x\|<\dfrac2\delta\|y\|$.
 
 ∎
 
@@ -2809,7 +2809,7 @@ Una biyección lineal siempre tiene una inversa lineal. Lo que no está garantiz
 
 **Teorema 6.5** (de la inversa acotada). Sean $X$ e $Y$ espacios de Banach y $T\in L(X,Y)$ biyectivo. Entonces $T^{-1}\in L(Y,X)$: es acotado, y hay $M$ con $\|T^{-1}y\|\le M\|y\|$ para todo $y$.
 
-**Demostración · [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada).** $T^{-1}$ es lineal. Dado $y$, el [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada) da un $x$ con $Tx=y$ y $\|x\|\le M\|y\|$; por la inyectividad ese $x$ es $T^{-1}y$. Así $\|T^{-1}y\|\le M\|y\|$. $\blacksquare$
+**Demostración · [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada).** $T^{-1}$ es lineal. Dado $y$, el [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada) da un $x$ con $Tx=y$ y $\|x\|\le M\|y\|$; por la inyectividad ese $x$ es $T^{-1}y$. Así $\|T^{-1}y\|\le M\|y\|$.
 
 ∎
 
@@ -2817,7 +2817,7 @@ Otra forma de decirlo es que $T$ es un **homeomorfismo** (*homeomorphism*): una 
 
 **Corolario 6.6** (operadores acotados inferiormente). Sean $X$ e $Y$ de Banach y $T\in L(X,Y)$ inyectivo. Son equivalentes: (a) la imagen $\operatorname{im}T$ es cerrada; (b) existe $c>0$ con $\|Tx\|\ge c\|x\|$ para todo $x$ (se dice que $T$ está **acotado inferiormente**, *bounded below*).
 
-**Demostración · [Corolario 6.6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-acotado-inferior).** (a)⇒(b): $\operatorname{im}T$, cerrado en un Banach, es de Banach, y $T:X\to\operatorname{im}T$ es una biyección. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\|x\|=\|T^{-1}Tx\|\le M\|Tx\|$; sirve $c=1/M$. (b)⇒(a): sea $Tx_n\to y$. Entonces $\|x_n-x_m\|\le c^{-1}\|Tx_n-Tx_m\|$, y $(x_n)$ es de Cauchy; converge a algún $x$, y por la continuidad $Tx=y$. $\blacksquare$
+**Demostración · [Corolario 6.6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-acotado-inferior).** (a)⇒(b): $\operatorname{im}T$, cerrado en un Banach, es de Banach, y $T:X\to\operatorname{im}T$ es una biyección. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\|x\|=\|T^{-1}Tx\|\le M\|Tx\|$; sirve $c=1/M$. (b)⇒(a): sea $Tx_n\to y$. Entonces $\|x_n-x_m\|\le c^{-1}\|Tx_n-Tx_m\|$, y $(x_n)$ es de Cauchy; converge a algún $x$, y por la continuidad $Tx=y$.
 
 ∎
 
@@ -2897,7 +2897,7 @@ Dos normas $\|\cdot\|_1$ y $\|\cdot\|_2$ en un espacio $X$ son **equivalentes** 
 
 **Proposición 6.7** (dos normas completas comparables). Sea $X$ un espacio vectorial con dos normas $\|\cdot\|_1$ y $\|\cdot\|_2$, ambas completas, y supón que existe $C$ con $\|x\|_2\le C\|x\|_1$ para todo $x$. Entonces las dos normas son equivalentes.
 
-**Demostración · [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables).** La identidad $I:(X,\|\cdot\|_1)\to(X,\|\cdot\|_2)$ es lineal, biyectiva y acotada, con $\|I\|\le C$. Los dos espacios son de Banach, así que por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada) su inversa también es acotada: hay $M$ con $\|x\|_1\le M\|x\|_2$. Juntas, $M^{-1}\|x\|_1\le\|x\|_2\le C\|x\|_1$. $\blacksquare$
+**Demostración · [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables).** La identidad $I:(X,\|\cdot\|_1)\to(X,\|\cdot\|_2)$ es lineal, biyectiva y acotada, con $\|I\|\le C$. Los dos espacios son de Banach, así que por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada) su inversa también es acotada: hay $M$ con $\|x\|_1\le M\|x\|_2$. Juntas, $M^{-1}\|x\|_1\le\|x\|_2\le C\|x\|_1$.
 
 ∎
 
@@ -2915,7 +2915,7 @@ El enunciado se usa casi siempre al revés: si una norma es completa y otra más
 
 **Corolario 6.9** (C[0, 1] con la norma de L¹ no es completo). La norma $\|f\|_1=\int_0^1|f|$ cumple $\|f\|_1\le\|f\|_\infty$, y no es equivalente a $\|\cdot\|_\infty$. Como $(C[0,1],\|\cdot\|_\infty)$ es completo, $(C[0,1],\|\cdot\|_1)$ no lo es.
 
-**Demostración · [Corolario 6.9](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-l1-no-completo).** La desigualdad es inmediata. Para ver que las normas no son equivalentes basta $f_n(x)=x^n$: $\|f_n\|_1=\tfrac1{n+1}\to0$, pero $\|f_n\|_\infty=1$, así que ninguna constante $c>0$ cumple $c\|f\|_\infty\le\|f\|_1$. Si la norma $\|\cdot\|_1$ fuera completa, la [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables) (con $\|\cdot\|_\infty$ en el papel de la primera norma y $\|\cdot\|_1$ en el de la segunda) obligaría a la equivalencia. $\blacksquare$
+**Demostración · [Corolario 6.9](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-l1-no-completo).** La desigualdad es inmediata. Para ver que las normas no son equivalentes basta $f_n(x)=x^n$: $\|f_n\|_1=\tfrac1{n+1}\to0$, pero $\|f_n\|_\infty=1$, así que ninguna constante $c>0$ cumple $c\|f\|_\infty\le\|f\|_1$. Si la norma $\|\cdot\|_1$ fuera completa, la [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables) (con $\|\cdot\|_\infty$ en el papel de la primera norma y $\|\cdot\|_1$ en el de la segunda) obligaría a la equivalencia.
 
 ∎
 
@@ -2939,7 +2939,7 @@ Cuando $T$ es continua, $y=\lim Tx_n=Tx$ y el gráfico es cerrado. Lo no trivial
 
 **Lema 6.10** (el producto). Si $X$ e $Y$ son de Banach, $X\times Y$ con $\|(x,y)\|=\|x\|+\|y\|$ es de Banach.
 
-**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach).** Es una norma (la suma de dos seminormas, que se anula solo en $(0,0)$). Si $((x_n,y_n))$ es de Cauchy, $\|x_n-x_m\|\le\|(x_n,y_n)-(x_m,y_m)\|$ y lo mismo en $y$, así que $(x_n)$ y $(y_n)$ son de Cauchy, y convergen a $x$ e $y$. Entonces $\|(x_n,y_n)-(x,y)\|=\|x_n-x\|+\|y_n-y\|\to0$. $\blacksquare$
+**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach).** Es una norma (la suma de dos seminormas, que se anula solo en $(0,0)$). Si $((x_n,y_n))$ es de Cauchy, $\|x_n-x_m\|\le\|(x_n,y_n)-(x_m,y_m)\|$ y lo mismo en $y$, así que $(x_n)$ y $(y_n)$ son de Cauchy, y convergen a $x$ e $y$. Entonces $\|(x_n,y_n)-(x,y)\|=\|x_n-x\|+\|y_n-y\|\to0$.
 
 ∎
 
@@ -2953,7 +2953,7 @@ Cuando $T$ es continua, $y=\lim Tx_n=Tx$ y el gráfico es cerrado. Lo no trivial
 
 **Teorema 6.11** (del gráfico cerrado). Sean $X$ e $Y$ espacios de Banach y $T:X\to Y$ lineal con gráfico cerrado. Entonces $T$ es acotado.
 
-**Demostración · [Teorema 6.11](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-grafico-cerrado).** Por el [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach), $X\times Y$ es de Banach, y $G(T)$, cerrado, también lo es. Considera $\pi_1:G(T)\to X$, $\pi_1(x,Tx)=x$. Es lineal, biyectiva (a cada $x$ le corresponde el único punto $(x,Tx)$) y acotada: $\|\pi_1(x,Tx)\|=\|x\|\le\|x\|+\|Tx\|$. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\pi_1^{-1}:x\mapsto(x,Tx)$ es acotada: hay $C$ con $\|x\|+\|Tx\|\le C\|x\|$. En particular $\|Tx\|\le C\|x\|$. $\blacksquare$
+**Demostración · [Teorema 6.11](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-grafico-cerrado).** Por el [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach), $X\times Y$ es de Banach, y $G(T)$, cerrado, también lo es. Considera $\pi_1:G(T)\to X$, $\pi_1(x,Tx)=x$. Es lineal, biyectiva (a cada $x$ le corresponde el único punto $(x,Tx)$) y acotada: $\|\pi_1(x,Tx)\|=\|x\|\le\|x\|+\|Tx\|$. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\pi_1^{-1}:x\mapsto(x,Tx)$ es acotada: hay $C$ con $\|x\|+\|Tx\|\le C\|x\|$. En particular $\|Tx\|\le C\|x\|$.
 
 ∎
 
@@ -2967,7 +2967,7 @@ Los tres teoremas, aplicación abierta, inversa acotada y gráfico cerrado, son 
 
 *Gráfico cerrado ⇒ inversa acotada.* Sea $T\in L(X,Y)$ biyectivo. Entonces $G(T^{-1})=\{(Tx,x)\}$ es el gráfico de $T$ con las coordenadas cambiadas: cerrado, porque $T$ es continua. El gráfico cerrado aplicado a $T^{-1}$ lo hace acotado.
 
-*Inversa acotada ⇒ aplicación abierta.* Sea $T\in L(X,Y)$ sobre y $N=\ker T$, cerrado. El cociente $X/N$ es de Banach ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)) y $\tilde T:X/N\to Y$, $\tilde T(x+N)=Tx$, es lineal, acotado y biyectivo. Por la inversa acotada, $\tilde T$ es un homeomorfismo y, en particular, abierto. La proyección canónica $\pi:X\to X/N$ es abierta: con la norma cociente, $\pi(B(x,r))=B(\pi(x),r)$, porque $\|\pi(y)-\pi(x)\|\le\|y-x\|$ y, si $\|\pi(z)-\pi(x)\|<r$, hay $n\in N$ con $\|(z-n)-x\|<r$, de modo que $\pi(z)=\pi(z-n)$ con $z-n\in B(x,r)$. Así $\pi$ lleva bolas en bolas y abiertos (uniones de bolas) en abiertos. Entonces $T=\tilde T\circ\pi$ es abierto. $\blacksquare$
+*Inversa acotada ⇒ aplicación abierta.* Sea $T\in L(X,Y)$ sobre y $N=\ker T$, cerrado. El cociente $X/N$ es de Banach ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)) y $\tilde T:X/N\to Y$, $\tilde T(x+N)=Tx$, es lineal, acotado y biyectivo. Por la inversa acotada, $\tilde T$ es un homeomorfismo y, en particular, abierto. La proyección canónica $\pi:X\to X/N$ es abierta: con la norma cociente, $\pi(B(x,r))=B(\pi(x),r)$, porque $\|\pi(y)-\pi(x)\|\le\|y-x\|$ y, si $\|\pi(z)-\pi(x)\|<r$, hay $n\in N$ con $\|(z-n)-x\|<r$, de modo que $\pi(z)=\pi(z-n)$ con $z-n\in B(x,r)$. Así $\pi$ lleva bolas en bolas y abiertos (uniones de bolas) en abiertos. Entonces $T=\tilde T\circ\pi$ es abierto.
 
 ∎
 
@@ -2977,7 +2977,7 @@ En la práctica, el criterio se usa así: para demostrar que $T$ es acotada bast
 
 **Proposición 6.14** (la derivada es cerrada y no acotada). Sea $D:C^1[0,\pi]\to C[0,\pi]$, $Df=f'$, con $C^1[0,\pi]$ visto como subespacio de $(C[0,\pi],\|\cdot\|_\infty)$. Entonces $D$ tiene gráfico cerrado y no es acotado.
 
-**Demostración · [Proposición 6.14](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-D-cerrado).** Sean $f_n\in C^1[0,\pi]$ con $f_n\to f$ y $f_n'\to g$, ambas uniformes. Por el teorema fundamental del cálculo, $f_n(x)=f_n(0)+\int_0^xf_n'(t)\,dt$. Al pasar al límite (la convergencia uniforme permite pasar el límite dentro de la integral), $f(x)=f(0)+\int_0^xg(t)\,dt$. Como $g$ es continua (límite uniforme de continuas, [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html)), $f$ es de clase $C^1$ con $f'=g$. Así el gráfico es cerrado. Pero $D$ no es acotado: $\|\operatorname{sen}(nx)\|_\infty=1$ y $\|D\operatorname{sen}(nx)\|_\infty=n$. $\blacksquare$
+**Demostración · [Proposición 6.14](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-D-cerrado).** Sean $f_n\in C^1[0,\pi]$ con $f_n\to f$ y $f_n'\to g$, ambas uniformes. Por el teorema fundamental del cálculo, $f_n(x)=f_n(0)+\int_0^xf_n'(t)\,dt$. Al pasar al límite (la convergencia uniforme permite pasar el límite dentro de la integral), $f(x)=f(0)+\int_0^xg(t)\,dt$. Como $g$ es continua (límite uniforme de continuas, [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html)), $f$ es de clase $C^1$ con $f'=g$. Así el gráfico es cerrado. Pero $D$ no es acotado: $\|\operatorname{sen}(nx)\|_\infty=1$ y $\|D\operatorname{sen}(nx)\|_\infty=n$.
 
 ∎
 
@@ -3005,7 +3005,7 @@ Un **proyector** (*projection*) es un operador $P\in L(X)$ con $P^2=P$. Dos sube
 
 **Demostración · [Teorema 6.15](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-proyector).** Se aplica el gráfico cerrado a $P:X\to X$, que es lineal. Sea $x_n\to x$ con $Px_n\to y$. Como $Px_n\in M$ y $M$ es cerrado, $y\in M$. Como $x_n-Px_n\in N$ y $x_n-Px_n\to x-y$, y $N$ es cerrado, $x-y\in N$. Entonces $x=y+(x-y)$ con $y\in M$ y $x-y\in N$; por la unicidad de la descomposición, $Px=y$. El gráfico es cerrado y $P$ es acotado.
 
-Recíprocamente, $\ker P$ es cerrado por la continuidad de $P$, e $\operatorname{im}P=\ker(I-P)$ (si $x=Py$, entonces $Px=P^2y=x$; y si $Px=x$, $x\in\operatorname{im}P$), que también es cerrado. Y $x=Px+(x-Px)$ da $X=\operatorname{im}P\oplus\ker P$, con $\operatorname{im}P\cap\ker P=\{0\}$ ya que $Px=x$ y $Px=0$ dan $x=0$. $\blacksquare$
+Recíprocamente, $\ker P$ es cerrado por la continuidad de $P$, e $\operatorname{im}P=\ker(I-P)$ (si $x=Py$, entonces $Px=P^2y=x$; y si $Px=x$, $x\in\operatorname{im}P$), que también es cerrado. Y $x=Px+(x-Px)$ da $X=\operatorname{im}P\oplus\ker P$, con $\operatorname{im}P\cap\ker P=\{0\}$ ya que $Px=x$ y $Px=0$ dan $x=0$.
 
 ∎
 
@@ -3015,7 +3015,7 @@ La demostración es $m=Px$ y $n=x-Px=(I-P)x$. El número $\|P\|$ es la constante
 
 **Proposición 6.17** (la norma de un proyector de R²). Sean $M$ y $N$ dos rectas de $\mathbb R^2$ por el origen que forman un ángulo $\theta\in(0,\pi)$. Entonces el proyector $P$ sobre $M$ a lo largo de $N$ cumple $\|P\|_2=1/\operatorname{sen}\theta$.
 
-**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-norma-proyector).** Gira el plano para que $M$ sea el eje horizontal: $u=(1,0)$ y $N$ está generada por $v=(\cos\theta,\operatorname{sen}\theta)$. Si $x=(x_1,x_2)=au+bv$, entonces $x_2=b\operatorname{sen}\theta$ y $x_1=a+b\cos\theta$, así que $a=x_1-x_2\cot\theta$. Entonces $Px=au=(x_1-x_2\cot\theta,\,0)$: la matriz de $P$ tiene una sola fila no nula, $(1,-\cot\theta)$. La norma espectral de una matriz con una sola fila no nula es la norma euclídea de esa fila: $\|P\|_2=\sqrt{1+\cot^2\theta}=1/\operatorname{sen}\theta$. $\blacksquare$
+**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-norma-proyector).** Gira el plano para que $M$ sea el eje horizontal: $u=(1,0)$ y $N$ está generada por $v=(\cos\theta,\operatorname{sen}\theta)$. Si $x=(x_1,x_2)=au+bv$, entonces $x_2=b\operatorname{sen}\theta$ y $x_1=a+b\cos\theta$, así que $a=x_1-x_2\cot\theta$. Entonces $Px=au=(x_1-x_2\cot\theta,\,0)$: la matriz de $P$ tiene una sola fila no nula, $(1,-\cot\theta)$. La norma espectral de una matriz con una sola fila no nula es la norma euclídea de esa fila: $\|P\|_2=\sqrt{1+\cot^2\theta}=1/\operatorname{sen}\theta$.
 
 ∎
 
@@ -3198,7 +3198,7 @@ Como $\mathbb K$ es completo, el [cap. 2](https://aaramirez.github.io/mate-anali
 
 **Proposición 7.2** (una funcional es continua si y solo si su núcleo es cerrado). Sea $f:X\to\mathbb K$ lineal y no nula. Entonces $f$ es continua si y solo si $\ker f$ es cerrado.
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-nucleo-cerrado).** (⇒) $\ker f=f^{-1}(\{0\})$ es la preimagen de un cerrado por una continua. (⇐) Sea $x_0$ con $f(x_0)=1$ (existe, escalando). Como $x_0\notin\ker f$, que es cerrado, hay $r>0$ con $B(x_0,r)\cap\ker f=\varnothing$. Afirmo que $|f(u)|<1$ si $\|u\|<r$. Si no, hay $u$ con $\|u\|<r$ y $|f(u)|\ge1$; el vector $v=x_0-u/f(u)$ cumple $f(v)=1-1=0$, o sea $v\in\ker f$, y $\|x_0-v\|=\|u\|/|f(u)|<r$: contradice $B(x_0,r)\cap\ker f=\varnothing$. Luego $|f(u)|<1$ en la bola de radio $r$ y, por homogeneidad, $|f(x)|\le\|x\|/r$ para todo $x$: $f$ es acotada. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-nucleo-cerrado).** (⇒) $\ker f=f^{-1}(\{0\})$ es la preimagen de un cerrado por una continua. (⇐) Sea $x_0$ con $f(x_0)=1$ (existe, escalando). Como $x_0\notin\ker f$, que es cerrado, hay $r>0$ con $B(x_0,r)\cap\ker f=\varnothing$. Afirmo que $|f(u)|<1$ si $\|u\|<r$. Si no, hay $u$ con $\|u\|<r$ y $|f(u)|\ge1$; el vector $v=x_0-u/f(u)$ cumple $f(v)=1-1=0$, o sea $v\in\ker f$, y $\|x_0-v\|=\|u\|/|f(u)|<r$: contradice $B(x_0,r)\cap\ker f=\varnothing$. Luego $|f(u)|<1$ en la bola de radio $r$ y, por homogeneidad, $|f(x)|\le\|x\|/r$ para todo $x$: $f$ es acotada.
 
 ∎
 
@@ -3236,7 +3236,7 @@ $$
 
 Dividiendo (si la suma no es cero), $\big(\sum_{n\le N}|y_n|^q\big)^{1/q}\le\|f\|$ para todo $N$, y al hacer $N\to\infty$, $\|y\|_q\le\|f\|$.
 
-Ahora $f$ y $f_y$ coinciden en cada $e_n$ y por linealidad en $c_{00}$, las sucesiones finitas. Ese subespacio es denso en $\ell^p$ cuando $p<\infty$: $\|x-(x_1,\dots,x_N,0,\dots)\|_p^p=\sum_{n>N}|x_n|^p\to0$. Dos funciones continuas que coinciden en un denso son iguales: $f=f_y$. La unicidad de $y$ viene de $y_n=f(e_n)$. $\blacksquare$
+Ahora $f$ y $f_y$ coinciden en cada $e_n$ y por linealidad en $c_{00}$, las sucesiones finitas. Ese subespacio es denso en $\ell^p$ cuando $p<\infty$: $\|x-(x_1,\dots,x_N,0,\dots)\|_p^p=\sum_{n>N}|x_n|^p\to0$. Dos funciones continuas que coinciden en un denso son iguales: $f=f_y$. La unicidad de $y$ viene de $y_n=f(e_n)$.
 
 ∎
 
@@ -3351,7 +3351,7 @@ El paso de densidad del teorema anterior pide $p<\infty$ y falla para $\ell^\inf
 
 *Igualdad.* Sea $x^N=(\operatorname{sgn}y_1,\dots,\operatorname{sgn}y_N,0,0,\dots)$, que está en $c_0$ con $\|x^N\|_\infty\le1$. Entonces $f_y(x^N)=\sum_{n\le N}|y_n|$, que tiende a $\|y\|_1$ cuando $N\to\infty$: $\|f_y\|\ge\|y\|_1$.
 
-*Sobre.* Sea $f\in c_0^*$ y $y_n=f(e_n)$. Con los mismos $x^N$, $\sum_{n\le N}|y_n|=f(x^N)\le\|f\|$ para todo $N$, así que $y\in\ell^1$ con $\|y\|_1\le\|f\|$. Las funcionales $f$ y $f_y$ coinciden en $c_{00}$, que es denso en $c_0$: la cola $\sup_{n>N}|x_n|$ de una sucesión que va a $0$ tiende a $0$. Por continuidad, $f=f_y$. $\blacksquare$
+*Sobre.* Sea $f\in c_0^*$ y $y_n=f(e_n)$. Con los mismos $x^N$, $\sum_{n\le N}|y_n|=f(x^N)\le\|f\|$ para todo $N$, así que $y\in\ell^1$ con $\|y\|_1\le\|f\|$. Las funcionales $f$ y $f_y$ coinciden en $c_{00}$, que es denso en $c_0$: la cola $\sup_{n>N}|x_n|$ de una sucesión que va a $0$ tiende a $0$. Por continuidad, $f=f_y$.
 
 ∎
 
@@ -3385,7 +3385,7 @@ $$
 f(x)=Lf(\mathbb 1)+\sum_nf(e_n)(x_n-L)=L\Big(f(\mathbb 1)-\sum_nf(e_n)\Big)+\sum_nf(e_n)x_n=g_y(x).\tag{7.5}
 $$
 
-Así $f=g_y$, y $\|f\|=\|g_y\|=\|y\|_1$ por la igualdad ya probada. $\blacksquare$
+Así $f=g_y$, y $\|f\|=\|g_y\|=\|y\|_1$ por la igualdad ya probada.
 
 ∎
 
@@ -3415,7 +3415,7 @@ $$
 
 y como $\int_{E_n}|g|^q<\infty$, $\big(\int_{E_n}|g|^q\big)^{1/q}\le\|f\|$. Por convergencia monótona, $\|g\|_q\le\|f\|$.
 
-*Paso 4: cierre.* Las acotadas son densas en $L^p$ si $p<\infty$, y $f$ y $f_g$ son continuas ($|f_g(h)|\le\|g\|_q\|h\|_p$ por Hölder) y coinciden en ellas: $f=f_g$. Y $\|g\|_q\le\|f\|=\|f_g\|\le\|g\|_q$ da la igualdad de normas. Como $f_g$ es lineal e isométrica en $g$, $g$ es única. $\blacksquare$
+*Paso 4: cierre.* Las acotadas son densas en $L^p$ si $p<\infty$, y $f$ y $f_g$ son continuas ($|f_g(h)|\le\|g\|_q\|h\|_p$ por Hölder) y coinciden en ellas: $f=f_g$. Y $\|g\|_q\le\|f\|=\|f_g\|\le\|g\|_q$ da la igualdad de normas. Como $f_g$ es lineal e isométrica en $g$, $g$ es única.
 
 ∎
 
@@ -3434,7 +3434,7 @@ La sección 2 dejó fuera $p=\infty$, y con razón: $c_{00}$ no es denso en $\el
 
 *Una funcional que no es de ese tipo.* En el subespacio $c\subset\ell^\infty$ de las convergentes, el límite $\lim:c\to\mathbb K$ es lineal con $|\lim x|\le\|x\|_\infty$ y $\lim\mathbb 1=1$, de modo que tiene norma $1$. Por Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html), versión para normados) se extiende a una $f\in(\ell^\infty)^*$ con $\|f\|=1$. Entonces $f(e_n)=\lim e_n=0$ para todo $n$ y $f(\mathbb 1)=1$.
 
-*No es sobre.* Si $f=f_y$ con $y\in\ell^1$, entonces $y_n=f_y(e_n)=f(e_n)=0$ para todo $n$, o sea $y=0$ y $f=0$, en contradicción con $f(\mathbb 1)=1$. $\blacksquare$
+*No es sobre.* Si $f=f_y$ con $y\in\ell^1$, entonces $y_n=f_y(e_n)=f(e_n)=0$ para todo $n$, o sea $y=0$ y $f=0$, en contradicción con $f(\mathbb 1)=1$.
 
 ∎
 
@@ -3446,13 +3446,13 @@ Lo anterior dice que $y\mapsto f_y$ no es sobre. Falta decir que **ningún** iso
 
 **Lema 7.12** (dual separable implica espacio separable). Si $X^*$ es separable, $X$ es separable.
 
-**Demostración · [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep).** Sea $\{f_n\}$ denso en la esfera unitaria de $X^*$. Por la definición de norma, hay $x_n\in X$ con $\|x_n\|=1$ y $|f_n(x_n)|>\tfrac12$. Sea $M$ la clausura del subespacio generado por los $x_n$. Si $M\ne X$, hay $f\in X^*$ con $\|f\|=1$ y $f|_M=0$: se toma $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$, se define $f(m+tx_0)=td$ en $M\oplus\mathbb Kx_0$, que cumple $|f|\le\|\cdot\|$ porque $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d$, se extiende por Hahn-Banach y se normaliza. Elige $n$ con $\|f-f_n\|<\tfrac14$. Como $f(x_n)=0$, $|f_n(x_n)|=|(f_n-f)(x_n)|<\tfrac14$, que contradice $|f_n(x_n)|>\tfrac12$. Así $M=X$, y las combinaciones lineales de los $x_n$ con coeficientes racionales (numerables) son densas. $\blacksquare$
+**Demostración · [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep).** Sea $\{f_n\}$ denso en la esfera unitaria de $X^*$. Por la definición de norma, hay $x_n\in X$ con $\|x_n\|=1$ y $|f_n(x_n)|>\tfrac12$. Sea $M$ la clausura del subespacio generado por los $x_n$. Si $M\ne X$, hay $f\in X^*$ con $\|f\|=1$ y $f|_M=0$: se toma $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$, se define $f(m+tx_0)=td$ en $M\oplus\mathbb Kx_0$, que cumple $|f|\le\|\cdot\|$ porque $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d$, se extiende por Hahn-Banach y se normaliza. Elige $n$ con $\|f-f_n\|<\tfrac14$. Como $f(x_n)=0$, $|f_n(x_n)|=|(f_n-f)(x_n)|<\tfrac14$, que contradice $|f_n(x_n)|>\tfrac12$. Así $M=X$, y las combinaciones lineales de los $x_n$ con coeficientes racionales (numerables) son densas.
 
 ∎
 
 **Corolario 7.13** (ℓ¹ no es el dual de ℓ∞, ni siquiera salvo isomorfismo). $\ell^\infty$ no es separable, así que $(\ell^\infty)^*$ no es separable y no es isomorfo a $\ell^1$, que sí lo es.
 
-**Demostración · [Corolario 7.13](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-linf-no-l1).** Para $A\subseteq\mathbb N$, $\mathbb 1_A\in\ell^\infty$, y $\|\mathbb 1_A-\mathbb 1_B\|_\infty=1$ si $A\ne B$. Las bolas $B(\mathbb 1_A,\tfrac12)$ son disjuntas y hay tantas como subconjuntos de $\mathbb N$, una cantidad no numerable; un conjunto denso tiene un punto en cada una. Luego $\ell^\infty$ no es separable. Si $(\ell^\infty)^*$ fuera separable, el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) daría $\ell^\infty$ separable; no lo es. $\ell^1$ es separable (las sucesiones finitas con coeficientes racionales son densas), y un isomorfismo lineal continuo conserva la separabilidad. $\blacksquare$
+**Demostración · [Corolario 7.13](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-linf-no-l1).** Para $A\subseteq\mathbb N$, $\mathbb 1_A\in\ell^\infty$, y $\|\mathbb 1_A-\mathbb 1_B\|_\infty=1$ si $A\ne B$. Las bolas $B(\mathbb 1_A,\tfrac12)$ son disjuntas y hay tantas como subconjuntos de $\mathbb N$, una cantidad no numerable; un conjunto denso tiene un punto en cada una. Luego $\ell^\infty$ no es separable. Si $(\ell^\infty)^*$ fuera separable, el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) daría $\ell^\infty$ separable; no lo es. $\ell^1$ es separable (las sucesiones finitas con coeficientes racionales son densas), y un isomorfismo lineal continuo conserva la separabilidad.
 
 ∎
 
@@ -3474,7 +3474,7 @@ El espacio $X$ es **reflexivo** (*reflexive*) si $J$ es sobreyectiva, es decir, 
 
 **Proposición 7.15** (J es una isometría). $J$ es lineal y $\|Jx\|=\|x\|$ para todo $x$. En particular es inyectiva, y $J(X)$ es una copia de $X$ dentro de $X^{**}$.
 
-**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-J-isometria).** Linealidad: $(J(x+\lambda z))(f)=f(x)+\lambda f(z)$. Cota: $|(Jx)(f)|=|f(x)|\le\|f\|\|x\|$, luego $\|Jx\|\le\|x\|$. Igualdad: para $x\ne0$, Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)) da $f\in X^*$ con $\|f\|=1$ y $f(x)=\|x\|$; entonces $\|Jx\|\ge|(Jx)(f)|=\|x\|$. $\blacksquare$
+**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-J-isometria).** Linealidad: $(J(x+\lambda z))(f)=f(x)+\lambda f(z)$. Cota: $|(Jx)(f)|=|f(x)|\le\|f\|\|x\|$, luego $\|Jx\|\le\|x\|$. Igualdad: para $x\ne0$, Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)) da $f\in X^*$ con $\|f\|=1$ y $f(x)=\|x\|$; entonces $\|Jx\|\ge|(Jx)(f)|=\|x\|$.
 
 ∎
 
@@ -3492,7 +3492,7 @@ $$
 \xi(f_y)=\sum x_ny_n=f_y(x)=(Jx)(f_y).\tag{7.8}
 $$
 
-Como todas las funcionales de $\ell^p$ son de la forma $f_y$, $\xi=Jx$. $\blacksquare$
+Como todas las funcionales de $\ell^p$ son de la forma $f_y$, $\xi=Jx$.
 
 ∎
 
@@ -3502,7 +3502,7 @@ Del otro lado quedan los que no son reflexivos, donde el bidual es estrictamente
 
 **Demostración · [Proposición 7.17](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-no-reflexivos).** *$c_0$.* Por el [Teorema 7.7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-c0), $c_0^*=\ell^1$, y por la sección 2, $(\ell^1)^*=\ell^\infty$ con $z\in\ell^\infty$ actuando por $y\mapsto\sum z_ny_n$. Para $x\in c_0$, $(Jx)(f_y)=f_y(x)=\sum x_ny_n$: bajo estas identificaciones $Jx$ es la propia sucesión $x\in\ell^\infty$. Así $J(c_0)=c_0\subsetneq\ell^\infty=c_0^{**}$: la constante $\mathbb 1$ no es de la forma $Jx$.
 
-*$\ell^1$.* Es separable, y su dual $(\ell^1)^*=\ell^\infty$ no lo es (corolario de la sección 5). Si $\ell^1$ fuera reflexivo, $(\ell^1)^{**}\cong\ell^1$ sería separable, y el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) aplicado a $X=(\ell^1)^*$ daría $(\ell^1)^*$ separable: contradicción. $\blacksquare$
+*$\ell^1$.* Es separable, y su dual $(\ell^1)^*=\ell^\infty$ no lo es (corolario de la sección 5). Si $\ell^1$ fuera reflexivo, $(\ell^1)^{**}\cong\ell^1$ sería separable, y el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) aplicado a $X=(\ell^1)^*$ daría $(\ell^1)^*$ separable: contradicción.
 
 ∎
 
@@ -3681,7 +3681,7 @@ La base de Schauder es una sucesión **ordenada**: el orden de los términos ent
 
 **Lema 8.4** (las coordenadas son lineales). Si $(e_n)$ es una base de Schauder, los $e_n^*$ y los $P_N$ son lineales, $e_n^*(e_m)=\delta_{nm}$ y $P_NP_M=P_{\min(N,M)}$.
 
-**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-coordenadas).** Si $x=\sum a_ne_n$ e $y=\sum b_ne_n$, entonces $\alpha x+\beta y=\sum(\alpha a_n+\beta b_n)e_n$, porque el límite de sumas parciales es lineal. Por la unicidad, $e_n^*(\alpha x+\beta y)=\alpha a_n+\beta b_n$. El vector $e_m$ se escribe como la serie con un solo término $1\cdot e_m$ y, por la unicidad, esa es su expansión: $e_n^*(e_m)=\delta_{nm}$. Los proyectores son lineales por serlo los $e_n^*$, y $P_N$ no cambia los $n\le N$ ni toca la suma de los demás, así que $P_NP_M=P_{\min(N,M)}$. $\blacksquare$
+**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-coordenadas).** Si $x=\sum a_ne_n$ e $y=\sum b_ne_n$, entonces $\alpha x+\beta y=\sum(\alpha a_n+\beta b_n)e_n$, porque el límite de sumas parciales es lineal. Por la unicidad, $e_n^*(\alpha x+\beta y)=\alpha a_n+\beta b_n$. El vector $e_m$ se escribe como la serie con un solo término $1\cdot e_m$ y, por la unicidad, esa es su expansión: $e_n^*(e_m)=\delta_{nm}$. Los proyectores son lineales por serlo los $e_n^*$, y $P_N$ no cambia los $n\le N$ ni toca la suma de los demás, así que $P_NP_M=P_{\min(N,M)}$.
 
 ∎
 
@@ -3697,7 +3697,7 @@ Entre las dos nociones hay una diferencia de fondo. Si el espacio es completo, u
 
 **Proposición 8.5** (Hamel y completitud). Un espacio de Banach de dimensión infinita no tiene ninguna base de Hamel numerable.
 
-**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-hamel-no-numerable).** Es el corolario (b) de la sección de Baire del [cap. 5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html), con la misma idea: $X=\bigcup_nF_n$ con $F_n=\operatorname{span}(h_1,\dots,h_n)$, cada $F_n$ cerrado por tener dimensión finita ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y sin interior por ser propio, lo que prohíbe el teorema de Baire. $\blacksquare$
+**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-hamel-no-numerable).** Es el corolario (b) de la sección de Baire del [cap. 5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html), con la misma idea: $X=\bigcup_nF_n$ con $F_n=\operatorname{span}(h_1,\dots,h_n)$, cada $F_n$ cerrado por tener dimensión finita ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y sin interior por ser propio, lo que prohíbe el teorema de Baire.
 
 ∎
 
@@ -3721,7 +3721,7 @@ porque es el resto de una serie convergente. Si $x\in c_0$, $\|x-P_Nx\|_\infty=\
 
 *Unicidad.* En ambos espacios $|y_m|\le\|y\|$ para toda coordenada $m$, así que $y\mapsto y_m$ es continua. Si $x=\sum a_ne_n$ converge en norma, la coordenada $m$ de las sumas parciales, que vale $a_m$ en cuanto $N\ge m$, converge a la de $x$: $a_m=x_m$.
 
-*Norma.* $\|P_Nx\|$ es la norma de un trozo de $x$, así que $\|P_Nx\|\le\|x\|$ y la igualdad se da en $e_1$. $\blacksquare$
+*Norma.* $\|P_Nx\|$ es la norma de un trozo de $x$, así que $\|P_Nx\|\le\|x\|$ y la igualdad se da en $e_1$.
 
 ∎
 
@@ -3765,7 +3765,7 @@ $$
 
 (b) $I_0f=f(0)\cdot1+(f(1)-f(0))\,x$. (c) $\|f-I_jf\|_\infty\le\omega_f(2^{-j})$, donde $\omega_f(\delta)=\sup\{|f(x)-f(y)|:|x-y|\le\delta\}$ es el **módulo de continuidad** (*modulus of continuity*).
 
-**Demostración · [Lema 8.10](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-interp-lema).** (a) La diferencia $D=I_{j+1}f-I_jf$ es continua y lineal en cada mitad de cada celda $[a,b]$ de largo $2^{-j}$. En los extremos $a,b$ vale $0$ (ambas interpolantes valen $f$ allí), y en el punto medio vale $f(m)-I_jf(m)=f(m)-\tfrac{f(a)+f(b)}2=c_{j,k}$. Una función lineal a trozos con esos tres valores es $c_{j,k}\,s_{j,k}$ sobre la celda. (b) es la recta por $(0,f(0))$ y $(1,f(1))$. (c) Para $x\in[a,b]$, $I_jf(x)$ es un promedio ponderado de $f(a)$ y $f(b)$, y ambos distan de $f(x)$ a lo más $\omega_f(2^{-j})$. $\blacksquare$
+**Demostración · [Lema 8.10](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-interp-lema).** (a) La diferencia $D=I_{j+1}f-I_jf$ es continua y lineal en cada mitad de cada celda $[a,b]$ de largo $2^{-j}$. En los extremos $a,b$ vale $0$ (ambas interpolantes valen $f$ allí), y en el punto medio vale $f(m)-I_jf(m)=f(m)-\tfrac{f(a)+f(b)}2=c_{j,k}$. Una función lineal a trozos con esos tres valores es $c_{j,k}\,s_{j,k}$ sobre la celda. (b) es la recta por $(0,f(0))$ y $(1,f(1))$. (c) Para $x\in[a,b]$, $I_jf(x)$ es un promedio ponderado de $f(a)$ y $f(b)$, y ambos distan de $f(x)$ a lo más $\omega_f(2^{-j})$.
 
 ∎
 
@@ -3785,7 +3785,7 @@ La idea: cada nivel agrega una tienda por celda, que corrige la poligonal justo 
 
 *Unicidad.* Supongamos $f=a_0\cdot1+a_1x+\sum_{j,k}a_{j,k}s_{j,k}$ con convergencia uniforme, en particular puntual. Las tiendas valen $0$ en $0$ y en $1$: evaluando, $a_0=f(0)$ y $a_0+a_1=f(1)$. Sea $m$ el punto medio de una celda del nivel $j$, es decir, un nodo de $I_{j+1}$ que no es de $I_j$. Todas las tiendas de niveles $j'>j$ valen $0$ en $m$, porque $m$ es un múltiplo de $2^{-j'}$ y esas tiendas se anulan en todos los puntos $k2^{-j'}$ (su vértice está en un múltiplo impar de $2^{-j'-1}$); y de las del nivel $j$, solo $s_{j,k}$ vale algo en $m$, y vale $1$. Entonces $f(m)=(\text{lo ya determinado por los niveles}<j)+a_{j,k}$, de donde $a_{j,k}$ queda determinado por $f$ y por los coeficientes de niveles menores. Por inducción, $a_{j,k}=c_{j,k}(f)$.
 
-*Norma.* Cada valor de $I_jf$ en una celda es un promedio de valores de $f$, así que $|I_jf|\le\|f\|_\infty$; lo mismo para $I_{j+1}f$, y por tanto para toda suma parcial intermedia. Las dos primeras, $f(0)\cdot1$ e $I_0f$, también cumplen $\|\cdot\|\le\|f\|_\infty$. $\blacksquare$
+*Norma.* Cada valor de $I_jf$ en una celda es un promedio de valores de $f$, así que $|I_jf|\le\|f\|_\infty$; lo mismo para $I_{j+1}f$, y por tanto para toda suma parcial intermedia. Las dos primeras, $f(0)\cdot1$ e $I_0f$, también cumplen $\|\cdot\|\le\|f\|_\infty$.
 
 ∎
 
@@ -3833,7 +3833,7 @@ $$
 \|f-E_jf\|_p\le\|f-g\|_p+\|g-E_jg\|_p+\|E_j(g-f)\|_p\le2\varepsilon+\|g-E_jg\|_p,\tag{8.7}
 $$
 
-que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
+que es menor que $3\varepsilon$ para $j$ grande.
 
 ∎
 
@@ -3849,7 +3849,7 @@ que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
 
 *Unicidad.* Si $f=\sum a_{j,k}\psi_{j,k}+a\cdot1$ converge en $L^p$, entonces converge contra la función acotada $\psi_{j,k}$, que está en $L^q$ (Hölder): $\langle S_n,\psi_{j,k}\rangle\to\langle f,\psi_{j,k}\rangle$. Pero para $n$ grande, $\langle S_n,\psi_{j,k}\rangle=a_{j,k}$ por la ortonormalidad. Así $a_{j,k}=\langle f,\psi_{j,k}\rangle$, e igual para $a$.
 
-*$p=\infty$.* Sea $h=\mathbb 1_{[1/3,1]}$. En cada nivel, el intervalo diádico que contiene a $1/3$ (que no es diádico) tiene un promedio estrictamente entre $0$ y $1$, y en él $|h-E_jh|$ vale al menos $1/2$ en uno de los dos lados del salto. Entonces $\|h-E_jh\|_\infty\ge\tfrac12$ para todo $j$, y las sumas parciales no convergen a $h$ en $L^\infty$. $\blacksquare$
+*$p=\infty$.* Sea $h=\mathbb 1_{[1/3,1]}$. En cada nivel, el intervalo diádico que contiene a $1/3$ (que no es diádico) tiene un promedio estrictamente entre $0$ y $1$, y en él $|h-E_jh|$ vale al menos $1/2$ en uno de los dos lados del salto. Entonces $\|h-E_jh\|_\infty\ge\tfrac12$ para todo $j$, y las sumas parciales no convergen a $h$ en $L^\infty$.
 
 ∎
 
@@ -3857,7 +3857,7 @@ que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
 
 **Proposición 8.17** (los coeficientes de Haar del salto). El coeficiente de escala de $h$ es $\langle h,1\rangle=2/3$. En cada nivel $j\ge0$, un único coeficiente es no nulo, el del intervalo que contiene a $1/3$, es decir $k=\lfloor2^j/3\rfloor$, y vale $-2^{-j/2}/3$: $-0{,}333333$, $-0{,}235702$, $-0{,}166667$, $-0{,}117851$, $-0{,}083333$ para $j=0,\dots,4$. En particular $\|h-E_jh\|_2=\tfrac{\sqrt2}3\,2^{-j/2}$.
 
-**Demostración · [Proposición 8.17](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-haar-salto).** Si $I_{j,k}$ no contiene a $1/3$ en su interior, $h$ es constante en él y $\alpha_L=\alpha_R$, por lo que el coeficiente es $0$. En el intervalo que contiene a $1/3$, sea $\theta$ la fracción del intervalo que queda a la izquierda de $1/3$. En el nivel 0, $\theta=1/3$. Si $\theta<\tfrac12$ el salto cae en la mitad izquierda, que se reescala a $[0,1]$ con $\theta'=2\theta$; si $\theta>\tfrac12$ cae en la derecha y $\theta'=2\theta-1$: de $\tfrac13$ se pasa a $\tfrac23$ y de $\tfrac23$ a $\tfrac13$, alternando. Con $\theta=\tfrac13$, la mitad izquierda tiene promedio $\alpha_L=1-2\theta=\tfrac13$ y la derecha, $\alpha_R=1$. Con $\theta=\tfrac23$, $\alpha_L=0$ y $\alpha_R=\tfrac23$. En los dos casos $\alpha_L-\alpha_R=-\tfrac23$, y por la demostración del [Lema 8.14](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-promedios), parte (a), el coeficiente es $2^{j/2}\tfrac{\ell}2(\alpha_L-\alpha_R)=-2^{-j/2}/3$ con $\ell=2^{-j}$. La norma sale de que $\|h-E_jh\|_2^2=\sum_{i\ge j}c_i^2=\tfrac19\sum_{i\ge j}2^{-i}=\tfrac29\,2^{-j}$. Con $j=0$ es $\|h\|_2^2-\langle h,1\rangle^2=\tfrac23-\tfrac49$, que coincide. $\blacksquare$
+**Demostración · [Proposición 8.17](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-haar-salto).** Si $I_{j,k}$ no contiene a $1/3$ en su interior, $h$ es constante en él y $\alpha_L=\alpha_R$, por lo que el coeficiente es $0$. En el intervalo que contiene a $1/3$, sea $\theta$ la fracción del intervalo que queda a la izquierda de $1/3$. En el nivel 0, $\theta=1/3$. Si $\theta<\tfrac12$ el salto cae en la mitad izquierda, que se reescala a $[0,1]$ con $\theta'=2\theta$; si $\theta>\tfrac12$ cae en la derecha y $\theta'=2\theta-1$: de $\tfrac13$ se pasa a $\tfrac23$ y de $\tfrac23$ a $\tfrac13$, alternando. Con $\theta=\tfrac13$, la mitad izquierda tiene promedio $\alpha_L=1-2\theta=\tfrac13$ y la derecha, $\alpha_R=1$. Con $\theta=\tfrac23$, $\alpha_L=0$ y $\alpha_R=\tfrac23$. En los dos casos $\alpha_L-\alpha_R=-\tfrac23$, y por la demostración del [Lema 8.14](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-promedios), parte (a), el coeficiente es $2^{j/2}\tfrac{\ell}2(\alpha_L-\alpha_R)=-2^{-j/2}/3$ con $\ell=2^{-j}$. La norma sale de que $\|h-E_jh\|_2^2=\sum_{i\ge j}c_i^2=\tfrac19\sum_{i\ge j}2^{-i}=\tfrac29\,2^{-j}$. Con $j=0$ es $\|h\|_2^2-\langle h,1\rangle^2=\tfrac23-\tfrac49$, que coincide.
 
 ∎
 
@@ -3988,7 +3988,7 @@ $$
 \Big\|x-\sum_{n\le N}r_ne_n\Big\|\le\|x-P_Nx\|+\sum_{n\le N}|a_n-r_n|\,\|e_n\|<\tfrac\varepsilon2+\tfrac\varepsilon2=\varepsilon .\tag{8.8}
 $$
 
-Así $D$ es denso. $\blacksquare$
+Así $D$ es denso.
 
 ∎
 
@@ -4014,7 +4014,7 @@ $$
 \|P_Nx^{(m)}-y_N\|\le\varepsilon\qquad\text{para todo }N\text{ y todo }m\ge m_0.\tag{8.9}
 $$
 
-Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m)}\|$, y el último término tiende a $0$ con $N,N'$ porque la serie de $x^{(m)}$ converge. Como $X$ es completo, $y_N\to x$, y entonces $x=\sum a_ne_n$ es un vector de $X$ con $P_Nx=y_N$. Por la [(8.9)](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#eq:af08-unif), $|||x^{(m)}-x|||\le\varepsilon$ para $m\ge m_0$. $\blacksquare$
+Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m)}\|$, y el último término tiende a $0$ con $N,N'$ porque la serie de $x^{(m)}$ converge. Como $X$ es completo, $y_N\to x$, y entonces $x=\sum a_ne_n$ es un vector de $X$ con $P_Nx=y_N$. Por la [(8.9)](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#eq:af08-unif), $|||x^{(m)}-x|||\le\varepsilon$ para $m\ge m_0$.
 
 ∎
 
@@ -4022,7 +4022,7 @@ Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m
 
 La constante $K=\sup_N\|P_N\|$ es la **constante de la base** (*basis constant*); si $K=1$ la base es **monótona** (*monotone*).
 
-**Demostración · [Teorema 8.22](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-acotados).** La identidad $I:(X,|||\cdot|||)\to(X,\|\cdot\|)$ es lineal, biyectiva y continua, porque $\|x\|\le|||x|||$; los dos espacios son de Banach (el primero por el [Lema 8.21](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-norma-triple)). Por el teorema de la inversa acotada ([cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html)), $I^{-1}$ es continua: existe $K$ con $|||x|||\le K\|x\|$. Entonces $\|P_Nx\|\le|||x|||\le K\|x\|$. Además $e_n^*(x)e_n=P_nx-P_{n-1}x$, así que $|e_n^*(x)|\,\|e_n\|\le2K\|x\|$. $\blacksquare$
+**Demostración · [Teorema 8.22](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-acotados).** La identidad $I:(X,|||\cdot|||)\to(X,\|\cdot\|)$ es lineal, biyectiva y continua, porque $\|x\|\le|||x|||$; los dos espacios son de Banach (el primero por el [Lema 8.21](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-norma-triple)). Por el teorema de la inversa acotada ([cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html)), $I^{-1}$ es continua: existe $K$ con $|||x|||\le K\|x\|$. Entonces $\|P_Nx\|\le|||x|||\le K\|x\|$. Además $e_n^*(x)e_n=P_nx-P_{n-1}x$, así que $|e_n^*(x)|\,\|e_n\|\le2K\|x\|$.
 
 ∎
 
@@ -4050,7 +4050,7 @@ $$
 \|P_Nx-x\|\le\|P_N(x-x_i)\|+\|P_Nx_i-x_i\|+\|x_i-x\|\le K\delta+\tfrac\varepsilon3+\delta<\varepsilon .\tag{8.10}
 $$
 
-Y $P_N$ tiene rango $N$. $\blacksquare$
+Y $P_N$ tiene rango $N$.
 
 ∎
 
@@ -4223,7 +4223,7 @@ Un entorno débil impone finitas condiciones, cada una sobre una funcional, y de
 
 (c) Si $x\in x_0+M$, todas las $f_i(x-x_0)$ valen $0<\varepsilon$. La aplicación lineal $T:X\to\mathbb K^n$, $Tx=(f_1(x),\dots,f_n(x))$, tiene núcleo $M$. Si $\dim X=\infty$, $T$ no puede ser inyectiva (la imagen tiene dimensión $\le n$), y hay $v\ne0$ en $M$. Entonces $x_0+tv$, $t\in\mathbb K$, está en el entorno y $\|x_0+tv\|\to\infty$. Todo abierto débil no vacío contiene un entorno de uno de sus puntos, y no es acotado.
 
-(d) Sea $b_1,\dots,b_n$ una base y $b_i^*$ sus funcionales coordenadas, continuas porque $\dim X<\infty$ ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). La norma $\|x\|'=\sum|b_i^*(x)|$ es equivalente a $\|\cdot\|$: $\|x\|\le C\|x\|'$. Para $\varepsilon>0$, el entorno débil $V(0;b_1^*,\dots,b_n^*;\varepsilon/(nC))$ está dentro de $B(0,\varepsilon)$: si $|b_i^*(x)|<\varepsilon/(nC)$ para todo $i$, entonces $\|x\|\le C\|x\|'<\varepsilon$. Así, toda bola contiene un entorno débil de su centro y todo abierto de norma es débilmente abierto. $\blacksquare$
+(d) Sea $b_1,\dots,b_n$ una base y $b_i^*$ sus funcionales coordenadas, continuas porque $\dim X<\infty$ ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). La norma $\|x\|'=\sum|b_i^*(x)|$ es equivalente a $\|\cdot\|$: $\|x\|\le C\|x\|'$. Para $\varepsilon>0$, el entorno débil $V(0;b_1^*,\dots,b_n^*;\varepsilon/(nC))$ está dentro de $B(0,\varepsilon)$: si $|b_i^*(x)|<\varepsilon/(nC)$ para todo $i$, entonces $\|x\|\le C\|x\|'<\varepsilon$. Así, toda bola contiene un entorno débil de su centro y todo abierto de norma es débilmente abierto.
 
 ∎
 
@@ -4289,7 +4289,7 @@ $$
 \Big|\sum_ky_k\big(x_n(k)-x(k)\big)\Big|\le\sum_{k\le K}|y_k|\,|x_n(k)-x(k)|+\Big(\sum_{k>K}|y_k|^q\Big)^{1/q}\|x_n-x\|_p ,\tag{9.3}
 $$
 
-y el primer término tiende a $0$ por (ii), porque es una suma finita. El segundo es a lo más $\varepsilon(M+\|x\|_p)$. Así $\limsup_n|\langle x_n-x,y\rangle|\le\varepsilon(M+\|x\|_p)$ para todo $\varepsilon$, y el límite es $0$. $\blacksquare$
+y el primer término tiende a $0$ por (ii), porque es una suma finita. El segundo es a lo más $\varepsilon(M+\|x\|_p)$. Así $\limsup_n|\langle x_n-x,y\rangle|\le\varepsilon(M+\|x\|_p)$ para todo $\varepsilon$, y el límite es $0$.
 
 ∎
 
@@ -4339,7 +4339,7 @@ $$
 \Big|\int f\operatorname{sen}(nx)\Big|\le\Big|\int g\operatorname{sen}(nx)\Big|+\|f-g\|_2\sqrt{\pi/2}<\Big|\int g\operatorname{sen}(nx)\Big|+1{,}2534\,\varepsilon .\tag{9.5}
 $$
 
-El primer término tiende a $0$, así que $\limsup_n|\int f\operatorname{sen}(nx)|\le1{,}2534\,\varepsilon$ para todo $\varepsilon$. $\blacksquare$
+El primer término tiende a $0$, así que $\limsup_n|\int f\operatorname{sen}(nx)|\le1{,}2534\,\varepsilon$ para todo $\varepsilon$.
 
 ∎
 
@@ -4481,7 +4481,7 @@ La convergencia débil-* es la **convergencia puntual** (*pointwise convergence*
 
 (c) Es exactamente el [teorema de Banach-Steinhaus](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html) con $T_n=f_n:X\to\mathbb K$.
 
-(d) $B_{X^*}=\bigcap_{\|x\|\le1}\{f:\ |f(x)|\le1\}$ es una intersección de cerrados, porque cada $f\mapsto f(x)$ es débil-* continua. $\blacksquare$
+(d) $B_{X^*}=\bigcap_{\|x\|\le1}\{f:\ |f(x)|\le1\}$ es una intersección de cerrados, porque cada $f\mapsto f(x)$ es débil-* continua.
 
 ∎
 
@@ -4535,7 +4535,7 @@ $$
 
 Cada una de estas igualdades es de la forma $h(\varphi)=0$ con $h$ continua en la topología producto (depende de tres o dos coordenadas, que son continuas), así que define un cerrado, y $A$, una intersección de cerrados, es cerrado. Se ve que $A=\Phi(B_{X^*})$. Si $f\in B_{X^*}$, $\Phi(f)\in A$ porque $f$ es lineal. Si $\varphi\in A$, la aplicación $f(x)=\varphi(x)$ es lineal por [(9.8)](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#eq:af09-lineal) y cumple $|f(x)|\le\|x\|$, luego es continua con $\|f\|\le1$ y $\Phi(f)=\varphi$.
 
-*Conclusión.* $A$ es un cerrado de un compacto, luego compacto, y $\Phi$ es un homeomorfismo de $B_{X^*}$ sobre $A$. $\blacksquare$
+*Conclusión.* $A$ es un cerrado de un compacto, luego compacto, y $\Phi$ es un homeomorfismo de $B_{X^*}$ sobre $A$.
 
 ∎
 
@@ -4561,7 +4561,7 @@ $$
 |g_j(x)-g_i(x)|\le|g_j(x)-g_j(x_k)|+|g_j(x_k)-g_i(x_k)|+|g_i(x_k)-g_i(x)|\le2M\varepsilon+|g_j(x_k)-g_i(x_k)| ,\tag{9.9}
 $$
 
-y el último término es $<\varepsilon$ para $i,j$ grandes: $(g_j(x))_j$ es de Cauchy y converge. El límite $g(x)=\lim g_j(x)$ es lineal en $x$ y cumple $|g(x)|\le M\|x\|$, así que $g\in X^*$ y $g_j\xrightarrow{w^*}g$. $\blacksquare$
+y el último término es $<\varepsilon$ para $i,j$ grandes: $(g_j(x))_j$ es de Cauchy y converge. El límite $g(x)=\lim g_j(x)$ es lineal en $x$ y cumple $|g(x)|\le M\|x\|$, así que $g\in X^*$ y $g_j\xrightarrow{w^*}g$.
 
 ∎
 
@@ -4581,7 +4581,7 @@ La idea: el [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn
 
 ($\Rightarrow$) Sea $C$ convexo y cerrado en norma, y $x_0\notin C$. Se toma $\mathbb K=\mathbb R$. El conjunto $\{x_0\}$ es convexo y compacto, y $C$ es convexo y cerrado; por la separación estricta del [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html) existen $f\in X^*$ y $\alpha_1<\alpha_2$ con $f(c)\le\alpha_1$ para todo $c\in C$ y $f(x_0)\ge\alpha_2$. El conjunto $U=\{x:\ f(x)>\alpha_1\}=f^{-1}(\alpha_1,\infty)$ es débilmente abierto, contiene a $x_0$ y no corta a $C$. Entonces $X\setminus C$ es débilmente abierto.
 
-Si $\mathbb K=\mathbb C$, se aplica lo anterior al espacio real subyacente: la funcional real $f$ es la parte real de una funcional compleja continua $g(x)=f(x)-i\,f(ix)$, y $U=\{x:\ \operatorname{Re}g(x)>\alpha_1\}$ es débilmente abierto. $\blacksquare$
+Si $\mathbb K=\mathbb C$, se aplica lo anterior al espacio real subyacente: la funcional real $f$ es la parte real de una funcional compleja continua $g(x)=f(x)-i\,f(ix)$, y $U=\{x:\ \operatorname{Re}g(x)>\alpha_1\}$ es débilmente abierto.
 
 ∎
 
@@ -4591,7 +4591,7 @@ La forma práctica del teorema, que da el nombre al lema, es esta.
 
 **Corolario 9.20** (lema de Mazur: promedios que convergen en norma). Si $x_n\rightharpoonup x$ en un normado $X$, para cada $n$ existe una combinación convexa (*convex combination*: pesos no negativos que suman $1$) $y_n$ de los vectores $x_n,x_{n+1},\dots$ (finita) tal que $\|y_n-x\|<1/n$. En particular, $y_n\to x$ en norma.
 
-**Demostración · [Corolario 9.20](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur-sec).** Sea $C_n$ la clausura en norma de la envoltura convexa (*convex hull*: todas las combinaciones convexas) de $\{x_k:\ k\ge n\}$. Es convexo y cerrado en norma, luego débilmente cerrado por el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur). Todo entorno débil de $x$ contiene a $x_k$ para $k$ grande, porque $x_k\rightharpoonup x$; así, $x$ está en la clausura débil de $\{x_k:k\ge n\}$, que está dentro de $C_n$. Por tanto $x\in C_n$: hay un punto de la envoltura convexa, es decir, una combinación convexa finita, a distancia menor que $1/n$ de $x$. $\blacksquare$
+**Demostración · [Corolario 9.20](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur-sec).** Sea $C_n$ la clausura en norma de la envoltura convexa (*convex hull*: todas las combinaciones convexas) de $\{x_k:\ k\ge n\}$. Es convexo y cerrado en norma, luego débilmente cerrado por el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur). Todo entorno débil de $x$ contiene a $x_k$ para $k$ grande, porque $x_k\rightharpoonup x$; así, $x$ está en la clausura débil de $\{x_k:k\ge n\}$, que está dentro de $C_n$. Por tanto $x\in C_n$: hay un punto de la envoltura convexa, es decir, una combinación convexa finita, a distancia menor que $1/n$ de $x$.
 
 ∎
 
@@ -4613,13 +4613,13 @@ Banach-Alaoglu da compacidad en el dual. Para volver a $X$ hace falta que $X$ se
 
 *El punto $x$ está en $Y$.* Si no, el [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html) da $g\in X^*$ con $g|_Y=0$ y $g(x)\ne0$; pero $g(x)=\eta(g)=\xi(0)=0$.
 
-*$\xi=J_Yx$.* Dada $f\in Y^*$, se extiende por Hahn-Banach a $g\in X^*$ con $g|_Y=f$. Entonces $\xi(f)=\xi(g|_Y)=\eta(g)=g(x)=f(x)=(J_Yx)(f)$. $\blacksquare$
+*$\xi=J_Yx$.* Dada $f\in Y^*$, se extiende por Hahn-Banach a $g\in X^*$ con $g|_Y=f$. Entonces $\xi(f)=\xi(g|_Y)=\eta(g)=g(x)=f(x)=(J_Yx)(f)$.
 
 ∎
 
 **Lema 9.22** (reflexivo y separable implica dual separable). Si $Y$ es reflexivo y separable, $Y^*$ es separable.
 
-**Demostración · [Lema 9.22](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-separable).** $Y^{**}=J(Y)$ es isométrico a $Y$, y por tanto separable. Aplicando el lema del [cap. 7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html) («si el dual de un espacio es separable, el espacio lo es») al espacio $Y^*$, cuyo dual es $Y^{**}$, resulta que $Y^*$ es separable. $\blacksquare$
+**Demostración · [Lema 9.22](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-separable).** $Y^{**}=J(Y)$ es isométrico a $Y$, y por tanto separable. Aplicando el lema del [cap. 7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html) («si el dual de un espacio es separable, el espacio lo es») al espacio $Y^*$, cuyo dual es $Y^{**}$, resulta que $Y^*$ es separable.
 
 ∎
 
@@ -4631,7 +4631,7 @@ Banach-Alaoglu da compacidad en el dual. Para volver a $X$ hace falta que $X$ se
 
 *Converge para toda $f\in Y^*$.* Dados $f\in Y^*$ y $\varepsilon>0$, se elige $f_k$ con $\|f-f_k\|<\varepsilon$. Entonces $|f(x_{n_i})-f(x_{n_j})|\le2M\varepsilon+|f_k(x_{n_i})-f_k(x_{n_j})|$, y el último término es $<\varepsilon$ para $i,j$ grandes: la sucesión es de Cauchy. Sea $\varphi(f)=\lim_jf(x_{n_j})$. Es lineal y $|\varphi(f)|\le M\|f\|$, o sea $\varphi\in Y^{**}$.
 
-*El límite es un vector.* Como $Y$ es reflexivo, $\varphi=J_Yy$ para algún $y\in Y$: $f(x_{n_j})\to f(y)$ para toda $f\in Y^*$. Si $g\in X^*$, su restricción $g|_Y$ está en $Y^*$ y los $x_{n_j}$ están en $Y$: $g(x_{n_j})\to g(y)$. Es decir, $x_{n_j}\rightharpoonup y$ en $X$. $\blacksquare$
+*El límite es un vector.* Como $Y$ es reflexivo, $\varphi=J_Yy$ para algún $y\in Y$: $f(x_{n_j})\to f(y)$ para toda $f\in Y^*$. Si $g\in X^*$, su restricción $g|_Y$ está en $Y^*$ y los $x_{n_j}$ están en $Y$: $g(x_{n_j})\to g(y)$. Es decir, $x_{n_j}\rightharpoonup y$ en $X$.
 
 ∎
 
@@ -4649,7 +4649,7 @@ La razón de ser del teorema aparece al buscar mínimos: es el **método directo
 
 **Teorema 9.25** (los convexos continuos alcanzan el mínimo). Sean $X$ un espacio de Banach reflexivo, $C\subseteq X$ un convexo cerrado, no vacío y acotado, y $\varphi:C\to\mathbb R$ convexa y continua. Entonces existe $x_*\in C$ con $\varphi(x_*)=\inf_C\varphi$.
 
-**Demostración · [Teorema 9.25](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-minimo).** Sea $m=\inf_C\varphi\in[-\infty,\infty)$ y $(x_n)$ en $C$ con $\varphi(x_n)\to m$. Está acotada, porque $C$ lo está; por el [Teorema 9.23](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-sec) hay una subsucesión $x_{n_k}\rightharpoonup x_*$. Como $C$ es convexo y cerrado, es débilmente cerrado (el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur)) y $x_*\in C$. Para cada $t>m$, los conjuntos de nivel $S_t=\{x\in C:\ \varphi(x)\le t\}$ son convexos (por la convexidad de $\varphi$) y cerrados en norma (por la continuidad), luego débilmente cerrados. Para $k$ grande, $x_{n_k}\in S_t$, y por tanto $x_*\in S_t$. Así $\varphi(x_*)\le t$ para todo $t>m$, o sea $\varphi(x_*)\le m$. Como $\varphi$ toma valores reales, $m>-\infty$ y $\varphi(x_*)=m$. $\blacksquare$
+**Demostración · [Teorema 9.25](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-minimo).** Sea $m=\inf_C\varphi\in[-\infty,\infty)$ y $(x_n)$ en $C$ con $\varphi(x_n)\to m$. Está acotada, porque $C$ lo está; por el [Teorema 9.23](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-sec) hay una subsucesión $x_{n_k}\rightharpoonup x_*$. Como $C$ es convexo y cerrado, es débilmente cerrado (el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur)) y $x_*\in C$. Para cada $t>m$, los conjuntos de nivel $S_t=\{x\in C:\ \varphi(x)\le t\}$ son convexos (por la convexidad de $\varphi$) y cerrados en norma (por la continuidad), luego débilmente cerrados. Para $k$ grande, $x_{n_k}\in S_t$, y por tanto $x_*\in S_t$. Así $\varphi(x_*)\le t$ para todo $t>m$, o sea $\varphi(x_*)\le m$. Como $\varphi$ toma valores reales, $m>-\infty$ y $\varphi(x_*)=m$.
 
 ∎
 
@@ -4805,7 +4805,7 @@ $$
 
 mientras que en el caso real $\langle x,y\rangle=\tfrac14\big(\|x+y\|^2-\|x-y\|^2\big)$.
 
-**Demostración · [Proposición 10.4](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-polarizacion).** La primera igualdad sale de desarrollar $\langle x+\lambda y,x+\lambda y\rangle$ con la sesquilinealidad: $\|x\|^2+\bar\lambda\langle x,y\rangle+\lambda\langle y,x\rangle+|\lambda|^2\|y\|^2$, y $\bar\lambda\langle x,y\rangle+\lambda\langle y,x\rangle=2\operatorname{Re}(\bar\lambda\langle x,y\rangle)$. Con $\lambda=i^k$ y multiplicando por $i^k$, la suma sobre $k=0,\dots,3$ es $(\|x\|^2+\|y\|^2)\sum i^k+4\langle x,y\rangle+\langle y,x\rangle\sum i^{2k}$. Como $\sum_k i^k=0$ y $\sum_k i^{2k}=1-1+1-1=0$, queda $4\langle x,y\rangle$. El caso real es el mismo con $\lambda=\pm1$. $\blacksquare$
+**Demostración · [Proposición 10.4](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-polarizacion).** La primera igualdad sale de desarrollar $\langle x+\lambda y,x+\lambda y\rangle$ con la sesquilinealidad: $\|x\|^2+\bar\lambda\langle x,y\rangle+\lambda\langle y,x\rangle+|\lambda|^2\|y\|^2$, y $\bar\lambda\langle x,y\rangle+\lambda\langle y,x\rangle=2\operatorname{Re}(\bar\lambda\langle x,y\rangle)$. Con $\lambda=i^k$ y multiplicando por $i^k$, la suma sobre $k=0,\dots,3$ es $(\|x\|^2+\|y\|^2)\sum i^k+4\langle x,y\rangle+\langle y,x\rangle\sum i^{2k}$. Como $\sum_k i^k=0$ y $\sum_k i^{2k}=1-1+1-1=0$, queda $4\langle x,y\rangle$. El caso real es el mismo con $\lambda=\pm1$.
 
 ∎
 
@@ -4827,7 +4827,7 @@ $$
 0\le q(x-ty)=q(x)-2t\,|B(x,y)|+t^2q(y).\tag{10.3}
 $$
 
-Si $q(y)=0$, un polinomio de grado $\le1$ en $t$ que nunca es negativo es constante, así que $|B(x,y)|=0$, contra la suposición. Si $q(y)>0$, un polinomio cuadrático no negativo tiene discriminante $\le0$: $4|B(x,y)|^2-4q(x)q(y)\le0$. Para la igualdad, con un producto interno y $y\ne0$, en $t_0=|B(x,y)|/q(y)$ el polinomio [(10.3)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-cuad) vale $q(x)-|B(x,y)|^2/q(y)$, que se anula exactamente cuando se da la igualdad; entonces $q(x-t_0y)=0$, es decir $x=t_0y$. El recíproco es un cálculo directo. $\blacksquare$
+Si $q(y)=0$, un polinomio de grado $\le1$ en $t$ que nunca es negativo es constante, así que $|B(x,y)|=0$, contra la suposición. Si $q(y)>0$, un polinomio cuadrático no negativo tiene discriminante $\le0$: $4|B(x,y)|^2-4q(x)q(y)\le0$. Para la igualdad, con un producto interno y $y\ne0$, en $t_0=|B(x,y)|/q(y)$ el polinomio [(10.3)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-cuad) vale $q(x)-|B(x,y)|^2/q(y)$, que se anula exactamente cuando se da la igualdad; entonces $q(x-t_0y)=0$, es decir $x=t_0y$. El recíproco es un cálculo directo.
 
 ∎
 
@@ -4835,7 +4835,7 @@ Si $q(y)=0$, un polinomio de grado $\le1$ en $t$ que nunca es negativo es consta
 
 **Corolario 10.6** (la norma del producto interno). En un espacio con producto interno, $\|x\|=\sqrt{\langle x,x\rangle}$ es una norma, el producto es continuo, y $x\perp y$ implica $\|x+y\|^2=\|x\|^2+\|y\|^2$ (**Pitágoras**).
 
-**Demostración · [Corolario 10.6](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-norma).** La homogeneidad y la definición positiva vienen de la forma. Para la desigualdad triangular, $\|x+y\|^2=\|x\|^2+2\operatorname{Re}\langle x,y\rangle+\|y\|^2\le\|x\|^2+2\|x\|\|y\|+\|y\|^2=(\|x\|+\|y\|)^2$ por [(10.2)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-cs). Para la continuidad, $|\langle x,y\rangle-\langle x',y'\rangle|\le|\langle x-x',y\rangle|+|\langle x',y-y'\rangle|\le\|x-x'\|\|y\|+\|x'\|\|y-y'\|$. Pitágoras es el desarrollo de la primera igualdad de la polarización con $\langle x,y\rangle=0$. $\blacksquare$
+**Demostración · [Corolario 10.6](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-norma).** La homogeneidad y la definición positiva vienen de la forma. Para la desigualdad triangular, $\|x+y\|^2=\|x\|^2+2\operatorname{Re}\langle x,y\rangle+\|y\|^2\le\|x\|^2+2\|x\|\|y\|+\|y\|^2=(\|x\|+\|y\|)^2$ por [(10.2)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-cs). Para la continuidad, $|\langle x,y\rangle-\langle x',y'\rangle|\le|\langle x-x',y\rangle|+|\langle x',y-y'\rangle|\le\|x-x'\|\|y\|+\|x'\|\|y-y'\|$. Pitágoras es el desarrollo de la primera igualdad de la polarización con $\langle x,y\rangle=0$.
 
 ∎
 
@@ -4845,7 +4845,7 @@ La pregunta natural es inversa: dada una norma, ¿hay un producto interno detrá
 
 **Proposición 10.7** (ley del paralelogramo). En un espacio con producto interno, $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ para todo $x,y$.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-paralelogramo).** Por la primera igualdad de la [Proposición 10.4](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-polarizacion) con $\lambda=1$ y $\lambda=-1$, $\|x\pm y\|^2=\|x\|^2+\|y\|^2\pm2\operatorname{Re}\langle x,y\rangle$. Al sumar, los términos con $\operatorname{Re}\langle x,y\rangle$ se cancelan. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-paralelogramo).** Por la primera igualdad de la [Proposición 10.4](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-polarizacion) con $\lambda=1$ y $\lambda=-1$, $\|x\pm y\|^2=\|x\|^2+\|y\|^2\pm2\operatorname{Re}\langle x,y\rangle$. Al sumar, los términos con $\operatorname{Re}\langle x,y\rangle$ se cancelan.
 
 ∎
 
@@ -4879,7 +4879,7 @@ $$
 
 Así $B(x+z,y)+B(x-z,y)=2B(x,y)$. Con $x=\tfrac{a+b}2$ y $z=\tfrac{a-b}2$ se obtiene $B(a,y)+B(b,y)=2B\big(\tfrac{a+b}2,y\big)$, y con $b=0$, $B(a,y)=2B(a/2,y)$. Entonces $B(a,y)+B(b,y)=B(a+b,y)$. *Racionales.* De la aditividad, $B(nx,y)=nB(x,y)$ para $n\in\mathbb N$, y con $B(-x,y)=-B(x,y)$ vale para $n\in\mathbb Z$. Si $q=n/m$, $mB(qx,y)=B(nx,y)=nB(x,y)$, así que $B(qx,y)=qB(x,y)$. *Reales.* Como la norma es continua, $t\mapsto B(tx,y)$ es continua y coincide con $t\,B(x,y)$ en $\mathbb Q$, luego en $\mathbb R$. Así $B$ es bilineal simétrica y positiva definida: es un producto interno con $B(x,x)=\|x\|^2$.
 
-*Caso complejo.* Sea $B$ la misma función (la parte real de la polarización) y define $\langle x,y\rangle=B(x,y)+i\,B(x,iy)$, que es la [(10.1)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-polar). Como $\|ix\|=\|x\|$, $B(ix,iy)=B(x,y)$. Es real-lineal en cada variable porque $B$ lo es (y la conjugación-linealidad en $y$ saldrá del carácter hermítico). Para $\langle ix,y\rangle=i\langle x,y\rangle$: $\langle ix,y\rangle=B(ix,y)+iB(ix,iy)=B(ix,y)+iB(x,y)$ y $i\langle x,y\rangle=iB(x,y)-B(x,iy)$; basta $B(ix,y)=-B(x,iy)$, que sale de $B(ix,y)=B(i\cdot ix,iy)=B(-x,iy)$. Para el carácter hermítico: $B(y,ix)=B(iy,i\cdot ix)=-B(iy,x)=-B(x,iy)$, luego $\langle y,x\rangle=B(x,y)-iB(x,iy)=\overline{\langle x,y\rangle}$. Y $\langle x,x\rangle=\|x\|^2+iB(x,ix)$, con $B(x,ix)=B(ix,-x)=-B(x,ix)$ por simetría, o sea $0$. $\blacksquare$
+*Caso complejo.* Sea $B$ la misma función (la parte real de la polarización) y define $\langle x,y\rangle=B(x,y)+i\,B(x,iy)$, que es la [(10.1)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-polar). Como $\|ix\|=\|x\|$, $B(ix,iy)=B(x,y)$. Es real-lineal en cada variable porque $B$ lo es (y la conjugación-linealidad en $y$ saldrá del carácter hermítico). Para $\langle ix,y\rangle=i\langle x,y\rangle$: $\langle ix,y\rangle=B(ix,y)+iB(ix,iy)=B(ix,y)+iB(x,y)$ y $i\langle x,y\rangle=iB(x,y)-B(x,iy)$; basta $B(ix,y)=-B(x,iy)$, que sale de $B(ix,y)=B(i\cdot ix,iy)=B(-x,iy)$. Para el carácter hermítico: $B(y,ix)=B(iy,i\cdot ix)=-B(iy,x)=-B(x,iy)$, luego $\langle y,x\rangle=B(x,y)-iB(x,iy)=\overline{\langle x,y\rangle}$. Y $\langle x,x\rangle=\|x\|^2+iB(x,ix)$, con $B(x,ix)=B(ix,-x)=-B(x,ix)$ por simetría, o sea $0$.
 
 ∎
 
@@ -4907,7 +4907,7 @@ El punto medio $\tfrac{z_n+z_m}2$ está en $C$ por la convexidad, así que $\|x-
 
 *Unicidad.* Si $y,y'\in C$ cumplen $\|x-y\|=\|x-y'\|=d$, la cuenta [(10.6)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-cauchy) con $z_n=y$, $z_m=y'$ da $\|y-y'\|^2\le2d^2+2d^2-4d^2=0$.
 
-*Caracterización.* Si $y$ es el más cercano y $z\in C$, el punto $z_t=y+t(z-y)$ está en $C$ para $0\le t\le1$ y $\|x-z_t\|^2=\|x-y\|^2-2t\operatorname{Re}\langle x-y,z-y\rangle+t^2\|z-y\|^2\ge\|x-y\|^2$. Entonces $-2\operatorname{Re}\langle x-y,z-y\rangle+t\|z-y\|^2\ge0$, y al hacer $t\to0^+$ sale [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso). Recíprocamente, si $y\in C$ cumple [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso), para $z\in C$, $\|x-z\|^2=\|x-y\|^2-2\operatorname{Re}\langle x-y,z-y\rangle+\|z-y\|^2\ge\|x-y\|^2$. $\blacksquare$
+*Caracterización.* Si $y$ es el más cercano y $z\in C$, el punto $z_t=y+t(z-y)$ está en $C$ para $0\le t\le1$ y $\|x-z_t\|^2=\|x-y\|^2-2t\operatorname{Re}\langle x-y,z-y\rangle+t^2\|z-y\|^2\ge\|x-y\|^2$. Entonces $-2\operatorname{Re}\langle x-y,z-y\rangle+t\|z-y\|^2\ge0$, y al hacer $t\to0^+$ sale [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso). Recíprocamente, si $y\in C$ cumple [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso), para $z\in C$, $\|x-z\|^2=\|x-y\|^2-2\operatorname{Re}\langle x-y,z-y\rangle+\|z-y\|^2\ge\|x-y\|^2$.
 
 ∎
 
@@ -4929,7 +4929,7 @@ El caso más importante es el de un subespacio, donde el ángulo obtuso se vuelv
 
 **Corolario 10.11** (descomposición ortogonal). Si $M$ es un subespacio cerrado de $H$, cada $x\in H$ se escribe de una sola manera como $x=y+w$ con $y\in M$ y $w\in M^\perp=\{w:\langle w,m\rangle=0\ \forall m\in M\}$. La función $P_M:x\mapsto y$ (la **proyección ortogonal**, *orthogonal projection*) es lineal, $P_M^2=P_M$, $\|x\|^2=\|P_Mx\|^2+\|x-P_Mx\|^2$ y $\|P_M\|\le1$. Además $M^\perp$ es cerrado, $(M^\perp)^\perp=M$, y $M$ es denso en $H$ si y solo si $M^\perp=\{0\}$.
 
-**Demostración · [Corolario 10.11](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-ortogonal).** Sea $y=P_Mx$ el más cercano de $M$ a $x$. Para $m\in M$ y $t\in\mathbb K$, $y+tm\in M$, y [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso) da $\operatorname{Re}\big(\bar t\langle x-y,m\rangle\big)\le0$ para todo $t$. Con $t=\langle x-y,m\rangle$ queda $|\langle x-y,m\rangle|^2\le0$: $x-y\in M^\perp$. Si $x=y'+w'$ es otra descomposición, $y-y'=w'-w\in M\cap M^\perp=\{0\}$, pues $\|v\|^2=\langle v,v\rangle=0$ si $v$ está en los dos. La unicidad da la linealidad: $\alpha y_1+\beta y_2+(\alpha w_1+\beta w_2)$ descompone a $\alpha x_1+\beta x_2$. El teorema de Pitágoras da la identidad de normas y $\|P_M\|\le1$. $M^\perp=\bigcap_{m\in M}\ker\langle\cdot,m\rangle$ es una intersección de núcleos de funcionales continuos, luego cerrado. Siempre $M\subseteq(M^\perp)^\perp$; si $x\in(M^\perp)^\perp$, entonces $x-P_Mx\in M^\perp$ y a la vez es $x$ menos algo de $M\subseteq(M^\perp)^\perp$, así que está en $(M^\perp)^\perp\cap M^\perp=\{0\}$. Por último, $M^\perp=\overline M^{\perp}$ por continuidad del producto, y si $M^\perp=\{0\}$ entonces $\overline M=\overline M^{\perp\perp}=H$; la otra dirección es inmediata, porque $H^\perp=\{0\}$. $\blacksquare$
+**Demostración · [Corolario 10.11](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-ortogonal).** Sea $y=P_Mx$ el más cercano de $M$ a $x$. Para $m\in M$ y $t\in\mathbb K$, $y+tm\in M$, y [(10.5)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-obtuso) da $\operatorname{Re}\big(\bar t\langle x-y,m\rangle\big)\le0$ para todo $t$. Con $t=\langle x-y,m\rangle$ queda $|\langle x-y,m\rangle|^2\le0$: $x-y\in M^\perp$. Si $x=y'+w'$ es otra descomposición, $y-y'=w'-w\in M\cap M^\perp=\{0\}$, pues $\|v\|^2=\langle v,v\rangle=0$ si $v$ está en los dos. La unicidad da la linealidad: $\alpha y_1+\beta y_2+(\alpha w_1+\beta w_2)$ descompone a $\alpha x_1+\beta x_2$. El teorema de Pitágoras da la identidad de normas y $\|P_M\|\le1$. $M^\perp=\bigcap_{m\in M}\ker\langle\cdot,m\rangle$ es una intersección de núcleos de funcionales continuos, luego cerrado. Siempre $M\subseteq(M^\perp)^\perp$; si $x\in(M^\perp)^\perp$, entonces $x-P_Mx\in M^\perp$ y a la vez es $x$ menos algo de $M\subseteq(M^\perp)^\perp$, así que está en $(M^\perp)^\perp\cap M^\perp=\{0\}$. Por último, $M^\perp=\overline M^{\perp}$ por continuidad del producto, y si $M^\perp=\{0\}$ entonces $\overline M=\overline M^{\perp\perp}=H$; la otra dirección es inmediata, porque $H^\perp=\{0\}$.
 
 ∎
 
@@ -4951,7 +4951,7 @@ $$
 f(x)\|z_0\|^2=f(z_0)\langle x,z_0\rangle=\Big\langle x,\ \overline{f(z_0)}\,z_0\Big\rangle ,\tag{10.7}
 $$
 
-y $y=\overline{f(z_0)}\,z_0/\|z_0\|^2$ sirve. Unicidad: si $\langle x,y\rangle=\langle x,y'\rangle$ para todo $x$, con $x=y-y'$ se obtiene $\|y-y'\|^2=0$. Normas: $|f(x)|\le\|x\|\|y\|$ por Cauchy-Schwarz, y $f(y)=\|y\|^2$ da $\|f\|\ge\|y\|$. $\blacksquare$
+y $y=\overline{f(z_0)}\,z_0/\|z_0\|^2$ sirve. Unicidad: si $\langle x,y\rangle=\langle x,y'\rangle$ para todo $x$, con $x=y-y'$ se obtiene $\|y-y'\|^2=0$. Normas: $|f(x)|\le\|x\|\|y\|$ por Cauchy-Schwarz, y $f(y)=\|y\|^2$ da $\|f\|\ge\|y\|$.
 
 ∎
 
@@ -4969,7 +4969,7 @@ Una familia ortonormal es linealmente independiente: si $\sum_{k\le n}c_ke_k=0$,
 
 **Proposición 10.16** (proyección sobre un subespacio de dimensión finita). Si $e_1,\dots,e_N$ es ortonormal y $M=\operatorname{gen}(e_1,\dots,e_N)$, entonces $P_Mx=\sum_{k\le N}\langle x,e_k\rangle e_k$ y $\|x-P_Mx\|^2=\|x\|^2-\sum_{k\le N}|\langle x,e_k\rangle|^2$.
 
-**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita).** $M$ tiene dimensión finita, así que es cerrado. Sea $y=\sum\langle x,e_k\rangle e_k\in M$. Entonces $\langle x-y,e_j\rangle=\langle x,e_j\rangle-\langle x,e_j\rangle=0$ para cada $j$, luego $x-y\in M^\perp$ y, por la unicidad del [Corolario 10.11](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-ortogonal), $y=P_Mx$. La norma sale de Pitágoras: $\|x\|^2=\|y\|^2+\|x-y\|^2$ y $\|y\|^2=\sum|\langle x,e_k\rangle|^2$. $\blacksquare$
+**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita).** $M$ tiene dimensión finita, así que es cerrado. Sea $y=\sum\langle x,e_k\rangle e_k\in M$. Entonces $\langle x-y,e_j\rangle=\langle x,e_j\rangle-\langle x,e_j\rangle=0$ para cada $j$, luego $x-y\in M^\perp$ y, por la unicidad del [Corolario 10.11](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-ortogonal), $y=P_Mx$. La norma sale de Pitágoras: $\|x\|^2=\|y\|^2+\|x-y\|^2$ y $\|y\|^2=\sum|\langle x,e_k\rangle|^2$.
 
 ∎
 
@@ -4977,7 +4977,7 @@ Lo que sigue es el procedimiento clásico para fabricar una familia ortonormal, 
 
 **Teorema 10.17** (Gram-Schmidt numerable). Si $(x_n)_{n\ge1}$ es una sucesión linealmente independiente en un espacio con producto interno, existe una sucesión ortonormal $(e_n)$ con $\operatorname{gen}(e_1,\dots,e_n)=\operatorname{gen}(x_1,\dots,x_n)$ para todo $n$.
 
-**Demostración · [Teorema 10.17](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-gs).** Por inducción sobre $n$. Con $n=1$, $e_1=x_1/\|x_1\|$ ($x_1\ne0$ por la independencia). Supón construidos $e_1,\dots,e_{n-1}$ ortonormales con el mismo generado $M_{n-1}$ que $x_1,\dots,x_{n-1}$. Sea $v_n=x_n-\sum_{k<n}\langle x_n,e_k\rangle e_k$. Es $x_n$ menos su proyección sobre $M_{n-1}$ ([Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita)), luego $v_n\perp e_k$ para $k<n$; y $v_n\ne0$, porque si no $x_n\in M_{n-1}=\operatorname{gen}(x_1,\dots,x_{n-1})$. Se toma $e_n=v_n/\|v_n\|$. Los $e_1,\dots,e_n$ son ortonormales y $e_n\in\operatorname{gen}(x_1,\dots,x_n)$ con coeficiente de $x_n$ distinto de cero, así que los dos generados coinciden. $\blacksquare$
+**Demostración · [Teorema 10.17](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-gs).** Por inducción sobre $n$. Con $n=1$, $e_1=x_1/\|x_1\|$ ($x_1\ne0$ por la independencia). Supón construidos $e_1,\dots,e_{n-1}$ ortonormales con el mismo generado $M_{n-1}$ que $x_1,\dots,x_{n-1}$. Sea $v_n=x_n-\sum_{k<n}\langle x_n,e_k\rangle e_k$. Es $x_n$ menos su proyección sobre $M_{n-1}$ ([Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita)), luego $v_n\perp e_k$ para $k<n$; y $v_n\ne0$, porque si no $x_n\in M_{n-1}=\operatorname{gen}(x_1,\dots,x_{n-1})$. Se toma $e_n=v_n/\|v_n\|$. Los $e_1,\dots,e_n$ son ortonormales y $e_n\in\operatorname{gen}(x_1,\dots,x_n)$ con coeficiente de $x_n$ distinto de cero, así que los dos generados coinciden.
 
 ∎
 
@@ -5083,7 +5083,7 @@ $$
 
 En particular, $\langle x,e_n\rangle\to0$.
 
-**Demostración · [Teorema 10.19](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-bessel).** Por la [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita), para cada $N$, $0\le\|x-P_Nx\|^2=\|x\|^2-\sum_{n\le N}|\langle x,e_n\rangle|^2$, con $P_Nx=\sum_{n\le N}\langle x,e_n\rangle e_n$. Las sumas parciales de una serie de términos no negativos están acotadas por $\|x\|^2$, así que la serie converge y cumple [(10.8)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-bessel); el término general de una serie convergente tiende a $0$. $\blacksquare$
+**Demostración · [Teorema 10.19](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-bessel).** Por la [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita), para cada $N$, $0\le\|x-P_Nx\|^2=\|x\|^2-\sum_{n\le N}|\langle x,e_n\rangle|^2$, con $P_Nx=\sum_{n\le N}\langle x,e_n\rangle e_n$. Las sumas parciales de una serie de términos no negativos están acotadas por $\|x\|^2$, así que la serie converge y cumple [(10.8)](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#eq:af10-bessel); el término general de una serie convergente tiende a $0$.
 
 ∎
 
@@ -5091,7 +5091,7 @@ La segunda parte es el lema de Riemann-Lebesgue en $L^2$, que el [cap. 9](https:
 
 **Lema 10.20** (la serie de una sucesión de ℓ²). Si $(e_n)$ es ortonormal en $H$ y $(c_n)\in\ell^2$, la serie $\sum c_ne_n$ converge en $H$, su suma $s$ cumple $\langle s,e_n\rangle=c_n$ y $\|s\|^2=\sum|c_n|^2$. Recíprocamente, si $\sum c_ne_n$ converge, entonces $(c_n)\in\ell^2$.
 
-**Demostración · [Lema 10.20](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-riesz-fischer).** Sea $S_N=\sum_{n\le N}c_ne_n$. Para $N<M$, por Pitágoras, $\|S_M-S_N\|^2=\sum_{N<n\le M}|c_n|^2$, que tiende a $0$ porque $\sum|c_n|^2<\infty$: la sucesión $(S_N)$ es de Cauchy y converge a un $s$ por la completitud. Por la continuidad del producto, $\langle s,e_n\rangle=\lim_N\langle S_N,e_n\rangle=c_n$ y $\|s\|^2=\lim\|S_N\|^2=\sum|c_n|^2$. Para el recíproco, $\sum_{n\le N}|c_n|^2=\|S_N\|^2$ está acotado porque $S_N$ converge. $\blacksquare$
+**Demostración · [Lema 10.20](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-riesz-fischer).** Sea $S_N=\sum_{n\le N}c_ne_n$. Para $N<M$, por Pitágoras, $\|S_M-S_N\|^2=\sum_{N<n\le M}|c_n|^2$, que tiende a $0$ porque $\sum|c_n|^2<\infty$: la sucesión $(S_N)$ es de Cauchy y converge a un $s$ por la completitud. Por la continuidad del producto, $\langle s,e_n\rangle=\lim_N\langle S_N,e_n\rangle=c_n$ y $\|s\|^2=\lim\|S_N\|^2=\sum|c_n|^2$. Para el recíproco, $\sum_{n\le N}|c_n|^2=\|S_N\|^2$ está acotado porque $S_N$ converge.
 
 ∎
 
@@ -5099,7 +5099,7 @@ Por Bessel, un vector $x$ siempre determina la suma $s=\sum\langle x,e_n\rangle 
 
 **Teorema 10.21** (identidad de Parseval). Sea $(e_n)$ ortonormal en $H$ y $x\in H$. Son equivalentes: (i) $x=\sum\langle x,e_n\rangle e_n$ en norma; (ii) $\|x\|^2=\sum|\langle x,e_n\rangle|^2$ (**identidad de Parseval**, *Parseval's identity*).
 
-**Demostración · [Teorema 10.21](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-parseval).** Por la [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita), $\|x-P_Nx\|^2=\|x\|^2-\sum_{n\le N}|\langle x,e_n\rangle|^2$. La serie converge a $x$ si y solo si el lado izquierdo tiende a $0$, y eso ocurre si y solo si la suma completa vale $\|x\|^2$. $\blacksquare$
+**Demostración · [Teorema 10.21](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-parseval).** Por la [Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita), $\|x-P_Nx\|^2=\|x\|^2-\sum_{n\le N}|\langle x,e_n\rangle|^2$. La serie converge a $x$ si y solo si el lado izquierdo tiende a $0$, y eso ocurre si y solo si la suma completa vale $\|x\|^2$.
 
 ∎
 
@@ -5127,7 +5127,7 @@ Bessel solo dice «a lo más»: que la suma llegue a $\|f\|^2$ depende de que el
 
 La idea es un ciclo de implicaciones: (a) ⇒ (b) ⇒ (c) ⇒ (d) ⇒ (a).
 
-**Demostración · [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion).** (a) ⇒ (b): sea $M$ la clausura de $\operatorname{gen}\{e_n\}$. Si $M\ne H$, existe $x\notin M$ y $x-P_Mx\ne0$ está en $M^\perp$, así que es ortogonal a todos los $e_n$, contra (a). (b) ⇒ (c): sea $x\in H$ y $\varepsilon>0$; existe una combinación $u=\sum_{n\le N_0}c_ne_n$ con $\|x-u\|<\varepsilon$. Para $N\ge N_0$, $P_Nx$ es la mejor aproximación de $x$ en $\operatorname{gen}(e_1,\dots,e_N)\ni u$ ([Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita)), así que $\|x-P_Nx\|\le\|x-u\|<\varepsilon$. (c) ⇒ (d) es la [Teorema 10.21](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-parseval). (d) ⇒ (a): si $\langle x,e_n\rangle=0$ para todo $n$, $\|x\|^2=0$. La última identidad es la continuidad del producto aplicada a $P_Nx\to x$ y $P_Ny\to y$, con $\langle P_Nx,P_Ny\rangle=\sum_{n\le N}\langle x,e_n\rangle\overline{\langle y,e_n\rangle}$. $\blacksquare$
+**Demostración · [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion).** (a) ⇒ (b): sea $M$ la clausura de $\operatorname{gen}\{e_n\}$. Si $M\ne H$, existe $x\notin M$ y $x-P_Mx\ne0$ está en $M^\perp$, así que es ortogonal a todos los $e_n$, contra (a). (b) ⇒ (c): sea $x\in H$ y $\varepsilon>0$; existe una combinación $u=\sum_{n\le N_0}c_ne_n$ con $\|x-u\|<\varepsilon$. Para $N\ge N_0$, $P_Nx$ es la mejor aproximación de $x$ en $\operatorname{gen}(e_1,\dots,e_N)\ni u$ ([Proposición 10.16](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-proy-finita)), así que $\|x-P_Nx\|\le\|x-u\|<\varepsilon$. (c) ⇒ (d) es la [Teorema 10.21](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-parseval). (d) ⇒ (a): si $\langle x,e_n\rangle=0$ para todo $n$, $\|x\|^2=0$. La última identidad es la continuidad del producto aplicada a $P_Nx\to x$ y $P_Ny\to y$, con $\langle P_Nx,P_Ny\rangle=\sum_{n\le N}\langle x,e_n\rangle\overline{\langle y,e_n\rangle}$.
 
 ∎
 
@@ -5137,7 +5137,7 @@ Hay espacios de Hilbert con bases hilbertianas de cualquier tamaño, pero basta 
 
 **Teorema 10.26** (todo Hilbert separable es ℓ²). Un espacio de Hilbert separable de dimensión infinita tiene una base hilbertiana numerable $(e_n)$, y $U:H\to\ell^2$, $Ux=(\langle x,e_n\rangle)_n$, es una biyección lineal con $\|Ux\|_2=\|x\|$ y $\langle Ux,Uy\rangle=\langle x,y\rangle$. En particular, todos son isométricamente isomorfos a $\ell^2$.
 
-**Demostración · [Teorema 10.26](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-separable-l2).** Sea $(d_k)$ densa en $H$. Se descartan los $d_k$ que son combinación lineal de los anteriores: queda una sucesión linealmente independiente $(x_n)$ con el mismo generado, que es denso. Por el [Teorema 10.17](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-gs) se obtiene una sucesión ortonormal $(e_n)$ con $\operatorname{gen}\{e_n\}=\operatorname{gen}\{x_n\}$ denso: es una base hilbertiana por la condición (b). Por Bessel, $Ux\in\ell^2$; $U$ es lineal; por la condición (d), $\|Ux\|_2=\|x\|$ (y de ahí es inyectiva); por el [Lema 10.20](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-riesz-fischer), todo $c\in\ell^2$ es $Ux$ para $x=\sum c_ne_n$, así que es sobreyectiva. Que conserve el producto interno es la última identidad del [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion). $\blacksquare$
+**Demostración · [Teorema 10.26](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-separable-l2).** Sea $(d_k)$ densa en $H$. Se descartan los $d_k$ que son combinación lineal de los anteriores: queda una sucesión linealmente independiente $(x_n)$ con el mismo generado, que es denso. Por el [Teorema 10.17](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-gs) se obtiene una sucesión ortonormal $(e_n)$ con $\operatorname{gen}\{e_n\}=\operatorname{gen}\{x_n\}$ denso: es una base hilbertiana por la condición (b). Por Bessel, $Ux\in\ell^2$; $U$ es lineal; por la condición (d), $\|Ux\|_2=\|x\|$ (y de ahí es inyectiva); por el [Lema 10.20](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-riesz-fischer), todo $c\in\ell^2$ es $Ux$ para $x=\sum c_ne_n$, así que es sobreyectiva. Que conserve el producto interno es la última identidad del [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion).
 
 ∎
 
@@ -5159,7 +5159,7 @@ son ortonormales: $\int e^{i(n-m)x}dx=2\pi\delta_{nm}$. En forma real son $\tfra
 
 La idea: los polinomios trigonométricos son densos para la norma del supremo ([cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html)), y la norma de $L^2$ es más débil, así que lo son también ahí.
 
-**Demostración · [Teorema 10.28](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-trig-base).** Por la condición (b) del [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion), hay que probar que el generado es denso en $L^2$. Sea $f\in L^2$ y $\varepsilon>0$. Las funciones continuas con soporte compacto dentro de $(-\pi,\pi)$ son densas en $L^2$ ([Teoría de la medida, cap. 8](https://aaramirez.github.io/medida/08-espacios-lp.html)): existe una $g$ así con $\|f-g\|_2<\varepsilon$. Como se anula cerca de $\pm\pi$, su extensión $2\pi$-periódica es continua. Por el teorema de los polinomios trigonométricos del [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html), existe un polinomio trigonométrico $T$ con $\|g-T\|_\infty<\varepsilon/\sqrt{2\pi}$, y entonces $\|g-T\|_2\le\sqrt{2\pi}\,\|g-T\|_\infty<\varepsilon$. Así $\|f-T\|_2<2\varepsilon$ con $T\in\operatorname{gen}\{e_n\}$. Los demás enunciados son las condiciones (c) y (d). $\blacksquare$
+**Demostración · [Teorema 10.28](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-trig-base).** Por la condición (b) del [Teorema 10.25](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html#af10-caracterizacion), hay que probar que el generado es denso en $L^2$. Sea $f\in L^2$ y $\varepsilon>0$. Las funciones continuas con soporte compacto dentro de $(-\pi,\pi)$ son densas en $L^2$ ([Teoría de la medida, cap. 8](https://aaramirez.github.io/medida/08-espacios-lp.html)): existe una $g$ así con $\|f-g\|_2<\varepsilon$. Como se anula cerca de $\pm\pi$, su extensión $2\pi$-periódica es continua. Por el teorema de los polinomios trigonométricos del [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html), existe un polinomio trigonométrico $T$ con $\|g-T\|_\infty<\varepsilon/\sqrt{2\pi}$, y entonces $\|g-T\|_2\le\sqrt{2\pi}\,\|g-T\|_\infty<\varepsilon$. Así $\|f-T\|_2<2\varepsilon$ con $T\in\operatorname{gen}\{e_n\}$. Los demás enunciados son las condiciones (c) y (d).
 
 ∎
 
@@ -5329,7 +5329,7 @@ Además $\|T^*\|\le\|T\|$.
 
 **Demostración · [Teorema 11.1](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-adjunto).** Fija $y\in H$. La función $x\mapsto\langle Tx,y\rangle$ es lineal y $|\langle Tx,y\rangle|\le\|T\|\|y\|\|x\|$ por Cauchy-Schwarz, así que es una funcional acotada de norma a lo más $\|T\|\|y\|$. Por el teorema de Riesz-Fréchet del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html) hay un único vector $z$ con $\langle Tx,y\rangle=\langle x,z\rangle$ para todo $x$, y $\|z\|\le\|T\|\|y\|$. Se define $T^*y=z$.
 
-Es lineal: $\langle x,T^*(\alpha y+\beta y')\rangle=\langle Tx,\alpha y+\beta y'\rangle=\bar\alpha\langle Tx,y\rangle+\bar\beta\langle Tx,y'\rangle=\langle x,\alpha T^*y+\beta T^*y'\rangle$ para todo $x$. $\blacksquare$
+Es lineal: $\langle x,T^*(\alpha y+\beta y')\rangle=\langle Tx,\alpha y+\beta y'\rangle=\bar\alpha\langle Tx,y\rangle+\bar\beta\langle Tx,y'\rangle=\langle x,\alpha T^*y+\beta T^*y'\rangle$ para todo $x$.
 
 ∎
 
@@ -5353,7 +5353,7 @@ El adjunto se comporta como la traspuesta conjugada, y además cierra la cuenta 
 
 (d) $y\in\ker T^*$ si y solo si $\langle x,T^*y\rangle=\langle Tx,y\rangle=0$ para todo $x$, es decir, $y\perp\operatorname{im}T$. Al tomar ortogonales y usar $(M^\perp)^\perp=\overline M$ (que sale de $H=\overline M\oplus M^\perp$, [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html)) sale la segunda igualdad.
 
-(e) Si $TU=UT=I$, entonces $U^*T^*=T^*U^*=I$ por (a). La recíproca sigue de $T^{**}=T$. $\blacksquare$
+(e) Si $TU=UT=I$, entonces $U^*T^*=T^*U^*=I$ por (a). La recíproca sigue de $T^{**}=T$.
 
 ∎
 
@@ -5371,7 +5371,7 @@ $$
 \langle Kf,h\rangle=\iint k(x,y)f(y)\overline{h(x)}\,dy\,dx=\int f(y)\,\overline{\Big(\int\overline{k(x,y)}\,h(x)\,dx\Big)}\,dy .
 $$
 
-Con $k=\min(x,y)$, real y simétrico, $K^*=K$. El núcleo de $V$ es $\mathbb 1_{y\le x}$, y su traspuesto conjugado, $\mathbb 1_{x\le y}$, da $V^*g(y)=\int_y^1g$. $\blacksquare$
+Con $k=\min(x,y)$, real y simétrico, $K^*=K$. El núcleo de $V$ es $\mathbb 1_{y\le x}$, y su traspuesto conjugado, $\mathbb 1_{x\le y}$, da $V^*g(y)=\int_y^1g$.
 
 ∎
 
@@ -5387,7 +5387,7 @@ Todo autoadjunto y todo unitario es normal. En matrices son las hermíticas, las
 
 **Lema 11.6** (polarización). Si $S\in L(H)$ y $\langle Sx,x\rangle=0$ para todo $x$, entonces $S=0$. Esto es falso en un espacio real.
 
-**Demostración · [Lema 11.6](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-polarizacion).** Es la identidad de polarización (*polarization identity*) del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html). Desarrolla $0=\langle S(x+y),x+y\rangle=\langle Sx,y\rangle+\langle Sy,x\rangle$. Cambia $y$ por $iy$: $-i\langle Sx,y\rangle+i\langle Sy,x\rangle=0$. Las dos ecuaciones dan $\langle Sx,y\rangle=0$ para todo $x,y$, y con $y=Sx$ queda $Sx=0$. En $\mathbb R^2$ la rotación de $90^\circ$ cumple $\langle Sx,x\rangle=0$ y no es cero: la segunda ecuación no existe sin $i$. $\blacksquare$
+**Demostración · [Lema 11.6](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-polarizacion).** Es la identidad de polarización (*polarization identity*) del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html). Desarrolla $0=\langle S(x+y),x+y\rangle=\langle Sx,y\rangle+\langle Sy,x\rangle$. Cambia $y$ por $iy$: $-i\langle Sx,y\rangle+i\langle Sy,x\rangle=0$. Las dos ecuaciones dan $\langle Sx,y\rangle=0$ para todo $x,y$, y con $y=Sx$ queda $Sx=0$. En $\mathbb R^2$ la rotación de $90^\circ$ cumple $\langle Sx,x\rangle=0$ y no es cero: la segunda ecuación no existe sin $i$.
 
 ∎
 
@@ -5404,7 +5404,7 @@ Todo autoadjunto y todo unitario es normal. En matrices son las hermíticas, las
 
 (c) Si $U^*U=I$, $\langle Ux,Uy\rangle=\langle U^*Ux,y\rangle=\langle x,y\rangle$, y $UU^*=I$ da que $U$ es sobre. Al revés, la conservación del producto da $U^*U=I$; $U$ es inyectiva y sobre, y $U^*=U^*(UU^{-1})=(U^*U)U^{-1}=U^{-1}$.
 
-(d) Si $P=P_M$, $Px\in M$ y $x-Px\perp M$ (cap. 10), luego $P^2=P$ y $\langle Px,y\rangle=\langle Px,Py\rangle=\langle x,Py\rangle$. Recíprocamente, sea $M=\operatorname{im}P=\ker(I-P)$, cerrado. Para $x$ y $z$, $\langle x-Px,Pz\rangle=\langle P(x-Px),z\rangle=\langle Px-P^2x,z\rangle=0$: $x-Px\perp M$ y $Px\in M$, que caracteriza a $P_M$. Por Pitágoras, $\|Px\|\le\|x\|$. $\blacksquare$
+(d) Si $P=P_M$, $Px\in M$ y $x-Px\perp M$ (cap. 10), luego $P^2=P$ y $\langle Px,y\rangle=\langle Px,Py\rangle=\langle x,Py\rangle$. Recíprocamente, sea $M=\operatorname{im}P=\ker(I-P)$, cerrado. Para $x$ y $z$, $\langle x-Px,Pz\rangle=\langle P(x-Px),z\rangle=\langle Px-P^2x,z\rangle=0$: $x-Px\perp M$ y $Px\in M$, que caracteriza a $P_M$. Por Pitágoras, $\|Px\|\le\|x\|$.
 
 ∎
 
@@ -5418,7 +5418,7 @@ $$
 4\operatorname{Re}\langle Tx,y\rangle\le m\big(\|x+y\|^2+\|x-y\|^2\big)=4m
 $$
 
-por la ley del paralelogramo. Si $Tx\neq0$, toma $y=Tx/\|Tx\|$: queda $\|Tx\|\le m$. $\blacksquare$
+por la ley del paralelogramo. Si $Tx\neq0$, toma $y=Tx/\|Tx\|$: queda $\|Tx\|\le m$.
 
 ∎
 
@@ -5444,7 +5444,7 @@ Se cumple una cadena de implicaciones.
 
 **Proposición 11.11** (la escalera de convergencias). Si $T_n\to T$ uniformemente, entonces $T_n\xrightarrow{s}T$, y si $T_n\xrightarrow{s}T$, entonces $T_n\xrightarrow{w}T$.
 
-**Demostración · [Proposición 11.11](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-escalera).** $\|T_nx-Tx\|\le\|T_n-T\|\|x\|$, y $|\langle(T_n-T)x,y\rangle|\le\|(T_n-T)x\|\|y\|$. $\blacksquare$
+**Demostración · [Proposición 11.11](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-escalera).** $\|T_nx-Tx\|\le\|T_n-T\|\|x\|$, y $|\langle(T_n-T)x,y\rangle|\le\|(T_n-T)x\|\|y\|$.
 
 ∎
 
@@ -5482,7 +5482,7 @@ $$
 \|R_nQ_nx-RQx\|\le\|R_n(Q_n-Q)x\|+\|(R_n-R)Qx\|\le M\|Q_nx-Qx\|+\|(R_n-R)(Qx)\|\to0 .
 $$
 
-(c) Con $R_n=S^n\xrightarrow{w}0$ y $Q_n=T^n\xrightarrow{s}0$ se tiene $T^nS^n=I$, que no tiende a $0$. $\blacksquare$
+(c) Con $R_n=S^n\xrightarrow{w}0$ y $Q_n=T^n\xrightarrow{s}0$ se tiene $T^nS^n=I$, que no tiende a $0$.
 
 ∎
 
@@ -5512,7 +5512,7 @@ Los resultados de la galería son estos.
 
 **Teorema 11.15** (el espectro es compacto). Para todo $T\in L(H)$, $\sigma(T)$ es un subconjunto compacto de $\mathbb C$ contenido en $\{|\lambda|\le\|T\|\}$, y no es vacío. Si $|\lambda|>\|T\|$, $(T-\lambda I)^{-1}=-\sum_{n\ge0}T^n/\lambda^{n+1}$.
 
-**Demostración · [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto).** Si $\|A\|<1$, la serie de Neumann (*Neumann series*) $\sum A^n$ converge en $L(H)$ (que es de Banach, [cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y es la inversa de $I-A$, porque $(I-A)\sum_{n\le N}A^n=I-A^{N+1}\to I$. Si $|\lambda|>\|T\|$, $T-\lambda I=-\lambda(I-T/\lambda)$ es invertible, con la serie del enunciado: $\sigma(T)$ está acotado. Para ver que $\rho(T)$ es abierto, sea $T-\lambda_0I$ invertible y $|\lambda-\lambda_0|<1/\|(T-\lambda_0I)^{-1}\|$: entonces $T-\lambda I=(T-\lambda_0I)\big(I-(\lambda-\lambda_0)(T-\lambda_0I)^{-1}\big)$ es invertible. Así $\sigma(T)$ es cerrado y acotado. Que no es vacío se enuncia aquí: si lo fuera, $\lambda\mapsto\langle(T-\lambda I)^{-1}x,y\rangle$ sería una función entera acotada y que tiende a $0$ en el infinito (porque $\|(T-\lambda I)^{-1}\|\le\sum_n\|T\|^n/|\lambda|^{n+1}=1/(|\lambda|-\|T\|)\to0$ cuando $|\lambda|\to\infty$), y el teorema de Liouville, de [Variable compleja](https://aaramirez.github.io/mate-variable-compleja/temario.html), la haría cero, lo que es imposible. $\blacksquare$
+**Demostración · [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto).** Si $\|A\|<1$, la serie de Neumann (*Neumann series*) $\sum A^n$ converge en $L(H)$ (que es de Banach, [cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y es la inversa de $I-A$, porque $(I-A)\sum_{n\le N}A^n=I-A^{N+1}\to I$. Si $|\lambda|>\|T\|$, $T-\lambda I=-\lambda(I-T/\lambda)$ es invertible, con la serie del enunciado: $\sigma(T)$ está acotado. Para ver que $\rho(T)$ es abierto, sea $T-\lambda_0I$ invertible y $|\lambda-\lambda_0|<1/\|(T-\lambda_0I)^{-1}\|$: entonces $T-\lambda I=(T-\lambda_0I)\big(I-(\lambda-\lambda_0)(T-\lambda_0I)^{-1}\big)$ es invertible. Así $\sigma(T)$ es cerrado y acotado. Que no es vacío se enuncia aquí: si lo fuera, $\lambda\mapsto\langle(T-\lambda I)^{-1}x,y\rangle$ sería una función entera acotada y que tiende a $0$ en el infinito (porque $\|(T-\lambda I)^{-1}\|\le\sum_n\|T\|^n/|\lambda|^{n+1}=1/(|\lambda|-\|T\|)\to0$ cuando $|\lambda|\to\infty$), y el teorema de Liouville, de [Variable compleja](https://aaramirez.github.io/mate-variable-compleja/temario.html), la haría cero, lo que es imposible.
 
 ∎
 
@@ -5524,7 +5524,7 @@ Los resultados de la galería son estos.
 
 *El disco abierto.* Para $|\lambda|<1$, $T-\lambda I$ no es inyectivo, luego $\lambda\in\sigma(T)$. Para $S$: $S-\lambda I$ es inyectivo (no hay valores propios) y, por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d), $\overline{\operatorname{im}(S-\lambda I)}=(\ker(T-\bar\lambda I))^\perp\ne H$, porque $\bar\lambda$ es valor propio de $T$: la imagen no es densa y $\lambda$ es espectro residual.
 
-*La circunferencia.* El espectro es cerrado y contiene el disco abierto, luego la circunferencia. Si $|\lambda|=1$, no hay vector propio ($|x_n|$ sería constante), así que $\ker(S^*-\bar\lambda I)=\ker(T-\bar\lambda I)=0$ y la imagen de $S-\lambda I$ es densa por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d); igual para $T$. No son sobre, porque están en el espectro. $\blacksquare$
+*La circunferencia.* El espectro es cerrado y contiene el disco abierto, luego la circunferencia. Si $|\lambda|=1$, no hay vector propio ($|x_n|$ sería constante), así que $\ker(S^*-\bar\lambda I)=\ker(T-\bar\lambda I)=0$ y la imagen de $S-\lambda I$ es densa por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d); igual para $T$. No son sobre, porque están en el espectro.
 
 ∎
 
@@ -5542,7 +5542,7 @@ Para un autoadjunto el espectro es real, está entre dos números que se leen en
 
 *$M$ está en el espectro.* Sea $A=M I-T$. Para todo $x$, $\langle Ax,x\rangle\ge0$ y existen $\|x_n\|=1$ con $\langle Ax_n,x_n\rangle\to0$. La forma $[x,y]=\langle Ax,y\rangle$ es hermítica no negativa, y verifica Cauchy-Schwarz, $|[x,y]|^2\le[x,x][y,y]$. Con $y=Ax$: $\|Ax\|^4=[x,Ax]^2\le[x,x]\,[Ax,Ax]=\langle Ax,x\rangle\langle A^2x,Ax\rangle\le\langle Ax,x\rangle\|A\|\|Ax\|^2$, es decir, $\|Ax\|^2\le\|A\|\langle Ax,x\rangle$. Entonces $Ax_n\to0$ y $A$ no está acotado inferiormente: no es invertible, $M\in\sigma(T)$. Igual con $m$ y $T-mI$.
 
-*Norma y radio.* Se cumple $\|T\|=\sup|\langle Tx,x\rangle|=\max\{|m|,|M|\}$ por la [Proposición 11.8](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-radio-num). *Reales y ortogonales.* $Tx=\lambda x$ da $\lambda\|x\|^2=\langle Tx,x\rangle\in\mathbb R$; y si $Tx=\lambda x$, $Ty=\mu y$ con $\lambda\ne\mu$, $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$. $\blacksquare$
+*Norma y radio.* Se cumple $\|T\|=\sup|\langle Tx,x\rangle|=\max\{|m|,|M|\}$ por la [Proposición 11.8](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-radio-num). *Reales y ortogonales.* $Tx=\lambda x$ da $\lambda\|x\|^2=\langle Tx,x\rangle\in\mathbb R$; y si $Tx=\lambda x$, $Ty=\mu y$ con $\lambda\ne\mu$, $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$.
 
 ∎
 
@@ -5571,7 +5571,7 @@ Un operador de **rango finito** (*finite rank*), $Tx=\sum_{i\le r}\langle x,u_i\
 
 (c) ($\Rightarrow$) Con $\varepsilon>0$, sea $y_1,\dots,y_m$ una red de $\varepsilon$ para $T(B_H)$, $Q$ la proyección ortogonal sobre $\operatorname{span}\{y_i\}$. Para $\|x\|\le1$, $\|Tx-QTx\|=\operatorname{dist}(Tx,\operatorname{span}\{y_i\})\le\min_i\|Tx-y_i\|<\varepsilon$. Luego $\|T-QT\|\le\varepsilon$ y $QT$ tiene rango finito. ($\Leftarrow$) es (a) más que el rango finito es compacto.
 
-(d) Una sucesión débilmente convergente está acotada (Banach-Steinhaus; [cap. 9](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html)), digamos por $M$. Si $Tx_n\not\to Tx$, hay $\varepsilon>0$ y una subsucesión con $\|Tx_{n_k}-Tx\|\ge\varepsilon$; por compacidad, otra subsucesión con $Tx_{n_k}\to y$ en norma. Pero también $Tx_{n_k}\rightharpoonup Tx$ (pues $\langle Tx_n,z\rangle=\langle x_n,T^*z\rangle\to\langle x,T^*z\rangle$), luego $y=Tx$ y $\|Tx_{n_k}-Tx\|\to0$: contradicción. $\blacksquare$
+(d) Una sucesión débilmente convergente está acotada (Banach-Steinhaus; [cap. 9](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html)), digamos por $M$. Si $Tx_n\not\to Tx$, hay $\varepsilon>0$ y una subsucesión con $\|Tx_{n_k}-Tx\|\ge\varepsilon$; por compacidad, otra subsucesión con $Tx_{n_k}\to y$ en norma. Pero también $Tx_{n_k}\rightharpoonup Tx$ (pues $\langle Tx_n,z\rangle=\langle x_n,T^*z\rangle\to\langle x,T^*z\rangle$), luego $y=Tx$ y $\|Tx_{n_k}-Tx\|\to0$: contradicción.
 
 ∎
 
@@ -5585,7 +5585,7 @@ Un laboratorio donde se apuesta. El operador diagonal $D_\lambda(x_n)=(\lambda_n
 
 **Teorema 11.21** (los diagonales compactos). $D_\lambda$ es compacto si y solo si $\lambda_n\to0$. Entonces $\|D_\lambda-P_ND_\lambda\|=\sup_{n>N}|\lambda_n|\to0$.
 
-**Demostración · [Teorema 11.21](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-diag-compacto).** Si $\lambda_n\to0$: $P_ND_\lambda$ tiene rango $N$ y $\|(D_\lambda-P_ND_\lambda)x\|^2=\sum_{n>N}|\lambda_n|^2|x_n|^2\le\sup_{n>N}|\lambda_n|^2\|x\|^2$, con igualdad aproximada en $e_n$. Esa cantidad tiende a $0$, y $D_\lambda$ es límite de rango finito: compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). Recíprocamente, si $\lambda_n\not\to0$ hay $\varepsilon>0$ y una subsucesión con $|\lambda_{n_k}|\ge\varepsilon$. Los $D_\lambda e_{n_k}=\lambda_{n_k}e_{n_k}$ cumplen $\|D_\lambda e_{n_k}-D_\lambda e_{n_l}\|^2=|\lambda_{n_k}|^2+|\lambda_{n_l}|^2\ge2\varepsilon^2$: la imagen de una sucesión acotada no tiene subsucesión de Cauchy. $\blacksquare$
+**Demostración · [Teorema 11.21](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-diag-compacto).** Si $\lambda_n\to0$: $P_ND_\lambda$ tiene rango $N$ y $\|(D_\lambda-P_ND_\lambda)x\|^2=\sum_{n>N}|\lambda_n|^2|x_n|^2\le\sup_{n>N}|\lambda_n|^2\|x\|^2$, con igualdad aproximada en $e_n$. Esa cantidad tiende a $0$, y $D_\lambda$ es límite de rango finito: compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). Recíprocamente, si $\lambda_n\not\to0$ hay $\varepsilon>0$ y una subsucesión con $|\lambda_{n_k}|\ge\varepsilon$. Los $D_\lambda e_{n_k}=\lambda_{n_k}e_{n_k}$ cumplen $\|D_\lambda e_{n_k}-D_\lambda e_{n_l}\|^2=|\lambda_{n_k}|^2+|\lambda_{n_l}|^2\ge2\varepsilon^2$: la imagen de una sucesión acotada no tiene subsucesión de Cauchy.
 
 ∎
 
@@ -5597,7 +5597,7 @@ Entre los operadores que más aparecen en el análisis, los integrales son compa
 
 **Proposición 11.22** (operadores integrales con núcleo de cuadrado integrable). Si $k\in L^2([0,1]^2)$, el operador $(Kf)(x)=\int_0^1k(x,y)f(y)\,dy$ es compacto en $L^2[0,1]$ y $\|K\|\le\|k\|_{L^2}$.
 
-**Demostración · [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs).** Por Cauchy-Schwarz, $|Kf(x)|^2\le\int|k(x,y)|^2\,dy\,\|f\|^2$; al integrar en $x$, $\|Kf\|^2\le\|k\|_{L^2}^2\|f\|^2$. Las funciones $\sum_ia_i\mathbb 1_{A_i}(x)\mathbb 1_{B_i}(y)$, con $A_i,B_i$ intervalos, son densas en $L^2([0,1]^2)$ ([Teoría de la medida](https://aaramirez.github.io/medida/08-espacios-lp.html)), y su operador, $f\mapsto\sum a_i\langle f,\mathbb 1_{B_i}\rangle\mathbb 1_{A_i}$, tiene rango finito. La cota aplicada a $k-k_\varepsilon$ da $\|K-K_\varepsilon\|<\varepsilon$, y $K$ es compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). $\blacksquare$
+**Demostración · [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs).** Por Cauchy-Schwarz, $|Kf(x)|^2\le\int|k(x,y)|^2\,dy\,\|f\|^2$; al integrar en $x$, $\|Kf\|^2\le\|k\|_{L^2}^2\|f\|^2$. Las funciones $\sum_ia_i\mathbb 1_{A_i}(x)\mathbb 1_{B_i}(y)$, con $A_i,B_i$ intervalos, son densas en $L^2([0,1]^2)$ ([Teoría de la medida](https://aaramirez.github.io/medida/08-espacios-lp.html)), y su operador, $f\mapsto\sum a_i\langle f,\mathbb 1_{B_i}\rangle\mathbb 1_{A_i}$, tiene rango finito. La cota aplicada a $k-k_\varepsilon$ da $\|K-K_\varepsilon\|<\varepsilon$, y $K$ es compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c).
 
 ∎
 
@@ -5615,7 +5615,7 @@ $$
 \|Tx_n-\lambda x_n\|^2=\|Tx_n\|^2-2\lambda\langle Tx_n,x_n\rangle+\lambda^2\le2\lambda^2-2\lambda\langle Tx_n,x_n\rangle\longrightarrow0 ,
 $$
 
-porque $\|Tx_n\|\le\|T\|=|\lambda|$. Por compacidad, otra subsucesión cumple $Tx_n\to y$. Entonces $\lambda x_n=Tx_n-(Tx_n-\lambda x_n)\to y$, y como $\lambda\ne0$, $x_n\to x:=y/\lambda$, con $\|x\|=1$. Por continuidad, $Tx=\lim Tx_n=y=\lambda x$. $\blacksquare$
+porque $\|Tx_n\|\le\|T\|=|\lambda|$. Por compacidad, otra subsucesión cumple $Tx_n\to y$. Entonces $\lambda x_n=Tx_n-(Tx_n-\lambda x_n)\to y$, y como $\lambda\ne0$, $x_n\to x:=y/\lambda$, con $\|x\|=1$. Por continuidad, $Tx=\lim Tx_n=y=\lambda x$.
 
 ∎
 
@@ -5639,7 +5639,7 @@ con la serie convergente en la norma de operador: $\big\|T-\sum_{n\le N}\lambda_
 
 *El espectro.* Si $\lambda\notin\{\lambda_n\}\cup\{0\}$, la distancia $\delta=\operatorname{dist}(\lambda,\{\lambda_n\}\cup\{0\})$ es positiva porque $\lambda_n\to0$ (ese conjunto es cerrado). Para $y\in H$ se resuelve $(T-\lambda I)x=y$ con $x=-\lambda^{-1}y_0+\sum_n\frac{\langle y,e_n\rangle}{\lambda_n-\lambda}e_n$, donde $y_0$ es la proyección de $y$ sobre $\ker T$; la serie converge porque $|\lambda_n-\lambda|\ge\delta$, y $\|x\|\le\max(1/|\lambda|,1/\delta)\|y\|$. Esa fórmula define un operador acotado $R$ con $(T-\lambda I)R=I$, y el mismo cálculo sobre $x$ da $R(T-\lambda I)=I$. Así $T-\lambda I$ es invertible y $\lambda\in\rho(T)$. Los $\lambda_n$ son valores propios, luego espectro. Si $\dim H=\infty$ y $0\in\rho(T)$, $I=T^{-1}T$ sería compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(b), contradicción con el cap. 2.
 
-*Multiplicidad finita.* Sea $Tx=\lambda x$ con $\lambda\ne0$. Para cada $n$, $\lambda\langle x,e_n\rangle=\langle Tx,e_n\rangle=\lambda_n\langle x,e_n\rangle$, así que $\langle x,e_n\rangle=0$ si $\lambda_n\ne\lambda$. Y $x\perp\ker T$ ($\langle x,z\rangle=\lambda^{-1}\langle x,Tz\rangle=0$). Luego $x$ es combinación de los $e_n$ con $\lambda_n=\lambda$, que son finitos porque $\lambda_n\to0$, y ese número coincide con la dimensión del espacio propio. $\blacksquare$
+*Multiplicidad finita.* Sea $Tx=\lambda x$ con $\lambda\ne0$. Para cada $n$, $\lambda\langle x,e_n\rangle=\langle Tx,e_n\rangle=\lambda_n\langle x,e_n\rangle$, así que $\langle x,e_n\rangle=0$ si $\lambda_n\ne\lambda$. Y $x\perp\ker T$ ($\langle x,z\rangle=\lambda^{-1}\langle x,Tz\rangle=0$). Luego $x$ es combinación de los $e_n$ con $\lambda_n=\lambda$, que son finitos porque $\lambda_n\to0$, y ese número coincide con la dimensión del espacio propio.
 
 ∎
 
@@ -5665,7 +5665,7 @@ El Volterra es el contraejemplo prometido.
 
 **Proposición 11.26** (el espectro de Volterra). En $L^2[0,1]$, $\sigma(V)=\{0\}$, sin valores propios, y sin embargo $\|V\|=2/\pi>0$.
 
-**Demostración · [Proposición 11.26](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-volterra).** Por inducción, $V^nf(x)=\int_0^x\frac{(x-t)^{n-1}}{(n-1)!}f(t)\,dt$: un núcleo de cuadrado integrable con $\iint|k_n|^2=\frac1{((n-1)!)^2(2n-1)(2n)}$, y la [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs) da $\|V^n\|\le1/(n-1)!$. Para $\lambda\ne0$ la serie $-\sum_{n\ge0}V^n/\lambda^{n+1}$ converge en $L(H)$ y es la inversa de $V-\lambda I$ (como en el [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto)): $\sigma(V)\subseteq\{0\}$. Como el espectro no es vacío, $\sigma(V)=\{0\}$. No hay valores propios, ni siquiera $0$: $Vf=0$ da $\int_0^xf=0$ para todo $x$, luego $f=0$. $\blacksquare$
+**Demostración · [Proposición 11.26](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-volterra).** Por inducción, $V^nf(x)=\int_0^x\frac{(x-t)^{n-1}}{(n-1)!}f(t)\,dt$: un núcleo de cuadrado integrable con $\iint|k_n|^2=\frac1{((n-1)!)^2(2n-1)(2n)}$, y la [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs) da $\|V^n\|\le1/(n-1)!$. Para $\lambda\ne0$ la serie $-\sum_{n\ge0}V^n/\lambda^{n+1}$ converge en $L(H)$ y es la inversa de $V-\lambda I$ (como en el [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto)): $\sigma(V)\subseteq\{0\}$. Como el espectro no es vacío, $\sigma(V)=\{0\}$. No hay valores propios, ni siquiera $0$: $Vf=0$ da $\int_0^xf=0$ para todo $x$, luego $f=0$.
 
 ∎
 
@@ -5770,7 +5770,7 @@ El operador $K$ tiene una historia escondida. Si $g\in L^2[0,1]$ y $f=Kg$, enton
 
 *Diagrama: **El truco de la inversa.** De izquierda a derecha: el problema $-f''=\mu f$ con $f(0)=0$ y $f'(1)=0$ (operador $L$ no acotado, sin teorema espectral directo); la función de Green (*Green's function*) $G(x,y)=\min(x,y)$ y su operador integral $K=L^{-1}$ (compacto, autoadjunto); el teorema espectral de $K$ (valores propios $\lambda_k\to0$ y base ortonormal); y de vuelta, los valores propios de $L$, $\mu_k=1/\lambda_k$, con las mismas funciones propias, que dan el desarrollo $f=\sum c_k\sqrt2\operatorname{sen}((k-\tfrac12)\pi x)$ de cualquier $f\in L^2$.* ([ver el diagrama](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#11-diagrama-10))
 
-Para $-(pu')'+qu=\mu wu$ con condiciones de borde, la función de Green es simétrica y de cuadrado integrable, el mismo argumento da valores propios $\mu_k\to\infty$ y funciones propias que son base de $L^2$: senos, cosenos o polinomios de Legendre según el problema. Los detalles (regularidad, qué series convergen puntualmente, el fenómeno de Gibbs) están en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html), que usa este teorema como herramienta.
+Para $-(pu')'+qu=\mu wu$ con condiciones de borde, la función de Green es simétrica y de cuadrado integrable, el mismo argumento da valores propios $\mu_k\to\infty$ y funciones propias que son base de $L^2$: senos, cosenos o polinomios de Legendre según el problema. Los detalles (regularidad, qué series convergen puntualmente, el fenómeno de Gibbs) están en Ecuaciones en derivadas parciales ([Fourier](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/04-series-de-fourier.html), [Sturm-Liouville](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.html)), que usa este teorema como herramienta.
 
 ## Ejercicios
 

@@ -33,7 +33,7 @@ En $\mathbb R^n$ hay tres normas que ya conoces: $\|x\|_1=\sum|x_i|$, $\|x\|_2=\
 
 **Demostración · [Proposición 1.2](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-distancia).** $d(x,y)=0$ si y solo si $x=y$ por (N1); $d(y,x)=\|(-1)(x-y)\|=d(x,y)$ por (N2); y $d(x,z)=\|(x-y)+(y-z)\|\le d(x,y)+d(y,z)$ por (N3). Las dos propiedades extra son evidentes porque $(x+z)-(y+z)=x-y$ y $\lambda x-\lambda y=\lambda(x-y)$.
 
-Al revés, sea $d$ una métrica con las dos propiedades y $\|x\|:=d(x,0)$. (N1) es la de $d$. (N2): $d(\lambda x,0)=|\lambda|d(x,0)$. (N3): trasladando por $y$, $\|x+y\|=d(x+y,0)\le d(x+y,y)+d(y,0)=d(x,0)+d(y,0)$. Por la invariancia, $d(x,y)=d(x-y,0)=\|x-y\|$. $\blacksquare$
+Al revés, sea $d$ una métrica con las dos propiedades y $\|x\|:=d(x,0)$. (N1) es la de $d$. (N2): $d(\lambda x,0)=|\lambda|d(x,0)$. (N3): trasladando por $y$, $\|x+y\|=d(x+y,0)\le d(x+y,y)+d(y,0)=d(x,0)+d(y,0)$. Por la invariancia, $d(x,y)=d(x-y,0)=\|x-y\|$.
 
 ∎
 
@@ -41,7 +41,7 @@ No toda métrica viene de una norma: la métrica discreta ($d=1$ si $x\ne y$) no
 
 **Proposición 1.3** (la norma y las operaciones son continuas). En un espacio normado, $\big|\|x\|-\|y\|\big|\le\|x-y\|$, así que la norma es continua. La suma $(x,y)\mapsto x+y$ y el producto por escalares $(\lambda,x)\mapsto\lambda x$ también lo son.
 
-**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-continuidad).** $\|x\|=\|(x-y)+y\|\le\|x-y\|+\|y\|$; intercambiando $x$ e $y$ queda la otra desigualdad. Para la suma, $\|(x+y)-(x_0+y_0)\|\le\|x-x_0\|+\|y-y_0\|$. Para el producto, $\|\lambda x-\lambda_0x_0\|\le|\lambda|\,\|x-x_0\|+|\lambda-\lambda_0|\,\|x_0\|$, que es chico si $x$ está cerca de $x_0$ y $\lambda$ de $\lambda_0$ (con $|\lambda|\le|\lambda_0|+1$). $\blacksquare$
+**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-continuidad).** $\|x\|=\|(x-y)+y\|\le\|x-y\|+\|y\|$; intercambiando $x$ e $y$ queda la otra desigualdad. Para la suma, $\|(x+y)-(x_0+y_0)\|\le\|x-x_0\|+\|y-y_0\|$. Para el producto, $\|\lambda x-\lambda_0x_0\|\le|\lambda|\,\|x-x_0\|+|\lambda-\lambda_0|\,\|x_0\|$, que es chico si $x$ está cerca de $x_0$ y $\lambda$ de $\lambda_0$ (con $|\lambda|\le|\lambda_0|+1$).
 
 ∎
 
@@ -57,7 +57,7 @@ Toda sucesión convergente es de Cauchy: $\|x_n-x_m\|\le\|x_n-x\|+\|x-x_m\|$. La
 
 **Lema 1.5** (una subsucesión que converge). Si $(x_n)$ es de Cauchy y una subsucesión $(x_{n_k})$ converge a $x$, entonces $x_n\to x$.
 
-**Demostración · [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion).** Dado $\varepsilon>0$, sea $N$ con $\|x_n-x_m\|<\varepsilon/2$ si $n,m\ge N$, y sea $k$ con $n_k\ge N$ y $\|x_{n_k}-x\|<\varepsilon/2$. Para $n\ge N$, $\|x_n-x\|\le\|x_n-x_{n_k}\|+\|x_{n_k}-x\|<\varepsilon$. $\blacksquare$
+**Demostración · [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion).** Dado $\varepsilon>0$, sea $N$ con $\|x_n-x_m\|<\varepsilon/2$ si $n,m\ge N$, y sea $k$ con $n_k\ge N$ y $\|x_{n_k}-x\|<\varepsilon/2$. Para $n\ge N$, $\|x_n-x\|\le\|x_n-x_{n_k}\|+\|x_{n_k}-x\|<\varepsilon$.
 
 ∎
 
@@ -89,7 +89,7 @@ Hay dos reglas de lectura. Un subespacio de un Banach es de Banach exactamente c
 
 **Proposición 1.8** (subespacio completo y subespacio cerrado). Sea $Y$ un subespacio de un espacio normado $X$. (a) Si $X$ es de Banach e $Y$ es cerrado, $Y$ es de Banach. (b) Si $Y$ es completo (con la norma de $X$), $Y$ es cerrado en $X$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado).** (a) Una sucesión de Cauchy en $Y$ lo es en $X$, converge a un $x\in X$, y $x\in Y$ por ser $Y$ cerrado. (b) Si $y_n\in Y$ y $y_n\to x\in X$, $(y_n)$ es de Cauchy, converge a algún $y\in Y$ por completitud de $Y$, y por la unicidad del límite $x=y\in Y$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado).** (a) Una sucesión de Cauchy en $Y$ lo es en $X$, converge a un $x\in X$, y $x\in Y$ por ser $Y$ cerrado. (b) Si $y_n\in Y$ y $y_n\to x\in X$, $(y_n)$ es de Cauchy, converge a algún $y\in Y$ por completitud de $Y$, y por la unicidad del límite $x=y\in Y$.
 
 ∎
 
@@ -119,7 +119,7 @@ $$
 
 con todas las inclusiones estrictas. En $[0,1]$, con la medida de Lebesgue, la cadena de $L^p$ va al revés.
 
-**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-inclusiones).** Si $x\ne0$, $y=x/\|x\|_p$ cumple $\|y\|_p=1$, así que $|y_k|\le1$ y $|y_k|^q\le|y_k|^p$; sumando, $\|y\|_q^q\le1$, es decir $\|x\|_q\le\|x\|_p$. Cada $|x_k|\le\|x\|_q$, de donde $\|x\|_\infty\le\|x\|_q$. Si $x\in\ell^q$, $|x_k|^q\to0$ (término de una serie convergente), luego $x\in c_0$; $c_0\subset c\subset\ell^\infty$ porque una sucesión convergente está acotada. Estrictas: para $p<q$, $x_n=n^{-2/(p+q)}$ está en $\ell^q$ (porque $2q/(p+q)>1$) y no en $\ell^p$ (porque $2p/(p+q)<1$), por el criterio $\sum n^{-s}<\infty\iff s>1$ de la nota de abajo; $(1/n^2)\in\ell^1\setminus c_{00}$; $(1/\ln(n+1))$ está en $c_0$ y en ningún $\ell^p$; $(1,1,1,\dots)\in c\setminus c_0$ y $((-1)^n)\in\ell^\infty\setminus c$. $\blacksquare$
+**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-inclusiones).** Si $x\ne0$, $y=x/\|x\|_p$ cumple $\|y\|_p=1$, así que $|y_k|\le1$ y $|y_k|^q\le|y_k|^p$; sumando, $\|y\|_q^q\le1$, es decir $\|x\|_q\le\|x\|_p$. Cada $|x_k|\le\|x\|_q$, de donde $\|x\|_\infty\le\|x\|_q$. Si $x\in\ell^q$, $|x_k|^q\to0$ (término de una serie convergente), luego $x\in c_0$; $c_0\subset c\subset\ell^\infty$ porque una sucesión convergente está acotada. Estrictas: para $p<q$, $x_n=n^{-2/(p+q)}$ está en $\ell^q$ (porque $2q/(p+q)>1$) y no en $\ell^p$ (porque $2p/(p+q)<1$), por el criterio $\sum n^{-s}<\infty\iff s>1$ de la nota de abajo; $(1/n^2)\in\ell^1\setminus c_{00}$; $(1/\ln(n+1))$ está en $c_0$ y en ningún $\ell^p$; $(1,1,1,\dots)\in c\setminus c_0$ y $((-1)^n)\in\ell^\infty\setminus c$.
 
 ∎
 
@@ -211,7 +211,7 @@ La forma de la bola cuenta qué espacio es. Un **punto extremo** (*extreme point
 
 (b) Si $\|x\|_\infty=1$ y algún $|x_i|<1$, $x$ es el punto medio de $x\pm te_i$ para $t$ pequeño, ambos en la bola. Un vértice $v$ con $v_i=\pm1$ en todas las coordenadas es extremo: $v_i=\frac12(u_i+w_i)$ con $|u_i|,|w_i|\le1$ fuerza $u_i=w_i=v_i$.
 
-(c) Sean $\|x\|_p=\|y\|_p=1$ con $x\ne y$. Como $t\mapsto|t|^p$ es estrictamente convexa en $\mathbb K$ para $p>1$, $\big|\frac{x_i+y_i}2\big|^p<\frac12(|x_i|^p+|y_i|^p)$ en toda coordenada con $x_i\ne y_i$ (hay alguna) y $\le$ en las demás. Sumando, $\|\frac{x+y}2\|_p^p<1$. Entonces un punto $z$ con $\|z\|_p=1$ no es el punto medio de dos puntos distintos de la bola: si lo fuera con alguno de norma menor que $1$, la desigualdad triangular daría $\|z\|_p<1$; y si los dos tuvieran norma $1$, acabamos de ver que $\|z\|_p<1$. $\blacksquare$
+(c) Sean $\|x\|_p=\|y\|_p=1$ con $x\ne y$. Como $t\mapsto|t|^p$ es estrictamente convexa en $\mathbb K$ para $p>1$, $\big|\frac{x_i+y_i}2\big|^p<\frac12(|x_i|^p+|y_i|^p)$ en toda coordenada con $x_i\ne y_i$ (hay alguna) y $\le$ en las demás. Sumando, $\|\frac{x+y}2\|_p^p<1$. Entonces un punto $z$ con $\|z\|_p=1$ no es el punto medio de dos puntos distintos de la bola: si lo fuera con alguno de norma menor que $1$, la desigualdad triangular daría $\|z\|_p<1$; y si los dos tuvieran norma $1$, acabamos de ver que $\|z\|_p<1$.
 
 ∎
 
@@ -235,7 +235,7 @@ La completitud de la lista es el otro hecho que se necesita. Para no repetir pru
 
 *$c_0$ es cerrado en $c$.* Con las mismas $x^{(n)}\in c_0$ y $\|x^{(n)}-x\|_\infty\to0$: para cada $n$, $\limsup_k|x_k|\le\|x-x^{(n)}\|_\infty+\limsup_k|x^{(n)}_k|=\|x-x^{(n)}\|_\infty$, que tiende a $0$ con $n$; luego $x_k\to0$.
 
-*$C(K)$ es cerrado en $B(K)$.* Una función continua en un compacto está acotada, y un límite uniforme de continuas es continuo (argumento de $\varepsilon/3$ del [cap. 10 de Topología](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html), donde también está la completitud de $C[a,b]$). $\blacksquare$
+*$C(K)$ es cerrado en $B(K)$.* Una función continua en un compacto está acotada, y un límite uniforme de continuas es continuo (argumento de $\varepsilon/3$ del [cap. 10 de Topología](https://aaramirez.github.io/mate-topologia/10-espacios-de-funciones.html), donde también está la completitud de $C[a,b]$).
 
 ∎
 
@@ -251,7 +251,7 @@ $$
 
 con igualdad si y solo si $a^p=b^q$.
 
-**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-young).** Si $a=0$ o $b=0$ es trivial. Si no, el logaritmo es estrictamente cóncavo, y con los pesos $\frac1p$ y $\frac1q$ (que suman $1$): $\log\!\big(\frac1pa^p+\frac1qb^q\big)\ge\frac1p\log a^p+\frac1q\log b^q=\log a+\log b=\log(ab)$. La igualdad en una función estrictamente cóncava ocurre solo si los dos puntos coinciden: $a^p=b^q$. $\blacksquare$
+**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-young).** Si $a=0$ o $b=0$ es trivial. Si no, el logaritmo es estrictamente cóncavo, y con los pesos $\frac1p$ y $\frac1q$ (que suman $1$): $\log\!\big(\frac1pa^p+\frac1qb^q\big)\ge\frac1p\log a^p+\frac1q\log b^q=\log a+\log b=\log(ab)$. La igualdad en una función estrictamente cóncava ocurre solo si los dos puntos coinciden: $a^p=b^q$.
 
 ∎
 
@@ -263,7 +263,7 @@ $$
 
 Si $1<p<\infty$ y ninguno es cero, hay igualdad si y solo si $|x_k|^p/\|x\|_p^p=|y_k|^q/\|y\|_q^q$ para todo $k$. Con $p=q=2$ es la desigualdad de **Cauchy-Schwarz** (*Cauchy-Schwarz inequality*).
 
-**Demostración · [Teorema 1.15](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-holder).** Para $p=1$: $\sum|x_ky_k|\le\sup_k|y_k|\sum|x_k|$ (y simétricamente para $p=\infty$). Sea $1<p<\infty$ y sean $x,y$ no nulos (si no, es trivial). Con $a_k=|x_k|/\|x\|_p$ y $b_k=|y_k|/\|y\|_q$, la desigualdad de Young da $a_kb_k\le a_k^p/p+b_k^q/q$ para cada $k$. Sumando, $\sum a_kb_k\le\frac1p\sum a_k^p+\frac1q\sum b_k^q=\frac1p+\frac1q=1$, y multiplicar por $\|x\|_p\|y\|_q$ es [(1.4)](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#eq:af01-holder). La igualdad exige igualdad en cada término de Young, es decir $a_k^p=b_k^q$. $\blacksquare$
+**Demostración · [Teorema 1.15](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-holder).** Para $p=1$: $\sum|x_ky_k|\le\sup_k|y_k|\sum|x_k|$ (y simétricamente para $p=\infty$). Sea $1<p<\infty$ y sean $x,y$ no nulos (si no, es trivial). Con $a_k=|x_k|/\|x\|_p$ y $b_k=|y_k|/\|y\|_q$, la desigualdad de Young da $a_kb_k\le a_k^p/p+b_k^q/q$ para cada $k$. Sumando, $\sum a_kb_k\le\frac1p\sum a_k^p+\frac1q\sum b_k^q=\frac1p+\frac1q=1$, y multiplicar por $\|x\|_p\|y\|_q$ es [(1.4)](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#eq:af01-holder). La igualdad exige igualdad en cada término de Young, es decir $a_k^p=b_k^q$.
 
 ∎
 
@@ -275,7 +275,7 @@ $$
 \sum_{k\le N}s_k^p\le\sum_{k\le N}|x_k|\,s_k^{p-1}+\sum_{k\le N}|y_k|\,s_k^{p-1}\le\big(\|x\|_p+\|y\|_p\big)\Big(\sum_{k\le N}s_k^{p}\Big)^{1/q},\tag{1.5}
 $$
 
-donde cada sumando usa Hölder con los exponentes $p$ y $q$ (y $\sum s_k^{(p-1)q}=\sum s_k^p$). Si la suma es $>0$, se divide por $(\sum_{k\le N}s_k^p)^{1/q}$ y queda $(\sum_{k\le N}s_k^p)^{1/p}\le\|x\|_p+\|y\|_p$. Como la cota no depende de $N$, la serie $\sum s_k^p$ converge y se pasa al límite. $\blacksquare$
+donde cada sumando usa Hölder con los exponentes $p$ y $q$ (y $\sum s_k^{(p-1)q}=\sum s_k^p$). Si la suma es $>0$, se divide por $(\sum_{k\le N}s_k^p)^{1/q}$ y queda $(\sum_{k\le N}s_k^p)^{1/p}\le\|x\|_p+\|y\|_p$. Como la cota no depende de $N$, la serie $\sum s_k^p$ converge y se pasa al límite.
 
 ∎
 
@@ -295,7 +295,7 @@ Con Minkowski en la mano, la completitud de $\ell^p$ sigue el mismo guion que la
 
 **Teorema 1.19** (ℓᵖ es de Banach). Para $1\le p<\infty$, $\ell^p$ es un espacio de Banach.
 
-**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-lp-banach).** Sea $(x^{(n)})$ de Cauchy en $\ell^p$ y $\varepsilon>0$: hay $N$ con $\|x^{(n)}-x^{(m)}\|_p<\varepsilon$ si $n,m\ge N$. Para cada coordenada $k$, $|x^{(n)}_k-x^{(m)}_k|\le\|x^{(n)}-x^{(m)}\|_p$: $(x^{(n)}_k)_n$ es de Cauchy en $\mathbb K$ y converge a un $x_k$. Sea $x=(x_k)$. Para todo $K$ y $n,m\ge N$, $\sum_{k\le K}|x^{(n)}_k-x^{(m)}_k|^p<\varepsilon^p$; como es una suma **finita**, se puede hacer $m\to\infty$ término a término: $\sum_{k\le K}|x^{(n)}_k-x_k|^p\le\varepsilon^p$. La cota no depende de $K$; con $K\to\infty$, $x^{(n)}-x\in\ell^p$ y $\|x^{(n)}-x\|_p\le\varepsilon$ para $n\ge N$. Entonces $x=x^{(N)}-(x^{(N)}-x)\in\ell^p$ (Minkowski) y $x^{(n)}\to x$ en $\ell^p$. $\blacksquare$
+**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-lp-banach).** Sea $(x^{(n)})$ de Cauchy en $\ell^p$ y $\varepsilon>0$: hay $N$ con $\|x^{(n)}-x^{(m)}\|_p<\varepsilon$ si $n,m\ge N$. Para cada coordenada $k$, $|x^{(n)}_k-x^{(m)}_k|\le\|x^{(n)}-x^{(m)}\|_p$: $(x^{(n)}_k)_n$ es de Cauchy en $\mathbb K$ y converge a un $x_k$. Sea $x=(x_k)$. Para todo $K$ y $n,m\ge N$, $\sum_{k\le K}|x^{(n)}_k-x^{(m)}_k|^p<\varepsilon^p$; como es una suma **finita**, se puede hacer $m\to\infty$ término a término: $\sum_{k\le K}|x^{(n)}_k-x_k|^p\le\varepsilon^p$. La cota no depende de $K$; con $K\to\infty$, $x^{(n)}-x\in\ell^p$ y $\|x^{(n)}-x\|_p\le\varepsilon$ para $n\ge N$. Entonces $x=x^{(N)}-(x^{(N)}-x)\in\ell^p$ (Minkowski) y $x^{(n)}\to x$ en $\ell^p$.
 
 ∎
 
@@ -311,7 +311,7 @@ Una **serie** $\sum x_k$ en un normado converge si lo hacen sus sumas parciales 
 
 **Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series).** (⇒) Sea $\sum\|x_k\|<\infty$. Para $N<M$, $\|S_M-S_N\|=\big\|\sum_{N<k\le M}x_k\big\|\le\sum_{N<k\le M}\|x_k\|$, que es chico para $N$ grande porque es un trozo de la cola de una serie convergente. Entonces $(S_N)$ es de Cauchy y converge por completitud.
 
-(⇐) Sea $(x_n)$ de Cauchy. Elige $n_1<n_2<\cdots$ tales que $\|x_m-x_n\|<2^{-k}$ si $m,n\ge n_k$. Sean $y_1=x_{n_1}$ y $y_k=x_{n_k}-x_{n_{k-1}}$ para $k\ge2$. Como $n_k,n_{k-1}\ge n_{k-1}$, $\|y_k\|<2^{-(k-1)}$, y $\sum\|y_k\|\le\|x_{n_1}\|+\sum_{k\ge2}2^{-(k-1)}<\infty$. Por hipótesis $\sum y_k$ converge; sus sumas parciales son $y_1+\dots+y_k=x_{n_k}$ (se telescopan), así que $x_{n_k}\to x$ para algún $x$. Por el [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion), toda la sucesión $x_n\to x$. $\blacksquare$
+(⇐) Sea $(x_n)$ de Cauchy. Elige $n_1<n_2<\cdots$ tales que $\|x_m-x_n\|<2^{-k}$ si $m,n\ge n_k$. Sean $y_1=x_{n_1}$ y $y_k=x_{n_k}-x_{n_{k-1}}$ para $k\ge2$. Como $n_k,n_{k-1}\ge n_{k-1}$, $\|y_k\|<2^{-(k-1)}$, y $\sum\|y_k\|\le\|x_{n_1}\|+\sum_{k\ge2}2^{-(k-1)}<\infty$. Por hipótesis $\sum y_k$ converge; sus sumas parciales son $y_1+\dots+y_k=x_{n_k}$ (se telescopan), así que $x_{n_k}\to x$ para algún $x$. Por el [Lema 1.5](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-subsucesion), toda la sucesión $x_n\to x$.
 
 ∎
 
@@ -341,7 +341,7 @@ $$
 
 **Demostración · [Teorema 1.21](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cociente).** *Es una norma.* (N2): para $\lambda\ne0$, $\inf_m\|\lambda x+m\|=\inf_m|\lambda|\,\|x+m/\lambda\|=|\lambda|\,\|x+M\|$, y $\lambda=0$ es trivial. (N3): dados $\varepsilon>0$ y $m_1,m_2\in M$ con $\|x+m_1\|<\|x+M\|+\varepsilon$ y $\|y+m_2\|<\|y+M\|+\varepsilon$, $\|(x+y)+M\|\le\|x+y+m_1+m_2\|<\|x+M\|+\|y+M\|+2\varepsilon$. (N1): si $\|x+M\|=0$, hay $m_n\in M$ con $\|x+m_n\|\to0$, o sea $-m_n\to x$; como $M$ es cerrado, $x\in M$ y $x+M=M=0$ en el cociente. Aquí se usa que $M$ sea cerrado.
 
-*Es completo.* Sea $\sum(x_n+M)$ absolutamente convergente, $\sum\|x_n+M\|<\infty$. Elige $m_n\in M$ con $\|x_n+m_n\|<\|x_n+M\|+2^{-n}$. Entonces $\sum\|x_n+m_n\|<\infty$, y por el [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series) la serie $\sum(x_n+m_n)$ converge en $X$ a un $s$. La aplicación $\pi(y)=y+M$ cumple $\|\pi(y)\|\le\|y\|$ y es lineal, así que $\big\|\sum_{n\le N}(x_n+M)-(s+M)\big\|=\|\pi(\sum_{n\le N}(x_n+m_n)-s)\|\le\|\sum_{n\le N}(x_n+m_n)-s\|\to0$. La serie del cociente converge a $s+M$, y el criterio da que $X/M$ es de Banach. $\blacksquare$
+*Es completo.* Sea $\sum(x_n+M)$ absolutamente convergente, $\sum\|x_n+M\|<\infty$. Elige $m_n\in M$ con $\|x_n+m_n\|<\|x_n+M\|+2^{-n}$. Entonces $\sum\|x_n+m_n\|<\infty$, y por el [Teorema 1.20](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-series) la serie $\sum(x_n+m_n)$ converge en $X$ a un $s$. La aplicación $\pi(y)=y+M$ cumple $\|\pi(y)\|\le\|y\|$ y es lineal, así que $\big\|\sum_{n\le N}(x_n+M)-(s+M)\big\|=\|\pi(\sum_{n\le N}(x_n+m_n)-s)\|\le\|\sum_{n\le N}(x_n+m_n)-s\|\to0$. La serie del cociente converge a $s+M$, y el criterio da que $X/M$ es de Banach.
 
 ∎
 
@@ -359,7 +359,7 @@ La segunda construcción es la suma directa. En $X\times Y$ (la suma coordenada 
 
 **Teorema 1.24** (los polinomios no son completos con el supremo). $(\mathcal P[0,1],\|\cdot\|_\infty)$ no es un espacio de Banach.
 
-**Demostración · [Teorema 1.24](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-polinomios).** Sean $p_N(x)=\sum_{k\le N}x^k/k!$. Para $N<M$, $\|p_M-p_N\|_\infty\le\sum_{N<k\le M}1/k!$ (porque $|x^k|\le1$ en $[0,1]$), que tiende a $0$: la sucesión es de Cauchy en $\mathcal P[0,1]$; es decir, la serie $\sum x^k/k!$ es absolutamente convergente. Converge en $C[0,1]$, que es de Banach, a una función $f$; veamos que $f=e^x$: por el desarrollo de Taylor con resto de Lagrange, $|e^x-p_N(x)|\le e^{\xi}x^{N+1}/(N+1)!\le e/(N+1)!\to0$ en $[0,1]$. Si $p_N\to q$ en $\mathcal P[0,1]$, también $p_N\to q$ en $C[0,1]$ y por la unicidad del límite $q=e^x$. Pero un polinomio de grado $d$ tiene derivada de orden $d+1$ igual a cero y la de $e^x$ no se anula nunca: $e^x$ no es un polinomio. La sucesión de Cauchy $(p_N)$ no tiene límite en $\mathcal P[0,1]$. $\blacksquare$
+**Demostración · [Teorema 1.24](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-polinomios).** Sean $p_N(x)=\sum_{k\le N}x^k/k!$. Para $N<M$, $\|p_M-p_N\|_\infty\le\sum_{N<k\le M}1/k!$ (porque $|x^k|\le1$ en $[0,1]$), que tiende a $0$: la sucesión es de Cauchy en $\mathcal P[0,1]$; es decir, la serie $\sum x^k/k!$ es absolutamente convergente. Converge en $C[0,1]$, que es de Banach, a una función $f$; veamos que $f=e^x$: por el desarrollo de Taylor con resto de Lagrange, $|e^x-p_N(x)|\le e^{\xi}x^{N+1}/(N+1)!\le e/(N+1)!\to0$ en $[0,1]$. Si $p_N\to q$ en $\mathcal P[0,1]$, también $p_N\to q$ en $C[0,1]$ y por la unicidad del límite $q=e^x$. Pero un polinomio de grado $d$ tiene derivada de orden $d+1$ igual a cero y la de $e^x$ no se anula nunca: $e^x$ no es un polinomio. La sucesión de Cauchy $(p_N)$ no tiene límite en $\mathcal P[0,1]$.
 
 ∎
 
@@ -369,7 +369,7 @@ El mismo patrón explica a $c_{00}$.
 
 **Proposición 1.25** (c₀₀: denso en unos, no en otros, y nunca completo). $c_{00}$ es denso en $\ell^p$ ($1\le p<\infty$) y en $c_0$, no es denso en $c$ ni en $\ell^\infty$, y con la norma del supremo no es completo: su completación es $c_0$.
 
-**Demostración · [Proposición 1.25](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-c00).** Sea $P_Nx=(x_1,\dots,x_N,0,0,\dots)\in c_{00}$. Si $x\in\ell^p$, $\|x-P_Nx\|_p^p=\sum_{k>N}|x_k|^p\to0$. Si $x\in c_0$ y $\varepsilon>0$, $|x_k|<\varepsilon$ para $k>N$ grande, y $\|x-P_Nx\|_\infty\le\varepsilon$. En cambio, para $y\in c_{00}$ la sucesión $(1,1,\dots)$ cumple $\|(1,1,\dots)-y\|_\infty\ge1$ (donde $y_k=0$, la diferencia es $1$): la constante $1$ no está en la clausura de $c_{00}$ aunque esté en $c$ y en $\ell^\infty$. Como $c_{00}\subset c_0$ es denso y $c_0$ es de Banach, $c_{00}$ no es completo si $c_{00}\ne c_0$ (un completo es cerrado, [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado)); y $(1/k)_k\in c_0\setminus c_{00}$. Concretamente, $x^{(n)}=(1,\tfrac12,\dots,\tfrac1n,0,\dots)$ es de Cauchy ($\|x^{(n)}-x^{(m)}\|_\infty=\frac1{n+1}$ para $n<m$) y su único límite posible es $(1/k)$. $\blacksquare$
+**Demostración · [Proposición 1.25](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-c00).** Sea $P_Nx=(x_1,\dots,x_N,0,0,\dots)\in c_{00}$. Si $x\in\ell^p$, $\|x-P_Nx\|_p^p=\sum_{k>N}|x_k|^p\to0$. Si $x\in c_0$ y $\varepsilon>0$, $|x_k|<\varepsilon$ para $k>N$ grande, y $\|x-P_Nx\|_\infty\le\varepsilon$. En cambio, para $y\in c_{00}$ la sucesión $(1,1,\dots)$ cumple $\|(1,1,\dots)-y\|_\infty\ge1$ (donde $y_k=0$, la diferencia es $1$): la constante $1$ no está en la clausura de $c_{00}$ aunque esté en $c$ y en $\ell^\infty$. Como $c_{00}\subset c_0$ es denso y $c_0$ es de Banach, $c_{00}$ no es completo si $c_{00}\ne c_0$ (un completo es cerrado, [Proposición 1.8](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html#af01-cerrado)); y $(1/k)_k\in c_0\setminus c_{00}$. Concretamente, $x^{(n)}=(1,\tfrac12,\dots,\tfrac1n,0,\dots)$ es de Cauchy ($\|x^{(n)}-x^{(m)}\|_\infty=\frac1{n+1}$ para $n<m$) y su único límite posible es $(1/k)$.
 
 ∎
 

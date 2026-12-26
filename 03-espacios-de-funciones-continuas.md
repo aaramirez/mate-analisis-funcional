@@ -29,7 +29,7 @@ Recordamos que $f_n\to f$ **uniformemente** (*uniformly*) si $\|f_n-f\|_\infty\t
 
 La idea: el conjunto donde $f_n$ ya está a menos de $\varepsilon$ de $f$ es abierto, crece con $n$ y termina cubriendo $K$; la compacidad dice que un solo $n$ basta.
 
-**Demostración · [Teorema 3.2](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dini).** Sea $g_n=f_n-f\ge0$, continua, con $g_n\downarrow0$ en cada punto. Fijado $\varepsilon>0$, sea $U_n=\{x\in K:\ g_n(x)<\varepsilon\}$. Cada $U_n$ es abierto, porque $g_n$ es continua. Además $U_n\subseteq U_{n+1}$, porque $g_{n+1}\le g_n$. Y $\bigcup_nU_n=K$, porque $g_n(x)\to0$ para cada $x$. Por compacidad, finitos $U_{n_1},\dots,U_{n_r}$ cubren $K$, y como crecen, $K=U_N$ con $N=\max n_i$. Entonces, para $n\ge N$ y todo $x$, $0\le g_n(x)\le g_N(x)<\varepsilon$, o sea $\|f_n-f\|_\infty<\varepsilon$ para $n\ge N$. $\blacksquare$
+**Demostración · [Teorema 3.2](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dini).** Sea $g_n=f_n-f\ge0$, continua, con $g_n\downarrow0$ en cada punto. Fijado $\varepsilon>0$, sea $U_n=\{x\in K:\ g_n(x)<\varepsilon\}$. Cada $U_n$ es abierto, porque $g_n$ es continua. Además $U_n\subseteq U_{n+1}$, porque $g_{n+1}\le g_n$. Y $\bigcup_nU_n=K$, porque $g_n(x)\to0$ para cada $x$. Por compacidad, finitos $U_{n_1},\dots,U_{n_r}$ cubren $K$, y como crecen, $K=U_N$ con $N=\max n_i$. Entonces, para $n\ge N$ y todo $x$, $0\le g_n(x)\le g_N(x)<\varepsilon$, o sea $\|f_n-f\|_\infty<\varepsilon$ para $n\ge N$.
 
 ∎
 
@@ -61,7 +61,7 @@ Dentro de $C(K)$ hay una estructura más que la de espacio vectorial: se puede m
 
 **Proposición 3.5** (el cierre de una subálgebra es una subálgebra). Si $A\subseteq C(K)$ es una subálgebra, su cierre $\overline A$ también.
 
-**Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-cierre-alg).** Sean $f,g\in\overline A$ y $f_n\to f$, $g_n\to g$ con $f_n,g_n\in A$. Las sucesiones $(f_n)$ y $(g_n)$ están acotadas en norma, digamos por $R$, y $\|f_ng_n-fg\|_\infty\le\|f_n\|\,\|g_n-g\|+\|g\|\,\|f_n-f\|\to0$. Como $f_ng_n\in A$, el producto $fg$ está en $\overline A$. La suma y el producto por escalares se heredan igual. $\blacksquare$
+**Demostración · [Proposición 3.5](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-cierre-alg).** Sean $f,g\in\overline A$ y $f_n\to f$, $g_n\to g$ con $f_n,g_n\in A$. Las sucesiones $(f_n)$ y $(g_n)$ están acotadas en norma, digamos por $R$, y $\|f_ng_n-fg\|_\infty\le\|f_n\|\,\|g_n-g\|+\|g\|\,\|f_n-f\|\to0$. Como $f_ng_n\in A$, el producto $fg$ está en $\overline A$. La suma y el producto por escalares se heredan igual.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 \sqrt s-q_{n+1}(s)=\bigl(\sqrt s-q_n(s)\bigr)\Bigl(1-\tfrac{\sqrt s+q_n(s)}2\Bigr)\ge0,\tag{3.1}
 $$
 
-porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt s+q_n\le2$). Así $q_{n+1}\le\sqrt s$; y $q_{n+1}-q_n=\tfrac12(s-q_n^2)\ge0$ porque $q_n\le\sqrt s$. Entonces $(q_n(s))$ crece y está acotada por $\sqrt s$: tiene un límite $q(s)$, que cumple $q=q+\tfrac12(s-q^2)$, es decir $q^2=s$ y $q=\sqrt s$. Las $q_n$ son continuas, crecen y su límite $\sqrt s$ es continuo en el compacto $[0,1]$: por Dini la convergencia es uniforme. Por inducción cada $q_n$ es un polinomio en $s$ y $q_n(0)=0$. $\blacksquare$
+porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt s+q_n\le2$). Así $q_{n+1}\le\sqrt s$; y $q_{n+1}-q_n=\tfrac12(s-q_n^2)\ge0$ porque $q_n\le\sqrt s$. Entonces $(q_n(s))$ crece y está acotada por $\sqrt s$: tiene un límite $q(s)$, que cumple $q=q+\tfrac12(s-q^2)$, es decir $q^2=s$ y $q=\sqrt s$. Las $q_n$ son continuas, crecen y su límite $\sqrt s$ es continuo en el compacto $[0,1]$: por Dini la convergencia es uniforme. Por inducción cada $q_n$ es un polinomio en $s$ y $q_n(0)=0$.
 
 ∎
 
@@ -83,7 +83,7 @@ porque el primer factor es $\ge0$ y el segundo está en $[0,1]$ (pues $0\le\sqrt
 
 **Corolario 3.7** (una subálgebra cerrada es un reticulado (lattice)). Sea $A\subseteq C(K)$ una subálgebra cerrada. Si $f,g\in A$, entonces $|f|$, $\max\{f,g\}$ y $\min\{f,g\}$ están en $A$.
 
-**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-reticulado).** Sea $M=\|f\|_\infty>0$ (si $f=0$ no hay nada que probar). Como $f^2/M^2$ toma valores en $[0,1]$, $q_n(f^2/M^2)\to\sqrt{f^2/M^2}=|f|/M$ uniformemente. Cada $q_n$ no tiene término constante, así que $q_n(f^2/M^2)$ es suma de potencias de $f^2$ y pertenece a $A$ aunque $A$ no tenga constantes. Como $A$ es cerrada, $|f|=M\lim q_n(f^2/M^2)\in A$. Las otras dos salen de $\max\{f,g\}=\tfrac12(f+g+|f-g|)$ y $\min\{f,g\}=\tfrac12(f+g-|f-g|)$. $\blacksquare$
+**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-reticulado).** Sea $M=\|f\|_\infty>0$ (si $f=0$ no hay nada que probar). Como $f^2/M^2$ toma valores en $[0,1]$, $q_n(f^2/M^2)\to\sqrt{f^2/M^2}=|f|/M$ uniformemente. Cada $q_n$ no tiene término constante, así que $q_n(f^2/M^2)$ es suma de potencias de $f^2$ y pertenece a $A$ aunque $A$ no tenga constantes. Como $A$ es cerrada, $|f|=M\lim q_n(f^2/M^2)\in A$. Las otras dos salen de $\max\{f,g\}=\tfrac12(f+g+|f-g|)$ y $\min\{f,g\}=\tfrac12(f+g-|f-g|)$.
 
 ∎
 
@@ -95,7 +95,7 @@ La idea: se «arma» una $F$ cualquiera con máximos y mínimos de funciones de 
 
 **Lema 3.9** (interpolar en dos puntos). Si $A$ contiene las constantes y separa puntos, para $x\neq y$ y reales $a,b$ hay $h\in A$ con $h(x)=a$ y $h(y)=b$.
 
-**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dos-puntos).** Sea $f\in A$ con $f(x)\neq f(y)$. Entonces $h=a+(b-a)\dfrac{f-f(x)}{f(y)-f(x)}$ está en $A$ (combinación de $f$ y constantes) y cumple $h(x)=a$, $h(y)=b$. $\blacksquare$
+**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-dos-puntos).** Sea $f\in A$ con $f(x)\neq f(y)$. Entonces $h=a+(b-a)\dfrac{f-f(x)}{f(y)-f(x)}$ está en $A$ (combinación de $f$ y constantes) y cumple $h(x)=a$, $h(y)=b$.
 
 ∎
 
@@ -103,7 +103,7 @@ La idea: se «arma» una $F$ cualquiera con máximos y mínimos de funciones de 
 
 *Paso 1: una función que coincide con $F$ en $x$ y queda por debajo de $F+\varepsilon$.* Sea $x\in K$. Para cada $y\neq x$ el lema da $h_y\in A$ con $h_y(x)=F(x)$ y $h_y(y)=F(y)$ (y si $y=x$, la constante $F(x)$). El conjunto $V_y=\{z:\ h_y(z)<F(z)+\varepsilon\}$ es abierto y contiene a $y$. Por compacidad, finitos $V_{y_1},\dots,V_{y_m}$ cubren $K$. Sea $g_x=\min\{h_{y_1},\dots,h_{y_m}\}\in B$. Entonces $g_x(x)=F(x)$ y $g_x<F+\varepsilon$ en todo $K$.
 
-*Paso 2: subir hasta $F-\varepsilon$.* El conjunto $W_x=\{z:\ g_x(z)>F(z)-\varepsilon\}$ es abierto y contiene a $x$ (allí $g_x(x)=F(x)$). Por compacidad, finitos $W_{x_1},\dots,W_{x_l}$ cubren $K$. Sea $G=\max\{g_{x_1},\dots,g_{x_l}\}\in B$. En cada $z$, $G(z)>F(z)-\varepsilon$ (porque $z$ está en algún $W_{x_j}$) y $G(z)<F(z)+\varepsilon$ (porque cada $g_{x_j}<F+\varepsilon$). Así $\|F-G\|_\infty<\varepsilon$, con $G\in B$. Como $B$ es cerrado, $F\in B$; luego $B=C(K,\mathbb R)$ y $A$ es densa. $\blacksquare$
+*Paso 2: subir hasta $F-\varepsilon$.* El conjunto $W_x=\{z:\ g_x(z)>F(z)-\varepsilon\}$ es abierto y contiene a $x$ (allí $g_x(x)=F(x)$). Por compacidad, finitos $W_{x_1},\dots,W_{x_l}$ cubren $K$. Sea $G=\max\{g_{x_1},\dots,g_{x_l}\}\in B$. En cada $z$, $G(z)>F(z)-\varepsilon$ (porque $z$ está en algún $W_{x_j}$) y $G(z)<F(z)+\varepsilon$ (porque cada $g_{x_j}<F+\varepsilon$). Así $\|F-G\|_\infty<\varepsilon$, con $G\in B$. Como $B$ es cerrado, $F\in B$; luego $B=C(K,\mathbb R)$ y $A$ es densa.
 
 ∎
 
@@ -127,7 +127,7 @@ Hay una versión para funciones con valores complejos, y ahí la condición sobr
 
 **Teorema 3.11** (Stone-Weierstrass, versión compleja). Sea $K$ compacto y $A\subseteq C(K,\mathbb C)$ una subálgebra (compleja) que contiene las constantes, separa puntos y es **cerrada por conjugación** ($f\in A\Rightarrow\bar f\in A$). Entonces $A$ es densa en $C(K,\mathbb C)$.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-sw-complejo).** Sea $A_{\mathbb R}=A\cap C(K,\mathbb R)$, una subálgebra real con las constantes. Para $f\in A$, $\operatorname{Re}f=\tfrac12(f+\bar f)$ e $\operatorname{Im}f=\tfrac1{2i}(f-\bar f)$ están en $A$, luego en $A_{\mathbb R}$. $A_{\mathbb R}$ separa puntos: si $f(x)\ne f(y)$, alguna de $\operatorname{Re}f$, $\operatorname{Im}f$ los separa. Por la versión real, $A_{\mathbb R}$ es densa en $C(K,\mathbb R)$. Dada $F=u+iv$ y $\varepsilon>0$, hay $a,b\in A_{\mathbb R}$ con $\|u-a\|<\varepsilon/2$ y $\|v-b\|<\varepsilon/2$; entonces $a+ib\in A$ y $\|F-(a+ib)\|<\varepsilon$. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-sw-complejo).** Sea $A_{\mathbb R}=A\cap C(K,\mathbb R)$, una subálgebra real con las constantes. Para $f\in A$, $\operatorname{Re}f=\tfrac12(f+\bar f)$ e $\operatorname{Im}f=\tfrac1{2i}(f-\bar f)$ están en $A$, luego en $A_{\mathbb R}$. $A_{\mathbb R}$ separa puntos: si $f(x)\ne f(y)$, alguna de $\operatorname{Re}f$, $\operatorname{Im}f$ los separa. Por la versión real, $A_{\mathbb R}$ es densa en $C(K,\mathbb R)$. Dada $F=u+iv$ y $\varepsilon>0$, hay $a,b\in A_{\mathbb R}$ con $\|u-a\|<\varepsilon/2$ y $\|v-b\|<\varepsilon/2$; entonces $a+ib\in A$ y $\|F-(a+ib)\|<\varepsilon$.
 
 ∎
 
@@ -139,7 +139,7 @@ Una función continua $2\pi$-periódica es lo mismo que una continua en la circu
 
 **Teorema 3.13** (los polinomios trigonométricos son densos). Todo $f\in C(\mathbb R/2\pi\mathbb Z)$ es límite uniforme de polinomios trigonométricos.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-trig).** Sea $A$ el conjunto de los polinomios trigonométricos, visto como funciones sobre $S^1$ (que es compacto). Es un subespacio, y es cerrado por productos: $\cos j\theta\cos k\theta=\tfrac12[\cos(j+k)\theta+\cos(j-k)\theta]$, y fórmulas parecidas para $\operatorname{sen}\operatorname{sen}$ y $\operatorname{sen}\cos$. Contiene las constantes. Separa puntos: $\cos\theta$ y $\operatorname{sen}\theta$ son las coordenadas $x$ e $y$, que separan los puntos de $S^1$. Por Stone-Weierstrass real, $A$ es densa. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-trig).** Sea $A$ el conjunto de los polinomios trigonométricos, visto como funciones sobre $S^1$ (que es compacto). Es un subespacio, y es cerrado por productos: $\cos j\theta\cos k\theta=\tfrac12[\cos(j+k)\theta+\cos(j-k)\theta]$, y fórmulas parecidas para $\operatorname{sen}\operatorname{sen}$ y $\operatorname{sen}\cos$. Contiene las constantes. Separa puntos: $\cos\theta$ y $\operatorname{sen}\theta$ son las coordenadas $x$ e $y$, que separan los puntos de $S^1$. Por Stone-Weierstrass real, $A$ es densa.
 
 ∎
 
@@ -149,7 +149,7 @@ En forma compleja, $\{e^{ik\theta}\}_{k\in\mathbb Z}$ genera un álgebra cerrada
 
 **Proposición 3.14** (unicidad de los coeficientes). Si $f\in C(\mathbb R/2\pi\mathbb Z)$ cumple $\int_0^{2\pi}f(\theta)e^{-ik\theta}d\theta=0$ para todo $k\in\mathbb Z$, entonces $f=0$.
 
-**Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-unicidad-fourier).** Por hipótesis $\int f\,\overline T=0$ para todo polinomio trigonométrico $T$ (combinación lineal de las $e^{ik\theta}$, y la conjugación los deja en la misma clase). Tomamos $T_j\to f$ uniformemente. Entonces $\bigl|\int|f|^2\bigr|=\bigl|\int f\,\overline{(f-T_j)}\bigr|\le2\pi\|f\|_\infty\|f-T_j\|_\infty\to0$. Luego $\int|f|^2=0$ y, por continuidad, $f=0$. $\blacksquare$
+**Demostración · [Proposición 3.14](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-unicidad-fourier).** Por hipótesis $\int f\,\overline T=0$ para todo polinomio trigonométrico $T$ (combinación lineal de las $e^{ik\theta}$, y la conjugación los deja en la misma clase). Tomamos $T_j\to f$ uniformemente. Entonces $\bigl|\int|f|^2\bigr|=\bigl|\int f\,\overline{(f-T_j)}\bigr|\le2\pi\|f\|_\infty\|f-T_j\|_\infty\to0$. Luego $\int|f|^2=0$ y, por continuidad, $f=0$.
 
 ∎
 
@@ -163,7 +163,7 @@ Cada $f$ por separado es continua y el $\delta$ depende de $f$; la equicontinuid
 
 **Proposición 3.16** (en un compacto, equicontinua es uniformemente equicontinua). Si $K$ es un métrico compacto, toda familia equicontinua $\mathcal F\subseteq C(K)$ es uniformemente equicontinua.
 
-**Demostración · [Proposición 3.16](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-equi-uniforme).** Fijamos $\varepsilon>0$. Para cada $x\in K$ hay $\delta_x>0$ con $d(x,y)<\delta_x\Rightarrow|f(y)-f(x)|<\varepsilon/2$ para toda $f\in\mathcal F$. Las bolas $B(x,\delta_x/2)$ cubren $K$; por compacidad, finitas $B(x_i,\delta_{x_i}/2)$ también. Sea $\delta=\min_i\delta_{x_i}/2$. Si $d(y,z)<\delta$, con $y\in B(x_i,\delta_{x_i}/2)$ se tiene $d(z,x_i)<\delta_{x_i}$ y entonces $|f(y)-f(z)|\le|f(y)-f(x_i)|+|f(x_i)-f(z)|<\varepsilon$ para toda $f\in\mathcal F$. $\blacksquare$
+**Demostración · [Proposición 3.16](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html#af03-equi-uniforme).** Fijamos $\varepsilon>0$. Para cada $x\in K$ hay $\delta_x>0$ con $d(x,y)<\delta_x\Rightarrow|f(y)-f(x)|<\varepsilon/2$ para toda $f\in\mathcal F$. Las bolas $B(x,\delta_x/2)$ cubren $K$; por compacidad, finitas $B(x_i,\delta_{x_i}/2)$ también. Sea $\delta=\min_i\delta_{x_i}/2$. Si $d(y,z)<\delta$, con $y\in B(x_i,\delta_{x_i}/2)$ se tiene $d(z,x_i)<\delta_{x_i}$ y entonces $|f(y)-f(z)|\le|f(y)-f(x_i)|+|f(x_i)-f(z)|<\varepsilon$ para toda $f\in\mathcal F$.
 
 ∎
 
@@ -199,7 +199,7 @@ $$
 
 para $k,l\ge J$. Es decir, $\|g_k-g_l\|_\infty\le\varepsilon$: $(g_k)$ es de Cauchy en $C(K)$, que es completo, y converge a una $g\in C(K)$.
 
-**Paso 3, el cierre es compacto.** Toda sucesión de $\mathcal F$ tiene una subsucesión convergente en $C(K)$. Si $(h_n)$ está en $\overline{\mathcal F}$, elegimos $f_n\in\mathcal F$ con $\|h_n-f_n\|<1/n$; una subsucesión de $(f_n)$ converge a $g$ y la misma subsucesión de $(h_n)$ también. Así $\overline{\mathcal F}$ es secuencialmente compacto, y en un espacio métrico eso es compacto. $\blacksquare$
+**Paso 3, el cierre es compacto.** Toda sucesión de $\mathcal F$ tiene una subsucesión convergente en $C(K)$. Si $(h_n)$ está en $\overline{\mathcal F}$, elegimos $f_n\in\mathcal F$ con $\|h_n-f_n\|<1/n$; una subsucesión de $(f_n)$ converge a $g$ y la misma subsucesión de $(h_n)$ también. Así $\overline{\mathcal F}$ es secuencialmente compacto, y en un espacio métrico eso es compacto.
 
 ∎
 
@@ -239,7 +239,7 @@ $$
 \varphi(x)=y_0+\int_{x_0}^xf\bigl(t,\varphi(t)\bigr)\,dt .\tag{3.5}
 $$
 
-El integrando es continuo, así que $\varphi$ es $C^1$, $\varphi'(x)=f(x,\varphi(x))$ y $\varphi(x_0)=y_0$. $\blacksquare$
+El integrando es continuo, así que $\varphi$ es $C^1$, $\varphi'(x)=f(x,\varphi(x))$ y $\varphi(x_0)=y_0$.
 
 ∎
 

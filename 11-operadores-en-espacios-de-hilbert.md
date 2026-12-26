@@ -33,7 +33,7 @@ Además $\|T^*\|\le\|T\|$.
 
 **Demostración · [Teorema 11.1](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-adjunto).** Fija $y\in H$. La función $x\mapsto\langle Tx,y\rangle$ es lineal y $|\langle Tx,y\rangle|\le\|T\|\|y\|\|x\|$ por Cauchy-Schwarz, así que es una funcional acotada de norma a lo más $\|T\|\|y\|$. Por el teorema de Riesz-Fréchet del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html) hay un único vector $z$ con $\langle Tx,y\rangle=\langle x,z\rangle$ para todo $x$, y $\|z\|\le\|T\|\|y\|$. Se define $T^*y=z$.
 
-Es lineal: $\langle x,T^*(\alpha y+\beta y')\rangle=\langle Tx,\alpha y+\beta y'\rangle=\bar\alpha\langle Tx,y\rangle+\bar\beta\langle Tx,y'\rangle=\langle x,\alpha T^*y+\beta T^*y'\rangle$ para todo $x$. $\blacksquare$
+Es lineal: $\langle x,T^*(\alpha y+\beta y')\rangle=\langle Tx,\alpha y+\beta y'\rangle=\bar\alpha\langle Tx,y\rangle+\bar\beta\langle Tx,y'\rangle=\langle x,\alpha T^*y+\beta T^*y'\rangle$ para todo $x$.
 
 ∎
 
@@ -57,7 +57,7 @@ El adjunto se comporta como la traspuesta conjugada, y además cierra la cuenta 
 
 (d) $y\in\ker T^*$ si y solo si $\langle x,T^*y\rangle=\langle Tx,y\rangle=0$ para todo $x$, es decir, $y\perp\operatorname{im}T$. Al tomar ortogonales y usar $(M^\perp)^\perp=\overline M$ (que sale de $H=\overline M\oplus M^\perp$, [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html)) sale la segunda igualdad.
 
-(e) Si $TU=UT=I$, entonces $U^*T^*=T^*U^*=I$ por (a). La recíproca sigue de $T^{**}=T$. $\blacksquare$
+(e) Si $TU=UT=I$, entonces $U^*T^*=T^*U^*=I$ por (a). La recíproca sigue de $T^{**}=T$.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 \langle Kf,h\rangle=\iint k(x,y)f(y)\overline{h(x)}\,dy\,dx=\int f(y)\,\overline{\Big(\int\overline{k(x,y)}\,h(x)\,dx\Big)}\,dy .
 $$
 
-Con $k=\min(x,y)$, real y simétrico, $K^*=K$. El núcleo de $V$ es $\mathbb 1_{y\le x}$, y su traspuesto conjugado, $\mathbb 1_{x\le y}$, da $V^*g(y)=\int_y^1g$. $\blacksquare$
+Con $k=\min(x,y)$, real y simétrico, $K^*=K$. El núcleo de $V$ es $\mathbb 1_{y\le x}$, y su traspuesto conjugado, $\mathbb 1_{x\le y}$, da $V^*g(y)=\int_y^1g$.
 
 ∎
 
@@ -91,7 +91,7 @@ Todo autoadjunto y todo unitario es normal. En matrices son las hermíticas, las
 
 **Lema 11.6** (polarización). Si $S\in L(H)$ y $\langle Sx,x\rangle=0$ para todo $x$, entonces $S=0$. Esto es falso en un espacio real.
 
-**Demostración · [Lema 11.6](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-polarizacion).** Es la identidad de polarización (*polarization identity*) del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html). Desarrolla $0=\langle S(x+y),x+y\rangle=\langle Sx,y\rangle+\langle Sy,x\rangle$. Cambia $y$ por $iy$: $-i\langle Sx,y\rangle+i\langle Sy,x\rangle=0$. Las dos ecuaciones dan $\langle Sx,y\rangle=0$ para todo $x,y$, y con $y=Sx$ queda $Sx=0$. En $\mathbb R^2$ la rotación de $90^\circ$ cumple $\langle Sx,x\rangle=0$ y no es cero: la segunda ecuación no existe sin $i$. $\blacksquare$
+**Demostración · [Lema 11.6](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-polarizacion).** Es la identidad de polarización (*polarization identity*) del [cap. 10](https://aaramirez.github.io/mate-analisis-funcional/10-espacios-de-hilbert.html). Desarrolla $0=\langle S(x+y),x+y\rangle=\langle Sx,y\rangle+\langle Sy,x\rangle$. Cambia $y$ por $iy$: $-i\langle Sx,y\rangle+i\langle Sy,x\rangle=0$. Las dos ecuaciones dan $\langle Sx,y\rangle=0$ para todo $x,y$, y con $y=Sx$ queda $Sx=0$. En $\mathbb R^2$ la rotación de $90^\circ$ cumple $\langle Sx,x\rangle=0$ y no es cero: la segunda ecuación no existe sin $i$.
 
 ∎
 
@@ -108,7 +108,7 @@ Todo autoadjunto y todo unitario es normal. En matrices son las hermíticas, las
 
 (c) Si $U^*U=I$, $\langle Ux,Uy\rangle=\langle U^*Ux,y\rangle=\langle x,y\rangle$, y $UU^*=I$ da que $U$ es sobre. Al revés, la conservación del producto da $U^*U=I$; $U$ es inyectiva y sobre, y $U^*=U^*(UU^{-1})=(U^*U)U^{-1}=U^{-1}$.
 
-(d) Si $P=P_M$, $Px\in M$ y $x-Px\perp M$ (cap. 10), luego $P^2=P$ y $\langle Px,y\rangle=\langle Px,Py\rangle=\langle x,Py\rangle$. Recíprocamente, sea $M=\operatorname{im}P=\ker(I-P)$, cerrado. Para $x$ y $z$, $\langle x-Px,Pz\rangle=\langle P(x-Px),z\rangle=\langle Px-P^2x,z\rangle=0$: $x-Px\perp M$ y $Px\in M$, que caracteriza a $P_M$. Por Pitágoras, $\|Px\|\le\|x\|$. $\blacksquare$
+(d) Si $P=P_M$, $Px\in M$ y $x-Px\perp M$ (cap. 10), luego $P^2=P$ y $\langle Px,y\rangle=\langle Px,Py\rangle=\langle x,Py\rangle$. Recíprocamente, sea $M=\operatorname{im}P=\ker(I-P)$, cerrado. Para $x$ y $z$, $\langle x-Px,Pz\rangle=\langle P(x-Px),z\rangle=\langle Px-P^2x,z\rangle=0$: $x-Px\perp M$ y $Px\in M$, que caracteriza a $P_M$. Por Pitágoras, $\|Px\|\le\|x\|$.
 
 ∎
 
@@ -122,7 +122,7 @@ $$
 4\operatorname{Re}\langle Tx,y\rangle\le m\big(\|x+y\|^2+\|x-y\|^2\big)=4m
 $$
 
-por la ley del paralelogramo. Si $Tx\neq0$, toma $y=Tx/\|Tx\|$: queda $\|Tx\|\le m$. $\blacksquare$
+por la ley del paralelogramo. Si $Tx\neq0$, toma $y=Tx/\|Tx\|$: queda $\|Tx\|\le m$.
 
 ∎
 
@@ -148,7 +148,7 @@ Se cumple una cadena de implicaciones.
 
 **Proposición 11.11** (la escalera de convergencias). Si $T_n\to T$ uniformemente, entonces $T_n\xrightarrow{s}T$, y si $T_n\xrightarrow{s}T$, entonces $T_n\xrightarrow{w}T$.
 
-**Demostración · [Proposición 11.11](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-escalera).** $\|T_nx-Tx\|\le\|T_n-T\|\|x\|$, y $|\langle(T_n-T)x,y\rangle|\le\|(T_n-T)x\|\|y\|$. $\blacksquare$
+**Demostración · [Proposición 11.11](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-escalera).** $\|T_nx-Tx\|\le\|T_n-T\|\|x\|$, y $|\langle(T_n-T)x,y\rangle|\le\|(T_n-T)x\|\|y\|$.
 
 ∎
 
@@ -186,7 +186,7 @@ $$
 \|R_nQ_nx-RQx\|\le\|R_n(Q_n-Q)x\|+\|(R_n-R)Qx\|\le M\|Q_nx-Qx\|+\|(R_n-R)(Qx)\|\to0 .
 $$
 
-(c) Con $R_n=S^n\xrightarrow{w}0$ y $Q_n=T^n\xrightarrow{s}0$ se tiene $T^nS^n=I$, que no tiende a $0$. $\blacksquare$
+(c) Con $R_n=S^n\xrightarrow{w}0$ y $Q_n=T^n\xrightarrow{s}0$ se tiene $T^nS^n=I$, que no tiende a $0$.
 
 ∎
 
@@ -216,7 +216,7 @@ Los resultados de la galería son estos.
 
 **Teorema 11.15** (el espectro es compacto). Para todo $T\in L(H)$, $\sigma(T)$ es un subconjunto compacto de $\mathbb C$ contenido en $\{|\lambda|\le\|T\|\}$, y no es vacío. Si $|\lambda|>\|T\|$, $(T-\lambda I)^{-1}=-\sum_{n\ge0}T^n/\lambda^{n+1}$.
 
-**Demostración · [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto).** Si $\|A\|<1$, la serie de Neumann (*Neumann series*) $\sum A^n$ converge en $L(H)$ (que es de Banach, [cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y es la inversa de $I-A$, porque $(I-A)\sum_{n\le N}A^n=I-A^{N+1}\to I$. Si $|\lambda|>\|T\|$, $T-\lambda I=-\lambda(I-T/\lambda)$ es invertible, con la serie del enunciado: $\sigma(T)$ está acotado. Para ver que $\rho(T)$ es abierto, sea $T-\lambda_0I$ invertible y $|\lambda-\lambda_0|<1/\|(T-\lambda_0I)^{-1}\|$: entonces $T-\lambda I=(T-\lambda_0I)\big(I-(\lambda-\lambda_0)(T-\lambda_0I)^{-1}\big)$ es invertible. Así $\sigma(T)$ es cerrado y acotado. Que no es vacío se enuncia aquí: si lo fuera, $\lambda\mapsto\langle(T-\lambda I)^{-1}x,y\rangle$ sería una función entera acotada y que tiende a $0$ en el infinito (porque $\|(T-\lambda I)^{-1}\|\le\sum_n\|T\|^n/|\lambda|^{n+1}=1/(|\lambda|-\|T\|)\to0$ cuando $|\lambda|\to\infty$), y el teorema de Liouville, de [Variable compleja](https://aaramirez.github.io/mate-variable-compleja/temario.html), la haría cero, lo que es imposible. $\blacksquare$
+**Demostración · [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto).** Si $\|A\|<1$, la serie de Neumann (*Neumann series*) $\sum A^n$ converge en $L(H)$ (que es de Banach, [cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y es la inversa de $I-A$, porque $(I-A)\sum_{n\le N}A^n=I-A^{N+1}\to I$. Si $|\lambda|>\|T\|$, $T-\lambda I=-\lambda(I-T/\lambda)$ es invertible, con la serie del enunciado: $\sigma(T)$ está acotado. Para ver que $\rho(T)$ es abierto, sea $T-\lambda_0I$ invertible y $|\lambda-\lambda_0|<1/\|(T-\lambda_0I)^{-1}\|$: entonces $T-\lambda I=(T-\lambda_0I)\big(I-(\lambda-\lambda_0)(T-\lambda_0I)^{-1}\big)$ es invertible. Así $\sigma(T)$ es cerrado y acotado. Que no es vacío se enuncia aquí: si lo fuera, $\lambda\mapsto\langle(T-\lambda I)^{-1}x,y\rangle$ sería una función entera acotada y que tiende a $0$ en el infinito (porque $\|(T-\lambda I)^{-1}\|\le\sum_n\|T\|^n/|\lambda|^{n+1}=1/(|\lambda|-\|T\|)\to0$ cuando $|\lambda|\to\infty$), y el teorema de Liouville, de [Variable compleja](https://aaramirez.github.io/mate-variable-compleja/temario.html), la haría cero, lo que es imposible.
 
 ∎
 
@@ -228,7 +228,7 @@ Los resultados de la galería son estos.
 
 *El disco abierto.* Para $|\lambda|<1$, $T-\lambda I$ no es inyectivo, luego $\lambda\in\sigma(T)$. Para $S$: $S-\lambda I$ es inyectivo (no hay valores propios) y, por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d), $\overline{\operatorname{im}(S-\lambda I)}=(\ker(T-\bar\lambda I))^\perp\ne H$, porque $\bar\lambda$ es valor propio de $T$: la imagen no es densa y $\lambda$ es espectro residual.
 
-*La circunferencia.* El espectro es cerrado y contiene el disco abierto, luego la circunferencia. Si $|\lambda|=1$, no hay vector propio ($|x_n|$ sería constante), así que $\ker(S^*-\bar\lambda I)=\ker(T-\bar\lambda I)=0$ y la imagen de $S-\lambda I$ es densa por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d); igual para $T$. No son sobre, porque están en el espectro. $\blacksquare$
+*La circunferencia.* El espectro es cerrado y contiene el disco abierto, luego la circunferencia. Si $|\lambda|=1$, no hay vector propio ($|x_n|$ sería constante), así que $\ker(S^*-\bar\lambda I)=\ker(T-\bar\lambda I)=0$ y la imagen de $S-\lambda I$ es densa por la [Proposición 11.3](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-prop-adjunto)(d); igual para $T$. No son sobre, porque están en el espectro.
 
 ∎
 
@@ -246,7 +246,7 @@ Para un autoadjunto el espectro es real, está entre dos números que se leen en
 
 *$M$ está en el espectro.* Sea $A=M I-T$. Para todo $x$, $\langle Ax,x\rangle\ge0$ y existen $\|x_n\|=1$ con $\langle Ax_n,x_n\rangle\to0$. La forma $[x,y]=\langle Ax,y\rangle$ es hermítica no negativa, y verifica Cauchy-Schwarz, $|[x,y]|^2\le[x,x][y,y]$. Con $y=Ax$: $\|Ax\|^4=[x,Ax]^2\le[x,x]\,[Ax,Ax]=\langle Ax,x\rangle\langle A^2x,Ax\rangle\le\langle Ax,x\rangle\|A\|\|Ax\|^2$, es decir, $\|Ax\|^2\le\|A\|\langle Ax,x\rangle$. Entonces $Ax_n\to0$ y $A$ no está acotado inferiormente: no es invertible, $M\in\sigma(T)$. Igual con $m$ y $T-mI$.
 
-*Norma y radio.* Se cumple $\|T\|=\sup|\langle Tx,x\rangle|=\max\{|m|,|M|\}$ por la [Proposición 11.8](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-radio-num). *Reales y ortogonales.* $Tx=\lambda x$ da $\lambda\|x\|^2=\langle Tx,x\rangle\in\mathbb R$; y si $Tx=\lambda x$, $Ty=\mu y$ con $\lambda\ne\mu$, $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$. $\blacksquare$
+*Norma y radio.* Se cumple $\|T\|=\sup|\langle Tx,x\rangle|=\max\{|m|,|M|\}$ por la [Proposición 11.8](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-radio-num). *Reales y ortogonales.* $Tx=\lambda x$ da $\lambda\|x\|^2=\langle Tx,x\rangle\in\mathbb R$; y si $Tx=\lambda x$, $Ty=\mu y$ con $\lambda\ne\mu$, $\lambda\langle x,y\rangle=\langle Tx,y\rangle=\langle x,Ty\rangle=\mu\langle x,y\rangle$.
 
 ∎
 
@@ -275,7 +275,7 @@ Un operador de **rango finito** (*finite rank*), $Tx=\sum_{i\le r}\langle x,u_i\
 
 (c) ($\Rightarrow$) Con $\varepsilon>0$, sea $y_1,\dots,y_m$ una red de $\varepsilon$ para $T(B_H)$, $Q$ la proyección ortogonal sobre $\operatorname{span}\{y_i\}$. Para $\|x\|\le1$, $\|Tx-QTx\|=\operatorname{dist}(Tx,\operatorname{span}\{y_i\})\le\min_i\|Tx-y_i\|<\varepsilon$. Luego $\|T-QT\|\le\varepsilon$ y $QT$ tiene rango finito. ($\Leftarrow$) es (a) más que el rango finito es compacto.
 
-(d) Una sucesión débilmente convergente está acotada (Banach-Steinhaus; [cap. 9](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html)), digamos por $M$. Si $Tx_n\not\to Tx$, hay $\varepsilon>0$ y una subsucesión con $\|Tx_{n_k}-Tx\|\ge\varepsilon$; por compacidad, otra subsucesión con $Tx_{n_k}\to y$ en norma. Pero también $Tx_{n_k}\rightharpoonup Tx$ (pues $\langle Tx_n,z\rangle=\langle x_n,T^*z\rangle\to\langle x,T^*z\rangle$), luego $y=Tx$ y $\|Tx_{n_k}-Tx\|\to0$: contradicción. $\blacksquare$
+(d) Una sucesión débilmente convergente está acotada (Banach-Steinhaus; [cap. 9](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html)), digamos por $M$. Si $Tx_n\not\to Tx$, hay $\varepsilon>0$ y una subsucesión con $\|Tx_{n_k}-Tx\|\ge\varepsilon$; por compacidad, otra subsucesión con $Tx_{n_k}\to y$ en norma. Pero también $Tx_{n_k}\rightharpoonup Tx$ (pues $\langle Tx_n,z\rangle=\langle x_n,T^*z\rangle\to\langle x,T^*z\rangle$), luego $y=Tx$ y $\|Tx_{n_k}-Tx\|\to0$: contradicción.
 
 ∎
 
@@ -289,7 +289,7 @@ Un laboratorio donde se apuesta. El operador diagonal $D_\lambda(x_n)=(\lambda_n
 
 **Teorema 11.21** (los diagonales compactos). $D_\lambda$ es compacto si y solo si $\lambda_n\to0$. Entonces $\|D_\lambda-P_ND_\lambda\|=\sup_{n>N}|\lambda_n|\to0$.
 
-**Demostración · [Teorema 11.21](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-diag-compacto).** Si $\lambda_n\to0$: $P_ND_\lambda$ tiene rango $N$ y $\|(D_\lambda-P_ND_\lambda)x\|^2=\sum_{n>N}|\lambda_n|^2|x_n|^2\le\sup_{n>N}|\lambda_n|^2\|x\|^2$, con igualdad aproximada en $e_n$. Esa cantidad tiende a $0$, y $D_\lambda$ es límite de rango finito: compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). Recíprocamente, si $\lambda_n\not\to0$ hay $\varepsilon>0$ y una subsucesión con $|\lambda_{n_k}|\ge\varepsilon$. Los $D_\lambda e_{n_k}=\lambda_{n_k}e_{n_k}$ cumplen $\|D_\lambda e_{n_k}-D_\lambda e_{n_l}\|^2=|\lambda_{n_k}|^2+|\lambda_{n_l}|^2\ge2\varepsilon^2$: la imagen de una sucesión acotada no tiene subsucesión de Cauchy. $\blacksquare$
+**Demostración · [Teorema 11.21](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-diag-compacto).** Si $\lambda_n\to0$: $P_ND_\lambda$ tiene rango $N$ y $\|(D_\lambda-P_ND_\lambda)x\|^2=\sum_{n>N}|\lambda_n|^2|x_n|^2\le\sup_{n>N}|\lambda_n|^2\|x\|^2$, con igualdad aproximada en $e_n$. Esa cantidad tiende a $0$, y $D_\lambda$ es límite de rango finito: compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). Recíprocamente, si $\lambda_n\not\to0$ hay $\varepsilon>0$ y una subsucesión con $|\lambda_{n_k}|\ge\varepsilon$. Los $D_\lambda e_{n_k}=\lambda_{n_k}e_{n_k}$ cumplen $\|D_\lambda e_{n_k}-D_\lambda e_{n_l}\|^2=|\lambda_{n_k}|^2+|\lambda_{n_l}|^2\ge2\varepsilon^2$: la imagen de una sucesión acotada no tiene subsucesión de Cauchy.
 
 ∎
 
@@ -301,7 +301,7 @@ Entre los operadores que más aparecen en el análisis, los integrales son compa
 
 **Proposición 11.22** (operadores integrales con núcleo de cuadrado integrable). Si $k\in L^2([0,1]^2)$, el operador $(Kf)(x)=\int_0^1k(x,y)f(y)\,dy$ es compacto en $L^2[0,1]$ y $\|K\|\le\|k\|_{L^2}$.
 
-**Demostración · [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs).** Por Cauchy-Schwarz, $|Kf(x)|^2\le\int|k(x,y)|^2\,dy\,\|f\|^2$; al integrar en $x$, $\|Kf\|^2\le\|k\|_{L^2}^2\|f\|^2$. Las funciones $\sum_ia_i\mathbb 1_{A_i}(x)\mathbb 1_{B_i}(y)$, con $A_i,B_i$ intervalos, son densas en $L^2([0,1]^2)$ ([Teoría de la medida](https://aaramirez.github.io/medida/08-espacios-lp.html)), y su operador, $f\mapsto\sum a_i\langle f,\mathbb 1_{B_i}\rangle\mathbb 1_{A_i}$, tiene rango finito. La cota aplicada a $k-k_\varepsilon$ da $\|K-K_\varepsilon\|<\varepsilon$, y $K$ es compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c). $\blacksquare$
+**Demostración · [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs).** Por Cauchy-Schwarz, $|Kf(x)|^2\le\int|k(x,y)|^2\,dy\,\|f\|^2$; al integrar en $x$, $\|Kf\|^2\le\|k\|_{L^2}^2\|f\|^2$. Las funciones $\sum_ia_i\mathbb 1_{A_i}(x)\mathbb 1_{B_i}(y)$, con $A_i,B_i$ intervalos, son densas en $L^2([0,1]^2)$ ([Teoría de la medida](https://aaramirez.github.io/medida/08-espacios-lp.html)), y su operador, $f\mapsto\sum a_i\langle f,\mathbb 1_{B_i}\rangle\mathbb 1_{A_i}$, tiene rango finito. La cota aplicada a $k-k_\varepsilon$ da $\|K-K_\varepsilon\|<\varepsilon$, y $K$ es compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(c).
 
 ∎
 
@@ -319,7 +319,7 @@ $$
 \|Tx_n-\lambda x_n\|^2=\|Tx_n\|^2-2\lambda\langle Tx_n,x_n\rangle+\lambda^2\le2\lambda^2-2\lambda\langle Tx_n,x_n\rangle\longrightarrow0 ,
 $$
 
-porque $\|Tx_n\|\le\|T\|=|\lambda|$. Por compacidad, otra subsucesión cumple $Tx_n\to y$. Entonces $\lambda x_n=Tx_n-(Tx_n-\lambda x_n)\to y$, y como $\lambda\ne0$, $x_n\to x:=y/\lambda$, con $\|x\|=1$. Por continuidad, $Tx=\lim Tx_n=y=\lambda x$. $\blacksquare$
+porque $\|Tx_n\|\le\|T\|=|\lambda|$. Por compacidad, otra subsucesión cumple $Tx_n\to y$. Entonces $\lambda x_n=Tx_n-(Tx_n-\lambda x_n)\to y$, y como $\lambda\ne0$, $x_n\to x:=y/\lambda$, con $\|x\|=1$. Por continuidad, $Tx=\lim Tx_n=y=\lambda x$.
 
 ∎
 
@@ -343,7 +343,7 @@ con la serie convergente en la norma de operador: $\big\|T-\sum_{n\le N}\lambda_
 
 *El espectro.* Si $\lambda\notin\{\lambda_n\}\cup\{0\}$, la distancia $\delta=\operatorname{dist}(\lambda,\{\lambda_n\}\cup\{0\})$ es positiva porque $\lambda_n\to0$ (ese conjunto es cerrado). Para $y\in H$ se resuelve $(T-\lambda I)x=y$ con $x=-\lambda^{-1}y_0+\sum_n\frac{\langle y,e_n\rangle}{\lambda_n-\lambda}e_n$, donde $y_0$ es la proyección de $y$ sobre $\ker T$; la serie converge porque $|\lambda_n-\lambda|\ge\delta$, y $\|x\|\le\max(1/|\lambda|,1/\delta)\|y\|$. Esa fórmula define un operador acotado $R$ con $(T-\lambda I)R=I$, y el mismo cálculo sobre $x$ da $R(T-\lambda I)=I$. Así $T-\lambda I$ es invertible y $\lambda\in\rho(T)$. Los $\lambda_n$ son valores propios, luego espectro. Si $\dim H=\infty$ y $0\in\rho(T)$, $I=T^{-1}T$ sería compacto por la [Proposición 11.20](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-ideal)(b), contradicción con el cap. 2.
 
-*Multiplicidad finita.* Sea $Tx=\lambda x$ con $\lambda\ne0$. Para cada $n$, $\lambda\langle x,e_n\rangle=\langle Tx,e_n\rangle=\lambda_n\langle x,e_n\rangle$, así que $\langle x,e_n\rangle=0$ si $\lambda_n\ne\lambda$. Y $x\perp\ker T$ ($\langle x,z\rangle=\lambda^{-1}\langle x,Tz\rangle=0$). Luego $x$ es combinación de los $e_n$ con $\lambda_n=\lambda$, que son finitos porque $\lambda_n\to0$, y ese número coincide con la dimensión del espacio propio. $\blacksquare$
+*Multiplicidad finita.* Sea $Tx=\lambda x$ con $\lambda\ne0$. Para cada $n$, $\lambda\langle x,e_n\rangle=\langle Tx,e_n\rangle=\lambda_n\langle x,e_n\rangle$, así que $\langle x,e_n\rangle=0$ si $\lambda_n\ne\lambda$. Y $x\perp\ker T$ ($\langle x,z\rangle=\lambda^{-1}\langle x,Tz\rangle=0$). Luego $x$ es combinación de los $e_n$ con $\lambda_n=\lambda$, que son finitos porque $\lambda_n\to0$, y ese número coincide con la dimensión del espacio propio.
 
 ∎
 
@@ -369,7 +369,7 @@ El Volterra es el contraejemplo prometido.
 
 **Proposición 11.26** (el espectro de Volterra). En $L^2[0,1]$, $\sigma(V)=\{0\}$, sin valores propios, y sin embargo $\|V\|=2/\pi>0$.
 
-**Demostración · [Proposición 11.26](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-volterra).** Por inducción, $V^nf(x)=\int_0^x\frac{(x-t)^{n-1}}{(n-1)!}f(t)\,dt$: un núcleo de cuadrado integrable con $\iint|k_n|^2=\frac1{((n-1)!)^2(2n-1)(2n)}$, y la [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs) da $\|V^n\|\le1/(n-1)!$. Para $\lambda\ne0$ la serie $-\sum_{n\ge0}V^n/\lambda^{n+1}$ converge en $L(H)$ y es la inversa de $V-\lambda I$ (como en el [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto)): $\sigma(V)\subseteq\{0\}$. Como el espectro no es vacío, $\sigma(V)=\{0\}$. No hay valores propios, ni siquiera $0$: $Vf=0$ da $\int_0^xf=0$ para todo $x$, luego $f=0$. $\blacksquare$
+**Demostración · [Proposición 11.26](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-volterra).** Por inducción, $V^nf(x)=\int_0^x\frac{(x-t)^{n-1}}{(n-1)!}f(t)\,dt$: un núcleo de cuadrado integrable con $\iint|k_n|^2=\frac1{((n-1)!)^2(2n-1)(2n)}$, y la [Proposición 11.22](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-hs) da $\|V^n\|\le1/(n-1)!$. Para $\lambda\ne0$ la serie $-\sum_{n\ge0}V^n/\lambda^{n+1}$ converge en $L(H)$ y es la inversa de $V-\lambda I$ (como en el [Teorema 11.15](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#af11-espectro-compacto)): $\sigma(V)\subseteq\{0\}$. Como el espectro no es vacío, $\sigma(V)=\{0\}$. No hay valores propios, ni siquiera $0$: $Vf=0$ da $\int_0^xf=0$ para todo $x$, luego $f=0$.
 
 ∎
 
@@ -474,7 +474,7 @@ El operador $K$ tiene una historia escondida. Si $g\in L^2[0,1]$ y $f=Kg$, enton
 
 *Diagrama: **El truco de la inversa.** De izquierda a derecha: el problema $-f''=\mu f$ con $f(0)=0$ y $f'(1)=0$ (operador $L$ no acotado, sin teorema espectral directo); la función de Green (*Green's function*) $G(x,y)=\min(x,y)$ y su operador integral $K=L^{-1}$ (compacto, autoadjunto); el teorema espectral de $K$ (valores propios $\lambda_k\to0$ y base ortonormal); y de vuelta, los valores propios de $L$, $\mu_k=1/\lambda_k$, con las mismas funciones propias, que dan el desarrollo $f=\sum c_k\sqrt2\operatorname{sen}((k-\tfrac12)\pi x)$ de cualquier $f\in L^2$.* ([ver el diagrama](https://aaramirez.github.io/mate-analisis-funcional/11-operadores-en-espacios-de-hilbert.html#11-diagrama-10))
 
-Para $-(pu')'+qu=\mu wu$ con condiciones de borde, la función de Green es simétrica y de cuadrado integrable, el mismo argumento da valores propios $\mu_k\to\infty$ y funciones propias que son base de $L^2$: senos, cosenos o polinomios de Legendre según el problema. Los detalles (regularidad, qué series convergen puntualmente, el fenómeno de Gibbs) están en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html), que usa este teorema como herramienta.
+Para $-(pu')'+qu=\mu wu$ con condiciones de borde, la función de Green es simétrica y de cuadrado integrable, el mismo argumento da valores propios $\mu_k\to\infty$ y funciones propias que son base de $L^2$: senos, cosenos o polinomios de Legendre según el problema. Los detalles (regularidad, qué series convergen puntualmente, el fenómeno de Gibbs) están en Ecuaciones en derivadas parciales ([Fourier](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/04-series-de-fourier.html), [Sturm-Liouville](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.html)), que usa este teorema como herramienta.
 
 ## Ejercicios
 

@@ -39,7 +39,7 @@ La base de Schauder es una sucesión **ordenada**: el orden de los términos ent
 
 **Lema 8.4** (las coordenadas son lineales). Si $(e_n)$ es una base de Schauder, los $e_n^*$ y los $P_N$ son lineales, $e_n^*(e_m)=\delta_{nm}$ y $P_NP_M=P_{\min(N,M)}$.
 
-**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-coordenadas).** Si $x=\sum a_ne_n$ e $y=\sum b_ne_n$, entonces $\alpha x+\beta y=\sum(\alpha a_n+\beta b_n)e_n$, porque el límite de sumas parciales es lineal. Por la unicidad, $e_n^*(\alpha x+\beta y)=\alpha a_n+\beta b_n$. El vector $e_m$ se escribe como la serie con un solo término $1\cdot e_m$ y, por la unicidad, esa es su expansión: $e_n^*(e_m)=\delta_{nm}$. Los proyectores son lineales por serlo los $e_n^*$, y $P_N$ no cambia los $n\le N$ ni toca la suma de los demás, así que $P_NP_M=P_{\min(N,M)}$. $\blacksquare$
+**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-coordenadas).** Si $x=\sum a_ne_n$ e $y=\sum b_ne_n$, entonces $\alpha x+\beta y=\sum(\alpha a_n+\beta b_n)e_n$, porque el límite de sumas parciales es lineal. Por la unicidad, $e_n^*(\alpha x+\beta y)=\alpha a_n+\beta b_n$. El vector $e_m$ se escribe como la serie con un solo término $1\cdot e_m$ y, por la unicidad, esa es su expansión: $e_n^*(e_m)=\delta_{nm}$. Los proyectores son lineales por serlo los $e_n^*$, y $P_N$ no cambia los $n\le N$ ni toca la suma de los demás, así que $P_NP_M=P_{\min(N,M)}$.
 
 ∎
 
@@ -55,7 +55,7 @@ Entre las dos nociones hay una diferencia de fondo. Si el espacio es completo, u
 
 **Proposición 8.5** (Hamel y completitud). Un espacio de Banach de dimensión infinita no tiene ninguna base de Hamel numerable.
 
-**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-hamel-no-numerable).** Es el corolario (b) de la sección de Baire del [cap. 5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html), con la misma idea: $X=\bigcup_nF_n$ con $F_n=\operatorname{span}(h_1,\dots,h_n)$, cada $F_n$ cerrado por tener dimensión finita ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y sin interior por ser propio, lo que prohíbe el teorema de Baire. $\blacksquare$
+**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-hamel-no-numerable).** Es el corolario (b) de la sección de Baire del [cap. 5](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html), con la misma idea: $X=\bigcup_nF_n$ con $F_n=\operatorname{span}(h_1,\dots,h_n)$, cada $F_n$ cerrado por tener dimensión finita ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)) y sin interior por ser propio, lo que prohíbe el teorema de Baire.
 
 ∎
 
@@ -79,7 +79,7 @@ porque es el resto de una serie convergente. Si $x\in c_0$, $\|x-P_Nx\|_\infty=\
 
 *Unicidad.* En ambos espacios $|y_m|\le\|y\|$ para toda coordenada $m$, así que $y\mapsto y_m$ es continua. Si $x=\sum a_ne_n$ converge en norma, la coordenada $m$ de las sumas parciales, que vale $a_m$ en cuanto $N\ge m$, converge a la de $x$: $a_m=x_m$.
 
-*Norma.* $\|P_Nx\|$ es la norma de un trozo de $x$, así que $\|P_Nx\|\le\|x\|$ y la igualdad se da en $e_1$. $\blacksquare$
+*Norma.* $\|P_Nx\|$ es la norma de un trozo de $x$, así que $\|P_Nx\|\le\|x\|$ y la igualdad se da en $e_1$.
 
 ∎
 
@@ -123,7 +123,7 @@ $$
 
 (b) $I_0f=f(0)\cdot1+(f(1)-f(0))\,x$. (c) $\|f-I_jf\|_\infty\le\omega_f(2^{-j})$, donde $\omega_f(\delta)=\sup\{|f(x)-f(y)|:|x-y|\le\delta\}$ es el **módulo de continuidad** (*modulus of continuity*).
 
-**Demostración · [Lema 8.10](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-interp-lema).** (a) La diferencia $D=I_{j+1}f-I_jf$ es continua y lineal en cada mitad de cada celda $[a,b]$ de largo $2^{-j}$. En los extremos $a,b$ vale $0$ (ambas interpolantes valen $f$ allí), y en el punto medio vale $f(m)-I_jf(m)=f(m)-\tfrac{f(a)+f(b)}2=c_{j,k}$. Una función lineal a trozos con esos tres valores es $c_{j,k}\,s_{j,k}$ sobre la celda. (b) es la recta por $(0,f(0))$ y $(1,f(1))$. (c) Para $x\in[a,b]$, $I_jf(x)$ es un promedio ponderado de $f(a)$ y $f(b)$, y ambos distan de $f(x)$ a lo más $\omega_f(2^{-j})$. $\blacksquare$
+**Demostración · [Lema 8.10](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-interp-lema).** (a) La diferencia $D=I_{j+1}f-I_jf$ es continua y lineal en cada mitad de cada celda $[a,b]$ de largo $2^{-j}$. En los extremos $a,b$ vale $0$ (ambas interpolantes valen $f$ allí), y en el punto medio vale $f(m)-I_jf(m)=f(m)-\tfrac{f(a)+f(b)}2=c_{j,k}$. Una función lineal a trozos con esos tres valores es $c_{j,k}\,s_{j,k}$ sobre la celda. (b) es la recta por $(0,f(0))$ y $(1,f(1))$. (c) Para $x\in[a,b]$, $I_jf(x)$ es un promedio ponderado de $f(a)$ y $f(b)$, y ambos distan de $f(x)$ a lo más $\omega_f(2^{-j})$.
 
 ∎
 
@@ -143,7 +143,7 @@ La idea: cada nivel agrega una tienda por celda, que corrige la poligonal justo 
 
 *Unicidad.* Supongamos $f=a_0\cdot1+a_1x+\sum_{j,k}a_{j,k}s_{j,k}$ con convergencia uniforme, en particular puntual. Las tiendas valen $0$ en $0$ y en $1$: evaluando, $a_0=f(0)$ y $a_0+a_1=f(1)$. Sea $m$ el punto medio de una celda del nivel $j$, es decir, un nodo de $I_{j+1}$ que no es de $I_j$. Todas las tiendas de niveles $j'>j$ valen $0$ en $m$, porque $m$ es un múltiplo de $2^{-j'}$ y esas tiendas se anulan en todos los puntos $k2^{-j'}$ (su vértice está en un múltiplo impar de $2^{-j'-1}$); y de las del nivel $j$, solo $s_{j,k}$ vale algo en $m$, y vale $1$. Entonces $f(m)=(\text{lo ya determinado por los niveles}<j)+a_{j,k}$, de donde $a_{j,k}$ queda determinado por $f$ y por los coeficientes de niveles menores. Por inducción, $a_{j,k}=c_{j,k}(f)$.
 
-*Norma.* Cada valor de $I_jf$ en una celda es un promedio de valores de $f$, así que $|I_jf|\le\|f\|_\infty$; lo mismo para $I_{j+1}f$, y por tanto para toda suma parcial intermedia. Las dos primeras, $f(0)\cdot1$ e $I_0f$, también cumplen $\|\cdot\|\le\|f\|_\infty$. $\blacksquare$
+*Norma.* Cada valor de $I_jf$ en una celda es un promedio de valores de $f$, así que $|I_jf|\le\|f\|_\infty$; lo mismo para $I_{j+1}f$, y por tanto para toda suma parcial intermedia. Las dos primeras, $f(0)\cdot1$ e $I_0f$, también cumplen $\|\cdot\|\le\|f\|_\infty$.
 
 ∎
 
@@ -191,7 +191,7 @@ $$
 \|f-E_jf\|_p\le\|f-g\|_p+\|g-E_jg\|_p+\|E_j(g-f)\|_p\le2\varepsilon+\|g-E_jg\|_p,\tag{8.7}
 $$
 
-que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
+que es menor que $3\varepsilon$ para $j$ grande.
 
 ∎
 
@@ -207,7 +207,7 @@ que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
 
 *Unicidad.* Si $f=\sum a_{j,k}\psi_{j,k}+a\cdot1$ converge en $L^p$, entonces converge contra la función acotada $\psi_{j,k}$, que está en $L^q$ (Hölder): $\langle S_n,\psi_{j,k}\rangle\to\langle f,\psi_{j,k}\rangle$. Pero para $n$ grande, $\langle S_n,\psi_{j,k}\rangle=a_{j,k}$ por la ortonormalidad. Así $a_{j,k}=\langle f,\psi_{j,k}\rangle$, e igual para $a$.
 
-*$p=\infty$.* Sea $h=\mathbb 1_{[1/3,1]}$. En cada nivel, el intervalo diádico que contiene a $1/3$ (que no es diádico) tiene un promedio estrictamente entre $0$ y $1$, y en él $|h-E_jh|$ vale al menos $1/2$ en uno de los dos lados del salto. Entonces $\|h-E_jh\|_\infty\ge\tfrac12$ para todo $j$, y las sumas parciales no convergen a $h$ en $L^\infty$. $\blacksquare$
+*$p=\infty$.* Sea $h=\mathbb 1_{[1/3,1]}$. En cada nivel, el intervalo diádico que contiene a $1/3$ (que no es diádico) tiene un promedio estrictamente entre $0$ y $1$, y en él $|h-E_jh|$ vale al menos $1/2$ en uno de los dos lados del salto. Entonces $\|h-E_jh\|_\infty\ge\tfrac12$ para todo $j$, y las sumas parciales no convergen a $h$ en $L^\infty$.
 
 ∎
 
@@ -215,7 +215,7 @@ que es menor que $3\varepsilon$ para $j$ grande. $\blacksquare$
 
 **Proposición 8.17** (los coeficientes de Haar del salto). El coeficiente de escala de $h$ es $\langle h,1\rangle=2/3$. En cada nivel $j\ge0$, un único coeficiente es no nulo, el del intervalo que contiene a $1/3$, es decir $k=\lfloor2^j/3\rfloor$, y vale $-2^{-j/2}/3$: $-0{,}333333$, $-0{,}235702$, $-0{,}166667$, $-0{,}117851$, $-0{,}083333$ para $j=0,\dots,4$. En particular $\|h-E_jh\|_2=\tfrac{\sqrt2}3\,2^{-j/2}$.
 
-**Demostración · [Proposición 8.17](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-haar-salto).** Si $I_{j,k}$ no contiene a $1/3$ en su interior, $h$ es constante en él y $\alpha_L=\alpha_R$, por lo que el coeficiente es $0$. En el intervalo que contiene a $1/3$, sea $\theta$ la fracción del intervalo que queda a la izquierda de $1/3$. En el nivel 0, $\theta=1/3$. Si $\theta<\tfrac12$ el salto cae en la mitad izquierda, que se reescala a $[0,1]$ con $\theta'=2\theta$; si $\theta>\tfrac12$ cae en la derecha y $\theta'=2\theta-1$: de $\tfrac13$ se pasa a $\tfrac23$ y de $\tfrac23$ a $\tfrac13$, alternando. Con $\theta=\tfrac13$, la mitad izquierda tiene promedio $\alpha_L=1-2\theta=\tfrac13$ y la derecha, $\alpha_R=1$. Con $\theta=\tfrac23$, $\alpha_L=0$ y $\alpha_R=\tfrac23$. En los dos casos $\alpha_L-\alpha_R=-\tfrac23$, y por la demostración del [Lema 8.14](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-promedios), parte (a), el coeficiente es $2^{j/2}\tfrac{\ell}2(\alpha_L-\alpha_R)=-2^{-j/2}/3$ con $\ell=2^{-j}$. La norma sale de que $\|h-E_jh\|_2^2=\sum_{i\ge j}c_i^2=\tfrac19\sum_{i\ge j}2^{-i}=\tfrac29\,2^{-j}$. Con $j=0$ es $\|h\|_2^2-\langle h,1\rangle^2=\tfrac23-\tfrac49$, que coincide. $\blacksquare$
+**Demostración · [Proposición 8.17](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-haar-salto).** Si $I_{j,k}$ no contiene a $1/3$ en su interior, $h$ es constante en él y $\alpha_L=\alpha_R$, por lo que el coeficiente es $0$. En el intervalo que contiene a $1/3$, sea $\theta$ la fracción del intervalo que queda a la izquierda de $1/3$. En el nivel 0, $\theta=1/3$. Si $\theta<\tfrac12$ el salto cae en la mitad izquierda, que se reescala a $[0,1]$ con $\theta'=2\theta$; si $\theta>\tfrac12$ cae en la derecha y $\theta'=2\theta-1$: de $\tfrac13$ se pasa a $\tfrac23$ y de $\tfrac23$ a $\tfrac13$, alternando. Con $\theta=\tfrac13$, la mitad izquierda tiene promedio $\alpha_L=1-2\theta=\tfrac13$ y la derecha, $\alpha_R=1$. Con $\theta=\tfrac23$, $\alpha_L=0$ y $\alpha_R=\tfrac23$. En los dos casos $\alpha_L-\alpha_R=-\tfrac23$, y por la demostración del [Lema 8.14](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-promedios), parte (a), el coeficiente es $2^{j/2}\tfrac{\ell}2(\alpha_L-\alpha_R)=-2^{-j/2}/3$ con $\ell=2^{-j}$. La norma sale de que $\|h-E_jh\|_2^2=\sum_{i\ge j}c_i^2=\tfrac19\sum_{i\ge j}2^{-i}=\tfrac29\,2^{-j}$. Con $j=0$ es $\|h\|_2^2-\langle h,1\rangle^2=\tfrac23-\tfrac49$, que coincide.
 
 ∎
 
@@ -346,7 +346,7 @@ $$
 \Big\|x-\sum_{n\le N}r_ne_n\Big\|\le\|x-P_Nx\|+\sum_{n\le N}|a_n-r_n|\,\|e_n\|<\tfrac\varepsilon2+\tfrac\varepsilon2=\varepsilon .\tag{8.8}
 $$
 
-Así $D$ es denso. $\blacksquare$
+Así $D$ es denso.
 
 ∎
 
@@ -372,7 +372,7 @@ $$
 \|P_Nx^{(m)}-y_N\|\le\varepsilon\qquad\text{para todo }N\text{ y todo }m\ge m_0.\tag{8.9}
 $$
 
-Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m)}\|$, y el último término tiende a $0$ con $N,N'$ porque la serie de $x^{(m)}$ converge. Como $X$ es completo, $y_N\to x$, y entonces $x=\sum a_ne_n$ es un vector de $X$ con $P_Nx=y_N$. Por la [(8.9)](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#eq:af08-unif), $|||x^{(m)}-x|||\le\varepsilon$ para $m\ge m_0$. $\blacksquare$
+Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m)}\|$, y el último término tiende a $0$ con $N,N'$ porque la serie de $x^{(m)}$ converge. Como $X$ es completo, $y_N\to x$, y entonces $x=\sum a_ne_n$ es un vector de $X$ con $P_Nx=y_N$. Por la [(8.9)](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#eq:af08-unif), $|||x^{(m)}-x|||\le\varepsilon$ para $m\ge m_0$.
 
 ∎
 
@@ -380,7 +380,7 @@ Las $y_N$ son de Cauchy: $\|y_N-y_{N'}\|\le2\varepsilon+\|P_Nx^{(m)}-P_{N'}x^{(m
 
 La constante $K=\sup_N\|P_N\|$ es la **constante de la base** (*basis constant*); si $K=1$ la base es **monótona** (*monotone*).
 
-**Demostración · [Teorema 8.22](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-acotados).** La identidad $I:(X,|||\cdot|||)\to(X,\|\cdot\|)$ es lineal, biyectiva y continua, porque $\|x\|\le|||x|||$; los dos espacios son de Banach (el primero por el [Lema 8.21](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-norma-triple)). Por el teorema de la inversa acotada ([cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html)), $I^{-1}$ es continua: existe $K$ con $|||x|||\le K\|x\|$. Entonces $\|P_Nx\|\le|||x|||\le K\|x\|$. Además $e_n^*(x)e_n=P_nx-P_{n-1}x$, así que $|e_n^*(x)|\,\|e_n\|\le2K\|x\|$. $\blacksquare$
+**Demostración · [Teorema 8.22](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-acotados).** La identidad $I:(X,|||\cdot|||)\to(X,\|\cdot\|)$ es lineal, biyectiva y continua, porque $\|x\|\le|||x|||$; los dos espacios son de Banach (el primero por el [Lema 8.21](https://aaramirez.github.io/mate-analisis-funcional/08-bases-de-schauder.html#af08-norma-triple)). Por el teorema de la inversa acotada ([cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html)), $I^{-1}$ es continua: existe $K$ con $|||x|||\le K\|x\|$. Entonces $\|P_Nx\|\le|||x|||\le K\|x\|$. Además $e_n^*(x)e_n=P_nx-P_{n-1}x$, así que $|e_n^*(x)|\,\|e_n\|\le2K\|x\|$.
 
 ∎
 
@@ -408,7 +408,7 @@ $$
 \|P_Nx-x\|\le\|P_N(x-x_i)\|+\|P_Nx_i-x_i\|+\|x_i-x\|\le K\delta+\tfrac\varepsilon3+\delta<\varepsilon .\tag{8.10}
 $$
 
-Y $P_N$ tiene rango $N$. $\blacksquare$
+Y $P_N$ tiene rango $N$.
 
 ∎
 

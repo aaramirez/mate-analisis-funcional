@@ -47,7 +47,7 @@ La demostración es un ciclo: se prueba (a)⇒(c)⇒(b)⇒(d)⇒(f)⇒(a), y des
 
 (f)⇒(a). Dado $\varepsilon$, se toma $\delta=\varepsilon/(M+1)$.
 
-(d)⇔(e). Si vale (d), $T(B_X)$ está en la bola de radio $M$. Si vale (e), hay $K$ con $\|Tu\|\le K$ para $\|u\|\le1$; para $x\ne0$, $u=x/\|x\|$ está en $B_X$ y $\|Tx\|=\|x\|\,\|Tu\|\le K\|x\|$. $\blacksquare$
+(d)⇔(e). Si vale (d), $T(B_X)$ está en la bola de radio $M$. Si vale (e), hay $K$ con $\|Tu\|\le K$ para $\|u\|\le1$; para $x\ne0$, $u=x/\|x\|$ está en $B_X$ y $\|Tx\|=\|x\|\,\|Tu\|\le K\|x\|$.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 
 En particular $\|Tx\|\le\|T\|\,\|x\|$ para todo $x$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-formulas).** Para $x\ne0$, $\|Tx\|/\|x\|=\|T(x/\|x\|)\|$ y $x/\|x\|$ tiene norma 1: así el tercer supremo es igual al segundo. El primero es mayor o igual que el segundo (la esfera está en la bola) y no es mayor: si $0<\|x\|\le1$, $\|Tx\|\le\|Tx\|/\|x\|$. Para el último, $M$ sirve si y solo si $M\ge\|Tx\|/\|x\|$ para todo $x\ne0$, es decir, si y solo si $M\ge\sup\|Tx\|/\|x\|$; el menor $M$ es ese supremo, y se alcanza porque la desigualdad no es estricta. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-formulas).** Para $x\ne0$, $\|Tx\|/\|x\|=\|T(x/\|x\|)\|$ y $x/\|x\|$ tiene norma 1: así el tercer supremo es igual al segundo. El primero es mayor o igual que el segundo (la esfera está en la bola) y no es mayor: si $0<\|x\|\le1$, $\|Tx\|\le\|Tx\|/\|x\|$. Para el último, $M$ sirve si y solo si $M\ge\|Tx\|/\|x\|$ para todo $x\ne0$, es decir, si y solo si $M\ge\sup\|Tx\|/\|x\|$; el menor $M$ es ese supremo, y se alcanza porque la desigualdad no es estricta.
 
 ∎
 
@@ -83,7 +83,7 @@ Con el tercer supremo, «$\|T\|$ es lo máximo que $T$ estira un vector». Para 
 
 **Teorema 2.6** (L(X, Y) es un espacio normado). La [(2.2)](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#eq:af02-normaop) es una norma en $L(X,Y)$. Además, si $S\in L(Y,Z)$ y $T\in L(X,Y)$, entonces $ST\in L(X,Z)$ y $\|ST\|\le\|S\|\,\|T\|$.
 
-**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-norma-es-norma).** Si $\|T\|=0$, $\|Tx\|\le0$ para todo $x$: $T=0$. Para escalares, $\|\alpha T\|=\sup\|\alpha Tx\|=|\alpha|\,\|T\|$. Para la suma, $\|(S+T)x\|\le\|Sx\|+\|Tx\|\le(\|S\|+\|T\|)\|x\|$, y la mejor constante es $\|S+T\|$. Para la composición, $\|STx\|\le\|S\|\,\|Tx\|\le\|S\|\,\|T\|\,\|x\|$. $\blacksquare$
+**Demostración · [Teorema 2.6](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-norma-es-norma).** Si $\|T\|=0$, $\|Tx\|\le0$ para todo $x$: $T=0$. Para escalares, $\|\alpha T\|=\sup\|\alpha Tx\|=|\alpha|\,\|T\|$. Para la suma, $\|(S+T)x\|\le\|Sx\|+\|Tx\|\le(\|S\|+\|T\|)\|x\|$, y la mejor constante es $\|S+T\|$. Para la composición, $\|STx\|\le\|S\|\,\|Tx\|\le\|S\|\,\|T\|\,\|x\|$.
 
 ∎
 
@@ -103,7 +103,7 @@ El ejemplo con el que se estudian todas las ideas del capítulo es una matriz. U
 
 *Norma $\infty$.* $\|Ax\|_\infty=\max_i\bigl|\sum_ja_{ij}x_j\bigr|\le\max_i\sum_j|a_{ij}|\,\|x\|_\infty$. Si $i^*$ es la fila de mayor suma, el vector con $x_j=\operatorname{signo}(a_{i^*j})$ tiene norma 1 y da $(Ax)_{i^*}=\sum_j|a_{i^*j}|$.
 
-*Norma 2.* $\|Ax\|_2^2=x^{\!\top}A^{\!\top}\!Ax$, y $A^{\!\top}\!A$ es simétrica semidefinida positiva. Por el teorema espectral en dimensión finita ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), $x^{\!\top}A^{\!\top}\!Ax\le\lambda_{\max}\|x\|_2^2$, con igualdad en un vector propio del mayor valor propio. Los valores singulares están en el [cap. 12 del mismo curso](https://aaramirez.github.io/mate-algebra-lineal-avanzada/12-valores-singulares.html). $\blacksquare$
+*Norma 2.* $\|Ax\|_2^2=x^{\!\top}A^{\!\top}\!Ax$, y $A^{\!\top}\!A$ es simétrica semidefinida positiva. Por el teorema espectral en dimensión finita ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), $x^{\!\top}A^{\!\top}\!Ax\le\lambda_{\max}\|x\|_2^2$, con igualdad en un vector propio del mayor valor propio. Los valores singulares están en el [cap. 12 del mismo curso](https://aaramirez.github.io/mate-algebra-lineal-avanzada/12-valores-singulares.html).
 
 ∎
 
@@ -143,7 +143,7 @@ La idea: una sucesión de Cauchy de operadores es de Cauchy en cada punto, la co
 
 *$T$ es acotada.* Una sucesión de Cauchy está acotada: $\|T_n\|\le C$ para todo $n$ ($\bigl|\|T_n\|-\|T_N\|\bigr|\le\|T_n-T_N\|<1$ a partir de un $N$). Entonces $\|Tx\|=\lim\|T_nx\|\le C\|x\|$.
 
-*$T_n\to T$ en norma.* Dado $\varepsilon>0$, sea $N$ con $\|T_n-T_m\|<\varepsilon$ si $n,m\ge N$. Para $\|x\|\le1$ y $n\ge N$, $\|T_nx-T_mx\|<\varepsilon$ para todo $m\ge N$, y al hacer $m\to\infty$ queda $\|T_nx-Tx\|\le\varepsilon$. Tomando el supremo en $x$, $\|T_n-T\|\le\varepsilon$ para $n\ge N$. $\blacksquare$
+*$T_n\to T$ en norma.* Dado $\varepsilon>0$, sea $N$ con $\|T_n-T_m\|<\varepsilon$ si $n,m\ge N$. Para $\|x\|\le1$ y $n\ge N$, $\|T_nx-T_mx\|<\varepsilon$ para todo $m\ge N$, y al hacer $m\to\infty$ queda $\|T_nx-Tx\|\le\varepsilon$. Tomando el supremo en $x$, $\|T_n-T\|\le\varepsilon$ para $n\ge N$.
 
 ∎
 
@@ -161,7 +161,7 @@ Todos los ejemplos de esta sección siguen el procedimiento de la figura anterio
 
 **Proposición 2.12** (los desplazamientos). En $\ell^p$, $1\le p\le\infty$: $\|Sx\|_p=\|x\|_p$ (es una **isometría**, *isometry*), $\|Tx\|_p\le\|x\|_p$ y $\|S\|=\|T\|=1$. Además $TS=I$, pero $ST\ne I$: $ST(x)=(0,x_2,x_3,\dots)$. $S$ es inyectivo y no sobreyectivo; $T$ es sobreyectivo y no inyectivo.
 
-**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-desplazamientos).** $Sx$ tiene los mismos términos que $x$ más un cero: misma norma $\ell^p$. $Tx$ pierde el término $x_1$: $\|Tx\|_p\le\|x\|_p$. Con $x=e_2$ se ve que $\|T\|\ge\|Te_2\|=\|e_1\|=1$, y $\|S\|\ge1$ por ser isometría. Las demás afirmaciones son cálculo directo: $T(Sx)=x$; $T(e_1)=0$; $e_1\notin\operatorname{im}S$ porque todo $Sx$ tiene primera coordenada $0$. $\blacksquare$
+**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-desplazamientos).** $Sx$ tiene los mismos términos que $x$ más un cero: misma norma $\ell^p$. $Tx$ pierde el término $x_1$: $\|Tx\|_p\le\|x\|_p$. Con $x=e_2$ se ve que $\|T\|\ge\|Te_2\|=\|e_1\|=1$, y $\|S\|\ge1$ por ser isometría. Las demás afirmaciones son cálculo directo: $T(Sx)=x$; $T(e_1)=0$; $e_1\notin\operatorname{im}S$ porque todo $Sx$ tiene primera coordenada $0$.
 
 ∎
 
@@ -173,7 +173,7 @@ El desplazamiento da el primer ejemplo de algo que en dimensión finita no pasa:
 
 **Proposición 2.14** (norma de la multiplicación). Si $g\in C[0,1]$, $M_g$ es acotada en $(C[0,1],\|\cdot\|_\infty)$ y $\|M_g\|=\|g\|_\infty$. En particular $\|M_x\|=1$ para $g(x)=x$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-multiplicacion).** $\|gf\|_\infty\le\|g\|_\infty\|f\|_\infty$ da $\|M_g\|\le\|g\|_\infty$. Con $f\equiv1$, $\|M_g1\|_\infty=\|g\|_\infty$ y $\|1\|_\infty=1$: igualdad. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-multiplicacion).** $\|gf\|_\infty\le\|g\|_\infty\|f\|_\infty$ da $\|M_g\|\le\|g\|_\infty$. Con $f\equiv1$, $\|M_g1\|_\infty=\|g\|_\infty$ y $\|1\|_\infty=1$: igualdad.
 
 ∎
 
@@ -183,7 +183,7 @@ Este operador, con $g(x)=x$, es muy educativo: $M_x$ no tiene valores propios (s
 
 **Proposición 2.16** (norma de la diagonal). $\|D_\lambda\|=\sup_n|\lambda_n|$. Para $\lambda_n=1/n$, $\|D_\lambda\|=1$, y se alcanza en $e_1$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-diagonal).** $\|D_\lambda x\|_2^2=\sum|\lambda_n|^2|x_n|^2\le(\sup|\lambda_n|)^2\|x\|_2^2$. Por otro lado $\|D_\lambda e_n\|=|\lambda_n|$ con $\|e_n\|=1$, así que $\|D_\lambda\|\ge|\lambda_n|$ para todo $n$. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-diagonal).** $\|D_\lambda x\|_2^2=\sum|\lambda_n|^2|x_n|^2\le(\sup|\lambda_n|)^2\|x\|_2^2$. Por otro lado $\|D_\lambda e_n\|=|\lambda_n|$ con $\|e_n\|=1$, así que $\|D_\lambda\|\ge|\lambda_n|$ para todo $n$.
 
 ∎
 
@@ -205,7 +205,7 @@ $$
 
 *Cota superior.* $|Kf(x)|\le\int|k(x,y)||f(y)|\,dy\le\Phi(x)\|f\|_\infty$, de modo que $\|K\|\le\max\Phi$.
 
-*Cota inferior.* Sea $x_0$ donde $\Phi$ alcanza el máximo $B$, y $\delta>0$. Sea $h(y)=\dfrac{\overline{k(x_0,y)}}{|k(x_0,y)|+\delta}$ (si $\mathbb K=\mathbb R$, la conjugación no hace nada): es continua y $|h|<1$, luego $\|h\|_\infty\le1$. Como $\dfrac{|k|^2}{|k|+\delta}\ge|k|-\delta$ (equivale a $|k|^2\ge|k|^2-\delta^2$), se tiene $(Kh)(x_0)=\int\dfrac{|k(x_0,y)|^2}{|k(x_0,y)|+\delta}\,dy\ge B-\delta$. Entonces $\|K\|\ge B-\delta$ para todo $\delta>0$. $\blacksquare$
+*Cota inferior.* Sea $x_0$ donde $\Phi$ alcanza el máximo $B$, y $\delta>0$. Sea $h(y)=\dfrac{\overline{k(x_0,y)}}{|k(x_0,y)|+\delta}$ (si $\mathbb K=\mathbb R$, la conjugación no hace nada): es continua y $|h|<1$, luego $\|h\|_\infty\le1$. Como $\dfrac{|k|^2}{|k|+\delta}\ge|k|-\delta$ (equivale a $|k|^2\ge|k|^2-\delta^2$), se tiene $(Kh)(x_0)=\int\dfrac{|k(x_0,y)|^2}{|k(x_0,y)|+\delta}\,dy\ge B-\delta$. Entonces $\|K\|\ge B-\delta$ para todo $\delta>0$.
 
 ∎
 
@@ -229,7 +229,7 @@ Queda la derivada, que es el operador que más aparece en las ecuaciones diferen
 
 **Proposición 2.22** (la derivada no es acotada). La derivada $D$ no es acotada con la norma del supremo: (a) en $C^1[0,\pi]$, $f_n(x)=\operatorname{sen}(nx)/n$ cumple $\|f_n\|_\infty=1/n$ y $\|Df_n\|_\infty=\|\cos(nx)\|_\infty=1$, de modo que $\|Df_n\|/\|f_n\|=n$; (b) en $\mathcal P[0,1]$, $\|x^n\|_\infty=1$ y $\|D(x^n)\|_\infty=n$. Más precisamente, si $D_n$ es la restricción de $D$ a los polinomios de grado $\le n$ en $[0,1]$, $\|D_n\|=2n^2$.
 
-**Demostración · [Proposición 2.22](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-derivada).** (a) y (b) son los cálculos escritos. Para la última afirmación, la cota $\|p'\|_\infty\le2n^2\|p\|_\infty$ es la **desigualdad de Markov** (*Markov brothers' inequality*), que no se demuestra aquí (véase «Para saber más»): lo que se demuestra a continuación es $\|D_n\|\ge2n^2$, y la desigualdad contraria es el teorema de Markov. La igualdad se alcanza en $p(x)=T_n(2x-1)$, donde $T_n(\cos\theta)=\cos n\theta$ es el polinomio de Chebyshev. Se tiene $\|p\|_\infty=1$, y como $T_n'(\cos\theta)=n\operatorname{sen}(n\theta)/\operatorname{sen}\theta\to n^2$ cuando $\theta\to0$, resulta $p'(1)=2T_n'(1)=2n^2$. $\blacksquare$
+**Demostración · [Proposición 2.22](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-derivada).** (a) y (b) son los cálculos escritos. Para la última afirmación, la cota $\|p'\|_\infty\le2n^2\|p\|_\infty$ es la **desigualdad de Markov** (*Markov brothers' inequality*), que no se demuestra aquí (véase «Para saber más»): lo que se demuestra a continuación es $\|D_n\|\ge2n^2$, y la desigualdad contraria es el teorema de Markov. La igualdad se alcanza en $p(x)=T_n(2x-1)$, donde $T_n(\cos\theta)=\cos n\theta$ es el polinomio de Chebyshev. Se tiene $\|p\|_\infty=1$, y como $T_n'(\cos\theta)=n\operatorname{sen}(n\theta)/\operatorname{sen}\theta\to n^2$ cuando $\theta\to0$, resulta $p'(1)=2T_n'(1)=2n^2$.
 
 ∎
 
@@ -243,7 +243,7 @@ Queda la derivada, que es el operador que más aparece en las ecuaciones diferen
 >
 > Se usa en la página: https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#02-lab-3
 
-Hay que mirar bien la lección. La derivada no es acotada **de $(C^1,\|\cdot\|_\infty)$ en $(C,\|\cdot\|_\infty)$**, pero con la norma $\|f\|_{C^1}=\|f\|_\infty+\|f'\|_\infty$ en el dominio, $\|Df\|_\infty\le\|f\|_{C^1}$ y $D$ es acotada de norma $1$. Esa es la idea de fondo de los espacios de Sobolev (los de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)): se agranda la norma del dominio para que la derivada sea acotada. En el [cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html) aparece el otro lado: $D$ con dominio $C^1[0,\pi]$ tiene gráfico cerrado en $C[0,\pi]\times C[0,\pi]$ y sin embargo no es acotada, porque el dominio no es completo con la norma del supremo.
+Hay que mirar bien la lección. La derivada no es acotada **de $(C^1,\|\cdot\|_\infty)$ en $(C,\|\cdot\|_\infty)$**, pero con la norma $\|f\|_{C^1}=\|f\|_\infty+\|f'\|_\infty$ en el dominio, $\|Df\|_\infty\le\|f\|_{C^1}$ y $D$ es acotada de norma $1$. Esa es la idea de fondo de los espacios de Sobolev (los de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/13-transformadas-integrales.html)): se agranda la norma del dominio para que la derivada sea acotada. En el [cap. 6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html) aparece el otro lado: $D$ con dominio $C^1[0,\pi]$ tiene gráfico cerrado en $C[0,\pi]\times C[0,\pi]$ y sin embargo no es acotada, porque el dominio no es completo con la norma del supremo.
 
 ### Práctica (en la terminal): La norma de la derivada en los polinomios de grado n
 
@@ -329,7 +329,7 @@ $$
 
 **Teorema 2.24** (caracterización de los isomorfismos). Una lineal biyectiva $T:X\to Y$ es un homeomorfismo si y solo si existen $0<m\le M$ con $m\|x\|\le\|Tx\|\le M\|x\|$ para todo $x$. Dos normas son equivalentes si y solo si la identidad entre los dos espacios normados es un homeomorfismo.
 
-**Demostración · [Teorema 2.24](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-equivalencia).** Si $T$ y $T^{-1}$ son continuas, por el [Teorema 2.2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-continuidad) hay $M$ con $\|Tx\|\le M\|x\|$ y $C$ con $\|x\|=\|T^{-1}Tx\|\le C\|Tx\|$: sirve $m=1/C$. Al revés, la cota superior da $T$ acotada y la inferior, $\|T^{-1}y\|\le\frac1m\|y\|$, da $T^{-1}$ acotada. La segunda afirmación es el caso $T=I$. $\blacksquare$
+**Demostración · [Teorema 2.24](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-equivalencia).** Si $T$ y $T^{-1}$ son continuas, por el [Teorema 2.2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-continuidad) hay $M$ con $\|Tx\|\le M\|x\|$ y $C$ con $\|x\|=\|T^{-1}Tx\|\le C\|Tx\|$: sirve $m=1/C$. Al revés, la cota superior da $T$ acotada y la inferior, $\|T^{-1}y\|\le\frac1m\|y\|$, da $T^{-1}$ acotada. La segunda afirmación es el caso $T=I$.
 
 ∎
 
@@ -353,13 +353,13 @@ $$
 
 *Cota superior.* $\|x\|\le\sum|x_i|\,\|e_i\|\le M\|x\|_1$, con $M=\max_i\|e_i\|$.
 
-*Cota inferior.* De la cota superior, $\bigl|\|x\|-\|y\|\bigr|\le\|x-y\|\le M\|x-y\|_1$: la función $x\mapsto\|x\|$ es continua para $\|\cdot\|_1$. La esfera $S=\{x:\|x\|_1=1\}$ es cerrada y acotada en $\mathbb K^n$, luego compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)), y la función continua $\|\cdot\|$ alcanza en ella un mínimo $m$. Como $0\notin S$ y $\|\cdot\|$ es norma, $m>0$. Para $x\ne0$, $x/\|x\|_1\in S$, así que $\|x\|\ge m\|x\|_1$. $\blacksquare$
+*Cota inferior.* De la cota superior, $\bigl|\|x\|-\|y\|\bigr|\le\|x-y\|\le M\|x-y\|_1$: la función $x\mapsto\|x\|$ es continua para $\|\cdot\|_1$. La esfera $S=\{x:\|x\|_1=1\}$ es cerrada y acotada en $\mathbb K^n$, luego compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)), y la función continua $\|\cdot\|$ alcanza en ella un mínimo $m$. Como $0\notin S$ y $\|\cdot\|$ es norma, $m>0$. Para $x\ne0$, $x/\|x\|_1\in S$, así que $\|x\|\ge m\|x\|_1$.
 
 ∎
 
 **Corolario 2.27** (consecuencias de la dimensión finita). (a) Toda lineal $T:X\to Y$ con $\dim X<\infty$ es continua, para cualquier norma de $Y$. (b) Todo espacio normado de dimensión finita es de Banach. (c) Todo subespacio de dimensión finita de un normado cualquiera es cerrado.
 
-**Demostración · [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias).** (a) Con la norma $\|\cdot\|_1$ de la demostración anterior, $\|Tx\|\le\sum|x_i|\,\|Te_i\|\le\max_i\|Te_i\|\,\|x\|_1$, y $\|\cdot\|_1$ es equivalente a la norma dada. (b) $\mathbb K^n$ con $\|\cdot\|_1$ es completo (una sucesión de Cauchy lo es coordenada a coordenada, y $\mathbb K$ es completo), y la completitud pasa por equivalencia. (c) Un subespacio $Y$ de dimensión finita es completo por (b); un subconjunto completo de un espacio métrico es cerrado. $\blacksquare$
+**Demostración · [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias).** (a) Con la norma $\|\cdot\|_1$ de la demostración anterior, $\|Tx\|\le\sum|x_i|\,\|Te_i\|\le\max_i\|Te_i\|\,\|x\|_1$, y $\|\cdot\|_1$ es equivalente a la norma dada. (b) $\mathbb K^n$ con $\|\cdot\|_1$ es completo (una sucesión de Cauchy lo es coordenada a coordenada, y $\mathbb K$ es completo), y la completitud pasa por equivalencia. (c) Un subespacio $Y$ de dimensión finita es completo por (b); un subconjunto completo de un espacio métrico es cerrado.
 
 ∎
 
@@ -369,7 +369,7 @@ Dos advertencias. La primera: «todas equivalentes» no quiere decir «da igual�
 
 **Proposición 2.29** (funcionales discontinuas en dimensión infinita). Si $X$ es un normado de dimensión infinita, existe una funcional lineal $f:X\to\mathbb K$ que no es continua.
 
-**Demostración · [Proposición 2.29](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-discontinua).** Por el lema de Zorn, $X$ tiene una **base de Hamel** (*Hamel basis*) $B$, un conjunto linealmente independiente que genera $X$ con combinaciones finitas ([Lógica y conjuntos, cap. 12](https://aaramirez.github.io/mate-logica-y-conjuntos/12-axioma-de-eleccion.html)), que es infinita. Se eligen vectores distintos $b_1,b_2,\dots$ de $B$ y se define $f(b_n)=n\|b_n\|$ y $f(b)=0$ para el resto de los elementos de $B$; la extensión lineal queda bien definida. Entonces $|f(b_n)|/\|b_n\|=n$ no está acotado y $f$ no es acotada. $\blacksquare$
+**Demostración · [Proposición 2.29](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-discontinua).** Por el lema de Zorn, $X$ tiene una **base de Hamel** (*Hamel basis*) $B$, un conjunto linealmente independiente que genera $X$ con combinaciones finitas ([Lógica y conjuntos, cap. 12](https://aaramirez.github.io/mate-logica-y-conjuntos/12-axioma-de-eleccion.html)), que es infinita. Se eligen vectores distintos $b_1,b_2,\dots$ de $B$ y se define $f(b_n)=n\|b_n\|$ y $f(b)=0$ para el resto de los elementos de $B$; la extensión lineal queda bien definida. Entonces $|f(b_n)|/\|b_n\|=n$ no está acotado y $f$ no es acotada.
 
 ∎
 
@@ -384,7 +384,7 @@ En $\mathbb R^n$, la bola cerrada es compacta (Heine-Borel). Es la propiedad que
 **Demostración · [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz).** Sea $z\in X\setminus Y$ y $d=d(z,Y)=\inf_{y\in Y}\|z-y\|$. Como $Y$ es cerrado, $d>0$ (si $d=0$, $z$ estaría en la clausura de $Y$). Como $d/\theta>d$, hay $y_0\in Y$ con $\|z-y_0\|\le d/\theta$. Sea $x=(z-y_0)/\|z-y_0\|$, de norma $1$. Para $y\in Y$, el vector $y_0+\|z-y_0\|\,y$ está en $Y$, luego
 
 $$
-\|x-y\|=\frac{\|z-(y_0+\|z-y_0\|\,y)\|}{\|z-y_0\|}\ge\frac d{\|z-y_0\|}\ge\theta .\qquad\blacksquare
+\|x-y\|=\frac{\|z-(y_0+\|z-y_0\|\,y)\|}{\|z-y_0\|}\ge\frac d{\|z-y_0\|}\ge\theta .
 $$
 
 ∎
@@ -395,7 +395,7 @@ $$
 
 **Demostración · [Teorema 2.31](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-bola-compacta).** (⇐) Si $\dim X=n$, la aplicación de coordenadas $\mathbb K^n\to X$ es un homeomorfismo con la norma $\|\cdot\|_1$ por el [Teorema 2.26](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin). $B_X$ es cerrada y acotada para esa norma (la norma de $X$ es continua y equivalente), luego compacta en $\mathbb K^n$ por Heine-Borel, y su imagen por el homeomorfismo inverso lo es en $X$.
 
-(⇒) Se supone $\dim X=\infty$ y se construye una sucesión en $B_X$ sin subsucesión convergente. Sea $x_1$ de norma $1$ y $X_1=\operatorname{span}\{x_1\}$. Dados $x_1,\dots,x_k$, el subespacio $X_k=\operatorname{span}\{x_1,\dots,x_k\}$ tiene dimensión finita: es cerrado por el [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias) y propio porque $\dim X=\infty$. Por el [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz) con $\theta=\tfrac12$ hay $x_{k+1}$ de norma $1$ con $d(x_{k+1},X_k)\ge\tfrac12$. Para $m<n$, $x_m\in X_{n-1}$ y entonces $\|x_n-x_m\|\ge\tfrac12$. Ninguna subsucesión es de Cauchy, así que ninguna converge, y $B_X$ no es secuencialmente compacta; en un espacio métrico, eso es no compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)). $\blacksquare$
+(⇒) Se supone $\dim X=\infty$ y se construye una sucesión en $B_X$ sin subsucesión convergente. Sea $x_1$ de norma $1$ y $X_1=\operatorname{span}\{x_1\}$. Dados $x_1,\dots,x_k$, el subespacio $X_k=\operatorname{span}\{x_1,\dots,x_k\}$ tiene dimensión finita: es cerrado por el [Corolario 2.27](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-dimfin-consecuencias) y propio porque $\dim X=\infty$. Por el [Lema 2.30](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html#af02-riesz) con $\theta=\tfrac12$ hay $x_{k+1}$ de norma $1$ con $d(x_{k+1},X_k)\ge\tfrac12$. Para $m<n$, $x_m\in X_{n-1}$ y entonces $\|x_n-x_m\|\ge\tfrac12$. Ninguna subsucesión es de Cauchy, así que ninguna converge, y $B_X$ no es secuencialmente compacta; en un espacio métrico, eso es no compacta ([Topología, cap. 3](https://aaramirez.github.io/mate-topologia/03-compacidad-en-rn.html)).
 
 ∎
 

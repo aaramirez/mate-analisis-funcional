@@ -83,7 +83,7 @@ $$
 g(u)+g(v)=g(u+v)\le p(u+v)=p\bigl((u+x_0)+(v-x_0)\bigr)\le p(u+x_0)+p(v-x_0),\tag{4.2}
 $$
 
-es decir, $g(v)-p(v-x_0)\le p(u+x_0)-g(u)$. Toda cota inferior es menor que toda cota superior, así que el supremo $a$ no supera al ínfimo $b$ (y ambos son finitos, porque los conjuntos no son vacíos). $\blacksquare$
+es decir, $g(v)-p(v-x_0)\le p(u+x_0)-g(u)$. Toda cota inferior es menor que toda cota superior, así que el supremo $a$ no supera al ínfimo $b$ (y ambos son finitos, porque los conjuntos no son vacíos).
 
 ∎
 
@@ -109,7 +109,7 @@ Con el lema, el teorema sale por el lema de Zorn: si hubiera un subespacio maxim
 
 Toda cadena $\{(N_i,h_i)\}$ tiene cota superior. Sea $N=\bigcup_iN_i$. Dos vectores de $N$ están en algún $N_i$ común, porque es una cadena, y por eso $N$ es un subespacio. Se define $h(x)=h_i(x)$ si $x\in N_i$, lo cual no depende de $i$ porque los $h_i$ son compatibles; $h$ es lineal, extiende a $g$ y cumple $h\le p$. Así $(N,h)\in\mathcal P$ es cota de la cadena.
 
-Por el lema de Zorn, $\mathcal P$ tiene un elemento maximal $(N,f)$. Si $N\ne X$, hay $x_0\in X\setminus N$, y el [Lema 4.4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-paso) aplicado a $(N,f)$ produce $f'$ en $N\oplus\mathbb Rx_0$ con $(N,f)\prec(N\oplus\mathbb Rx_0,f')$ estrictamente, lo cual contradice la maximalidad. Por lo tanto $N=X$, y $f$ es la extensión buscada. $\blacksquare$
+Por el lema de Zorn, $\mathcal P$ tiene un elemento maximal $(N,f)$. Si $N\ne X$, hay $x_0\in X\setminus N$, y el [Lema 4.4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-paso) aplicado a $(N,f)$ produce $f'$ en $N\oplus\mathbb Rx_0$ con $(N,f)\prec(N\oplus\mathbb Rx_0,f')$ estrictamente, lo cual contradice la maximalidad. Por lo tanto $N=X$, y $f$ es la extensión buscada.
 
 ∎
 
@@ -135,7 +135,7 @@ $$
 
 *Extiende a $g$.* Para $m\in M$, $\operatorname{Im}g(m)=-\operatorname{Re}\bigl(ig(m)\bigr)=-\operatorname{Re}g(im)$, de modo que $g(m)=\operatorname{Re}g(m)-i\operatorname{Re}g(im)=F(m)-iF(im)=f(m)$.
 
-*$|f|\le p$.* Dado $x$, se elige $\theta$ con $e^{i\theta}f(x)=|f(x)|$. Entonces $|f(x)|=f(e^{i\theta}x)$ es real, y es igual a su parte real $F(e^{i\theta}x)\le p(e^{i\theta}x)=p(x)$. $\blacksquare$
+*$|f|\le p$.* Dado $x$, se elige $\theta$ con $e^{i\theta}f(x)=|f(x)|$. Entonces $|f(x)|=f(e^{i\theta}x)$ es real, y es igual a su parte real $F(e^{i\theta}x)\le p(e^{i\theta}x)=p(x)$.
 
 ∎
 
@@ -143,7 +143,7 @@ Para los espacios normados se toma como cota la propia norma de $g$.
 
 **Teorema 4.7** (Hahn-Banach para normados). Sea $X$ un espacio normado sobre $\mathbb K$, $M\subseteq X$ un subespacio y $g\in M^*$ (una funcional lineal continua en $M$). Existe $f\in X^*$ con $f|_M=g$ y $\|f\|=\|g\|$.
 
-**Demostración · [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado).** La función $p(x)=\|g\|\,\|x\|$ es una seminorma en $X$, y $|g(m)|\le\|g\|\,\|m\|=p(m)$ en $M$. Por el [Teorema 4.5](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-real) (si $\mathbb K=\mathbb R$) o el [Teorema 4.6](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-complejo) (si $\mathbb K=\mathbb C$) hay una extensión lineal $f$ con $|f(x)|\le\|g\|\,\|x\|$; en particular $f$ es continua con $\|f\|\le\|g\|$. Como $f$ extiende a $g$, el supremo que define $\|f\|$ corre sobre un conjunto mayor que el de $\|g\|$, y $\|f\|\ge\|g\|$. $\blacksquare$
+**Demostración · [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado).** La función $p(x)=\|g\|\,\|x\|$ es una seminorma en $X$, y $|g(m)|\le\|g\|\,\|m\|=p(m)$ en $M$. Por el [Teorema 4.5](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-real) (si $\mathbb K=\mathbb R$) o el [Teorema 4.6](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-complejo) (si $\mathbb K=\mathbb C$) hay una extensión lineal $f$ con $|f(x)|\le\|g\|\,\|x\|$; en particular $f$ es continua con $\|f\|\le\|g\|$. Como $f$ extiende a $g$, el supremo que define $\|f\|$ corre sobre un conjunto mayor que el de $\|g\|$, y $\|f\|\ge\|g\|$.
 
 ∎
 
@@ -157,13 +157,13 @@ La versión para normados convierte funcionales definidas en una recta en funcio
 
 **Corolario 4.9** (funcional que alcanza la norma). Sea $X$ normado y $x_0\in X$, $x_0\neq0$. Existe $f\in X^*$ con $\|f\|=1$ y $f(x_0)=\|x_0\|$.
 
-**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte).** En $M=\mathbb Kx_0$ se define $g(tx_0)=t\|x_0\|$. Como $|g(tx_0)|=\|tx_0\|$, $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) da $f\in X^*$ con $\|f\|=1$ que extiende a $g$, y $f(x_0)=g(x_0)=\|x_0\|$. $\blacksquare$
+**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte).** En $M=\mathbb Kx_0$ se define $g(tx_0)=t\|x_0\|$. Como $|g(tx_0)|=\|tx_0\|$, $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) da $f\in X^*$ con $\|f\|=1$ que extiende a $g$, y $f(x_0)=g(x_0)=\|x_0\|$.
 
 ∎
 
 **Corolario 4.10** (el dual separa puntos). Si $x\ne y$ en un normado $X$, existe $f\in X^*$ con $f(x)\ne f(y)$. En particular, $X\ne\{0\}$ implica $X^*\ne\{0\}$.
 
-**Demostración · [Corolario 4.10](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-separa).** Se aplica el [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) a $x_0=x-y\ne0$: $f(x)-f(y)=f(x-y)=\|x-y\|\ne0$. $\blacksquare$
+**Demostración · [Corolario 4.10](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-separa).** Se aplica el [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) a $x_0=x-y\ne0$: $f(x)-f(y)=f(x-y)=\|x-y\|\ne0$.
 
 ∎
 
@@ -175,7 +175,7 @@ $$
 
 y el máximo se alcanza.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-norma-max).** Para $\|f\|\le1$, $|f(x)|\le\|f\|\,\|x\|\le\|x\|$, así que el supremo no pasa de $\|x\|$. Si $x=0$ no hay nada más que ver; si no, la $f$ del [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) da $|f(x)|=\|x\|$, y el supremo se alcanza. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-norma-max).** Para $\|f\|\le1$, $|f(x)|\le\|f\|\,\|x\|\le\|x\|$, así que el supremo no pasa de $\|x\|$. Si $x=0$ no hay nada más que ver; si no, la $f$ del [Corolario 4.9](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-soporte) da $|f(x)|=\|x\|$, y el supremo se alcanza.
 
 ∎
 
@@ -197,13 +197,13 @@ Un tercer corolario mide la distancia a un subespacio cerrado, y sirve para deci
 
 **Corolario 4.13** (funcional que anula un subespacio). Sea $M$ un subespacio cerrado de un normado $X$, $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$. Existe $f\in X^*$ con $f|_M=0$, $\|f\|=1$ y $f(x_0)=d$.
 
-**Demostración · [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia).** En $M\oplus\mathbb Kx_0$ se define $g(m+tx_0)=td$, que se anula en $M$. Para $t\ne0$, $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d=|g(m+tx_0)|$, y así $\|g\|\le1$. Si $m_k\in M$ con $\|x_0-m_k\|\to d$, entonces $|g(x_0-m_k)|=d$ da $\|g\|\ge d/\|x_0-m_k\|\to1$; luego $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) extiende $g$ a $X$ con la misma norma. $\blacksquare$
+**Demostración · [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia).** En $M\oplus\mathbb Kx_0$ se define $g(m+tx_0)=td$, que se anula en $M$. Para $t\ne0$, $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d=|g(m+tx_0)|$, y así $\|g\|\le1$. Si $m_k\in M$ con $\|x_0-m_k\|\to d$, entonces $|g(x_0-m_k)|=d$ da $\|g\|\ge d/\|x_0-m_k\|\to1$; luego $\|g\|=1$. El [Teorema 4.7](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-normado) extiende $g$ a $X$ con la misma norma.
 
 ∎
 
 **Corolario 4.14** (criterio de densidad). Un subespacio $M$ de un normado $X$ es denso si y solo si la única $f\in X^*$ con $f|_M=0$ es $f=0$.
 
-**Demostración · [Corolario 4.14](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-denso).** Si $M$ es denso y $f|_M=0$, por continuidad $f=0$ en $\overline M=X$. Si $M$ no es denso, $\overline M$ es un subespacio cerrado distinto de $X$; el [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia) aplicado a un $x_0\notin\overline M$ da una $f\ne0$ que se anula en $M$. $\blacksquare$
+**Demostración · [Corolario 4.14](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-denso).** Si $M$ es denso y $f|_M=0$, por continuidad $f=0$ en $\overline M=X$. Si $M$ no es denso, $\overline M$ es un subespacio cerrado distinto de $X$; el [Corolario 4.13](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-distancia) aplicado a un $x_0\notin\overline M$ da una $f\ne0$ que se anula en $M$.
 
 ∎
 
@@ -231,7 +231,7 @@ $$
 
 de modo que $p_C(x+y)\le a+b=p_C(x)+p_C(y)+2\varepsilon$.
 
-(c) Si $x\in C$, como $C$ es abierto hay $\delta>0$ con $(1+\delta)x\in C$, es decir $x/\tfrac1{1+\delta}\in C$ y $p_C(x)\le\tfrac1{1+\delta}<1$. Si $p_C(x)<1$, hay $t<1$ con $x/t\in C$, y $x=t(x/t)+(1-t)0\in C$. $\blacksquare$
+(c) Si $x\in C$, como $C$ es abierto hay $\delta>0$ con $(1+\delta)x\in C$, es decir $x/\tfrac1{1+\delta}\in C$ y $p_C(x)\le\tfrac1{1+\delta}<1$. Si $p_C(x)<1$, hay $t<1$ con $x/t\in C$, y $x=t(x/t)+(1-t)0\in C$.
 
 ∎
 
@@ -243,7 +243,7 @@ En $M=\mathbb Ry_0$ se define $g(ty_0)=t$. Si $t>0$, $g(ty_0)=t\le t\,p(y_0)=p(t
 
 *$f$ es continua.* Con $r$ de la parte (a), $f(x)\le p(x)\le\|x\|/r$ y $-f(x)=f(-x)\le\|x\|/r$, de modo que $|f(x)|\le\|x\|/r$.
 
-*Separa.* Para $d\in D$, $f(d)\le p(d)<1=f(y_0)$ por (c). Entonces, para $c\in C$, $f(c)-f(c_0)=f(c-c_0)<f(y_0)=f(x_0)-f(c_0)$, que es $f(c)<f(x_0)$. $\blacksquare$
+*Separa.* Para $d\in D$, $f(d)\le p(d)<1=f(y_0)$ por (c). Entonces, para $c\in C$, $f(c)-f(c_0)=f(c-c_0)<f(y_0)=f(x_0)-f(c_0)$, que es $f(c)<f(x_0)$.
 
 ∎
 
@@ -253,13 +253,13 @@ De un punto se pasa a dos conjuntos con una resta.
 
 **Corolario 4.18** (separación de dos convexos). Sea $A$ un convexo abierto no vacío y $B$ un convexo no vacío, con $A\cap B=\varnothing$. Existen $f\in X^*$, $f\ne0$, y $\alpha\in\mathbb R$ con $f(a)<\alpha\le f(b)$ para todo $a\in A$, $b\in B$.
 
-**Demostración · [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos).** $A-B=\bigcup_{b\in B}(A-b)$ es abierto (unión de abiertos) y convexo, y $0\notin A-B$ porque $A\cap B=\varnothing$. El [Teorema 4.17](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-punto) con $x_0=0$ da $f$ con $f(z)<f(0)=0$ para todo $z\in A-B$; en particular $f\ne0$ y $f(a)<f(b)$ para todo $a,b$. Sea $\alpha=\sup_Af\le\inf_Bf$. Como $A$ es abierto y $f\ne0$, $f(A)$ es un intervalo abierto de $\mathbb R$ y su supremo no se alcanza: $f(a)<\alpha$. $\blacksquare$
+**Demostración · [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos).** $A-B=\bigcup_{b\in B}(A-b)$ es abierto (unión de abiertos) y convexo, y $0\notin A-B$ porque $A\cap B=\varnothing$. El [Teorema 4.17](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-hb-punto) con $x_0=0$ da $f$ con $f(z)<f(0)=0$ para todo $z\in A-B$; en particular $f\ne0$ y $f(a)<f(b)$ para todo $a,b$. Sea $\alpha=\sup_Af\le\inf_Bf$. Como $A$ es abierto y $f\ne0$, $f(A)$ es un intervalo abierto de $\mathbb R$ y su supremo no se alcanza: $f(a)<\alpha$.
 
 ∎
 
 **Corolario 4.19** (separación estricta). Sea $A$ un convexo cerrado y $K$ un convexo compacto, ambos no vacíos y disjuntos. Existen $f\in X^*$ y $\alpha_1<\alpha_2$ con $f(a)\le\alpha_1$ y $f(k)\ge\alpha_2$ para todo $a\in A$, $k\in K$.
 
-**Demostración · [Corolario 4.19](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-estricta).** La función $x\mapsto\operatorname{dist}(x,A)$ es continua y positiva en el compacto $K$ (porque $A$ es cerrado y $K\cap A=\varnothing$), luego tiene un mínimo $\delta>0$. El conjunto $A_\delta=A+B(0,\delta/2)$ es abierto, convexo y disjunto de $K$. Por el [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos), $\sup_{A_\delta}f\le\inf_Kf$ con $f\ne0$. Pero $\sup_{A_\delta}f=\sup_Af+\tfrac\delta2\|f\|$, así que $\sup_Af+\tfrac\delta2\|f\|\le\inf_Kf$. Se toman $\alpha_1=\sup_Af$ y $\alpha_2=\inf_Kf$. $\blacksquare$
+**Demostración · [Corolario 4.19](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-estricta).** La función $x\mapsto\operatorname{dist}(x,A)$ es continua y positiva en el compacto $K$ (porque $A$ es cerrado y $K\cap A=\varnothing$), luego tiene un mínimo $\delta>0$. El conjunto $A_\delta=A+B(0,\delta/2)$ es abierto, convexo y disjunto de $K$. Por el [Corolario 4.18](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#af04-sep-conjuntos), $\sup_{A_\delta}f\le\inf_Kf$ con $f\ne0$. Pero $\sup_{A_\delta}f=\sup_Af+\tfrac\delta2\|f\|$, así que $\sup_Af+\tfrac\delta2\|f\|\le\inf_Kf$. Se toman $\alpha_1=\sup_Af$ y $\alpha_2=\inf_Kf$.
 
 ∎
 
@@ -380,7 +380,7 @@ La idea: la sublineal $p$ es el mayor promedio de $N$ términos seguidos (en el 
 
 *Positividad.* Si $x\ge0$, todos los promedios de $-x$ son $\le0$ y $p(-x)\le0$; luego $L(-x)\le0$ y $L(x)\ge0$. Además $L(1,1,\dots)=\lim(1,1,\dots)=1$.
 
-*La [(4.6)](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#eq:af04-banach-cota).* Sea $\ell=\limsup x_n$ y $\varepsilon>0$: hay $K$ con $x_m\le\ell+\varepsilon$ si $m\ge K$, y el mismo cálculo de arriba da $s_N(x)\le\ell+\varepsilon+2K\|x\|_\infty/N$, de modo que $L(x)\le p(x)\le\ell$. Aplicado a $-x$: $L(-x)\le\limsup(-x_n)=-\liminf x_n$, es decir $L(x)\ge\liminf x_n$. $\blacksquare$
+*La [(4.6)](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html#eq:af04-banach-cota).* Sea $\ell=\limsup x_n$ y $\varepsilon>0$: hay $K$ con $x_m\le\ell+\varepsilon$ si $m\ge K$, y el mismo cálculo de arriba da $s_N(x)\le\ell+\varepsilon+2K\|x\|_\infty/N$, de modo que $L(x)\le p(x)\le\ell$. Aplicado a $-x$: $L(-x)\le\limsup(-x_n)=-\liminf x_n$, es decir $L(x)\ge\liminf x_n$.
 
 ∎
 

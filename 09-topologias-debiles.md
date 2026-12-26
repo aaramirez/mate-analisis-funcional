@@ -51,7 +51,7 @@ Un entorno débil impone finitas condiciones, cada una sobre una funcional, y de
 
 (c) Si $x\in x_0+M$, todas las $f_i(x-x_0)$ valen $0<\varepsilon$. La aplicación lineal $T:X\to\mathbb K^n$, $Tx=(f_1(x),\dots,f_n(x))$, tiene núcleo $M$. Si $\dim X=\infty$, $T$ no puede ser inyectiva (la imagen tiene dimensión $\le n$), y hay $v\ne0$ en $M$. Entonces $x_0+tv$, $t\in\mathbb K$, está en el entorno y $\|x_0+tv\|\to\infty$. Todo abierto débil no vacío contiene un entorno de uno de sus puntos, y no es acotado.
 
-(d) Sea $b_1,\dots,b_n$ una base y $b_i^*$ sus funcionales coordenadas, continuas porque $\dim X<\infty$ ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). La norma $\|x\|'=\sum|b_i^*(x)|$ es equivalente a $\|\cdot\|$: $\|x\|\le C\|x\|'$. Para $\varepsilon>0$, el entorno débil $V(0;b_1^*,\dots,b_n^*;\varepsilon/(nC))$ está dentro de $B(0,\varepsilon)$: si $|b_i^*(x)|<\varepsilon/(nC)$ para todo $i$, entonces $\|x\|\le C\|x\|'<\varepsilon$. Así, toda bola contiene un entorno débil de su centro y todo abierto de norma es débilmente abierto. $\blacksquare$
+(d) Sea $b_1,\dots,b_n$ una base y $b_i^*$ sus funcionales coordenadas, continuas porque $\dim X<\infty$ ([cap. 2](https://aaramirez.github.io/mate-analisis-funcional/02-operadores-acotados.html)). La norma $\|x\|'=\sum|b_i^*(x)|$ es equivalente a $\|\cdot\|$: $\|x\|\le C\|x\|'$. Para $\varepsilon>0$, el entorno débil $V(0;b_1^*,\dots,b_n^*;\varepsilon/(nC))$ está dentro de $B(0,\varepsilon)$: si $|b_i^*(x)|<\varepsilon/(nC)$ para todo $i$, entonces $\|x\|\le C\|x\|'<\varepsilon$. Así, toda bola contiene un entorno débil de su centro y todo abierto de norma es débilmente abierto.
 
 ∎
 
@@ -117,7 +117,7 @@ $$
 \Big|\sum_ky_k\big(x_n(k)-x(k)\big)\Big|\le\sum_{k\le K}|y_k|\,|x_n(k)-x(k)|+\Big(\sum_{k>K}|y_k|^q\Big)^{1/q}\|x_n-x\|_p ,\tag{9.3}
 $$
 
-y el primer término tiende a $0$ por (ii), porque es una suma finita. El segundo es a lo más $\varepsilon(M+\|x\|_p)$. Así $\limsup_n|\langle x_n-x,y\rangle|\le\varepsilon(M+\|x\|_p)$ para todo $\varepsilon$, y el límite es $0$. $\blacksquare$
+y el primer término tiende a $0$ por (ii), porque es una suma finita. El segundo es a lo más $\varepsilon(M+\|x\|_p)$. Así $\limsup_n|\langle x_n-x,y\rangle|\le\varepsilon(M+\|x\|_p)$ para todo $\varepsilon$, y el límite es $0$.
 
 ∎
 
@@ -167,7 +167,7 @@ $$
 \Big|\int f\operatorname{sen}(nx)\Big|\le\Big|\int g\operatorname{sen}(nx)\Big|+\|f-g\|_2\sqrt{\pi/2}<\Big|\int g\operatorname{sen}(nx)\Big|+1{,}2534\,\varepsilon .\tag{9.5}
 $$
 
-El primer término tiende a $0$, así que $\limsup_n|\int f\operatorname{sen}(nx)|\le1{,}2534\,\varepsilon$ para todo $\varepsilon$. $\blacksquare$
+El primer término tiende a $0$, así que $\limsup_n|\int f\operatorname{sen}(nx)|\le1{,}2534\,\varepsilon$ para todo $\varepsilon$.
 
 ∎
 
@@ -309,7 +309,7 @@ La convergencia débil-* es la **convergencia puntual** (*pointwise convergence*
 
 (c) Es exactamente el [teorema de Banach-Steinhaus](https://aaramirez.github.io/mate-analisis-funcional/05-baire-y-banach-steinhaus.html) con $T_n=f_n:X\to\mathbb K$.
 
-(d) $B_{X^*}=\bigcap_{\|x\|\le1}\{f:\ |f(x)|\le1\}$ es una intersección de cerrados, porque cada $f\mapsto f(x)$ es débil-* continua. $\blacksquare$
+(d) $B_{X^*}=\bigcap_{\|x\|\le1}\{f:\ |f(x)|\le1\}$ es una intersección de cerrados, porque cada $f\mapsto f(x)$ es débil-* continua.
 
 ∎
 
@@ -363,7 +363,7 @@ $$
 
 Cada una de estas igualdades es de la forma $h(\varphi)=0$ con $h$ continua en la topología producto (depende de tres o dos coordenadas, que son continuas), así que define un cerrado, y $A$, una intersección de cerrados, es cerrado. Se ve que $A=\Phi(B_{X^*})$. Si $f\in B_{X^*}$, $\Phi(f)\in A$ porque $f$ es lineal. Si $\varphi\in A$, la aplicación $f(x)=\varphi(x)$ es lineal por [(9.8)](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#eq:af09-lineal) y cumple $|f(x)|\le\|x\|$, luego es continua con $\|f\|\le1$ y $\Phi(f)=\varphi$.
 
-*Conclusión.* $A$ es un cerrado de un compacto, luego compacto, y $\Phi$ es un homeomorfismo de $B_{X^*}$ sobre $A$. $\blacksquare$
+*Conclusión.* $A$ es un cerrado de un compacto, luego compacto, y $\Phi$ es un homeomorfismo de $B_{X^*}$ sobre $A$.
 
 ∎
 
@@ -389,7 +389,7 @@ $$
 |g_j(x)-g_i(x)|\le|g_j(x)-g_j(x_k)|+|g_j(x_k)-g_i(x_k)|+|g_i(x_k)-g_i(x)|\le2M\varepsilon+|g_j(x_k)-g_i(x_k)| ,\tag{9.9}
 $$
 
-y el último término es $<\varepsilon$ para $i,j$ grandes: $(g_j(x))_j$ es de Cauchy y converge. El límite $g(x)=\lim g_j(x)$ es lineal en $x$ y cumple $|g(x)|\le M\|x\|$, así que $g\in X^*$ y $g_j\xrightarrow{w^*}g$. $\blacksquare$
+y el último término es $<\varepsilon$ para $i,j$ grandes: $(g_j(x))_j$ es de Cauchy y converge. El límite $g(x)=\lim g_j(x)$ es lineal en $x$ y cumple $|g(x)|\le M\|x\|$, así que $g\in X^*$ y $g_j\xrightarrow{w^*}g$.
 
 ∎
 
@@ -409,7 +409,7 @@ La idea: el [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn
 
 ($\Rightarrow$) Sea $C$ convexo y cerrado en norma, y $x_0\notin C$. Se toma $\mathbb K=\mathbb R$. El conjunto $\{x_0\}$ es convexo y compacto, y $C$ es convexo y cerrado; por la separación estricta del [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html) existen $f\in X^*$ y $\alpha_1<\alpha_2$ con $f(c)\le\alpha_1$ para todo $c\in C$ y $f(x_0)\ge\alpha_2$. El conjunto $U=\{x:\ f(x)>\alpha_1\}=f^{-1}(\alpha_1,\infty)$ es débilmente abierto, contiene a $x_0$ y no corta a $C$. Entonces $X\setminus C$ es débilmente abierto.
 
-Si $\mathbb K=\mathbb C$, se aplica lo anterior al espacio real subyacente: la funcional real $f$ es la parte real de una funcional compleja continua $g(x)=f(x)-i\,f(ix)$, y $U=\{x:\ \operatorname{Re}g(x)>\alpha_1\}$ es débilmente abierto. $\blacksquare$
+Si $\mathbb K=\mathbb C$, se aplica lo anterior al espacio real subyacente: la funcional real $f$ es la parte real de una funcional compleja continua $g(x)=f(x)-i\,f(ix)$, y $U=\{x:\ \operatorname{Re}g(x)>\alpha_1\}$ es débilmente abierto.
 
 ∎
 
@@ -419,7 +419,7 @@ La forma práctica del teorema, que da el nombre al lema, es esta.
 
 **Corolario 9.20** (lema de Mazur: promedios que convergen en norma). Si $x_n\rightharpoonup x$ en un normado $X$, para cada $n$ existe una combinación convexa (*convex combination*: pesos no negativos que suman $1$) $y_n$ de los vectores $x_n,x_{n+1},\dots$ (finita) tal que $\|y_n-x\|<1/n$. En particular, $y_n\to x$ en norma.
 
-**Demostración · [Corolario 9.20](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur-sec).** Sea $C_n$ la clausura en norma de la envoltura convexa (*convex hull*: todas las combinaciones convexas) de $\{x_k:\ k\ge n\}$. Es convexo y cerrado en norma, luego débilmente cerrado por el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur). Todo entorno débil de $x$ contiene a $x_k$ para $k$ grande, porque $x_k\rightharpoonup x$; así, $x$ está en la clausura débil de $\{x_k:k\ge n\}$, que está dentro de $C_n$. Por tanto $x\in C_n$: hay un punto de la envoltura convexa, es decir, una combinación convexa finita, a distancia menor que $1/n$ de $x$. $\blacksquare$
+**Demostración · [Corolario 9.20](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur-sec).** Sea $C_n$ la clausura en norma de la envoltura convexa (*convex hull*: todas las combinaciones convexas) de $\{x_k:\ k\ge n\}$. Es convexo y cerrado en norma, luego débilmente cerrado por el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur). Todo entorno débil de $x$ contiene a $x_k$ para $k$ grande, porque $x_k\rightharpoonup x$; así, $x$ está en la clausura débil de $\{x_k:k\ge n\}$, que está dentro de $C_n$. Por tanto $x\in C_n$: hay un punto de la envoltura convexa, es decir, una combinación convexa finita, a distancia menor que $1/n$ de $x$.
 
 ∎
 
@@ -441,13 +441,13 @@ Banach-Alaoglu da compacidad en el dual. Para volver a $X$ hace falta que $X$ se
 
 *El punto $x$ está en $Y$.* Si no, el [cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html) da $g\in X^*$ con $g|_Y=0$ y $g(x)\ne0$; pero $g(x)=\eta(g)=\xi(0)=0$.
 
-*$\xi=J_Yx$.* Dada $f\in Y^*$, se extiende por Hahn-Banach a $g\in X^*$ con $g|_Y=f$. Entonces $\xi(f)=\xi(g|_Y)=\eta(g)=g(x)=f(x)=(J_Yx)(f)$. $\blacksquare$
+*$\xi=J_Yx$.* Dada $f\in Y^*$, se extiende por Hahn-Banach a $g\in X^*$ con $g|_Y=f$. Entonces $\xi(f)=\xi(g|_Y)=\eta(g)=g(x)=f(x)=(J_Yx)(f)$.
 
 ∎
 
 **Lema 9.22** (reflexivo y separable implica dual separable). Si $Y$ es reflexivo y separable, $Y^*$ es separable.
 
-**Demostración · [Lema 9.22](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-separable).** $Y^{**}=J(Y)$ es isométrico a $Y$, y por tanto separable. Aplicando el lema del [cap. 7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html) («si el dual de un espacio es separable, el espacio lo es») al espacio $Y^*$, cuyo dual es $Y^{**}$, resulta que $Y^*$ es separable. $\blacksquare$
+**Demostración · [Lema 9.22](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-separable).** $Y^{**}=J(Y)$ es isométrico a $Y$, y por tanto separable. Aplicando el lema del [cap. 7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html) («si el dual de un espacio es separable, el espacio lo es») al espacio $Y^*$, cuyo dual es $Y^{**}$, resulta que $Y^*$ es separable.
 
 ∎
 
@@ -459,7 +459,7 @@ Banach-Alaoglu da compacidad en el dual. Para volver a $X$ hace falta que $X$ se
 
 *Converge para toda $f\in Y^*$.* Dados $f\in Y^*$ y $\varepsilon>0$, se elige $f_k$ con $\|f-f_k\|<\varepsilon$. Entonces $|f(x_{n_i})-f(x_{n_j})|\le2M\varepsilon+|f_k(x_{n_i})-f_k(x_{n_j})|$, y el último término es $<\varepsilon$ para $i,j$ grandes: la sucesión es de Cauchy. Sea $\varphi(f)=\lim_jf(x_{n_j})$. Es lineal y $|\varphi(f)|\le M\|f\|$, o sea $\varphi\in Y^{**}$.
 
-*El límite es un vector.* Como $Y$ es reflexivo, $\varphi=J_Yy$ para algún $y\in Y$: $f(x_{n_j})\to f(y)$ para toda $f\in Y^*$. Si $g\in X^*$, su restricción $g|_Y$ está en $Y^*$ y los $x_{n_j}$ están en $Y$: $g(x_{n_j})\to g(y)$. Es decir, $x_{n_j}\rightharpoonup y$ en $X$. $\blacksquare$
+*El límite es un vector.* Como $Y$ es reflexivo, $\varphi=J_Yy$ para algún $y\in Y$: $f(x_{n_j})\to f(y)$ para toda $f\in Y^*$. Si $g\in X^*$, su restricción $g|_Y$ está en $Y^*$ y los $x_{n_j}$ están en $Y$: $g(x_{n_j})\to g(y)$. Es decir, $x_{n_j}\rightharpoonup y$ en $X$.
 
 ∎
 
@@ -477,7 +477,7 @@ La razón de ser del teorema aparece al buscar mínimos: es el **método directo
 
 **Teorema 9.25** (los convexos continuos alcanzan el mínimo). Sean $X$ un espacio de Banach reflexivo, $C\subseteq X$ un convexo cerrado, no vacío y acotado, y $\varphi:C\to\mathbb R$ convexa y continua. Entonces existe $x_*\in C$ con $\varphi(x_*)=\inf_C\varphi$.
 
-**Demostración · [Teorema 9.25](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-minimo).** Sea $m=\inf_C\varphi\in[-\infty,\infty)$ y $(x_n)$ en $C$ con $\varphi(x_n)\to m$. Está acotada, porque $C$ lo está; por el [Teorema 9.23](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-sec) hay una subsucesión $x_{n_k}\rightharpoonup x_*$. Como $C$ es convexo y cerrado, es débilmente cerrado (el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur)) y $x_*\in C$. Para cada $t>m$, los conjuntos de nivel $S_t=\{x\in C:\ \varphi(x)\le t\}$ son convexos (por la convexidad de $\varphi$) y cerrados en norma (por la continuidad), luego débilmente cerrados. Para $k$ grande, $x_{n_k}\in S_t$, y por tanto $x_*\in S_t$. Así $\varphi(x_*)\le t$ para todo $t>m$, o sea $\varphi(x_*)\le m$. Como $\varphi$ toma valores reales, $m>-\infty$ y $\varphi(x_*)=m$. $\blacksquare$
+**Demostración · [Teorema 9.25](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-minimo).** Sea $m=\inf_C\varphi\in[-\infty,\infty)$ y $(x_n)$ en $C$ con $\varphi(x_n)\to m$. Está acotada, porque $C$ lo está; por el [Teorema 9.23](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-reflexivo-sec) hay una subsucesión $x_{n_k}\rightharpoonup x_*$. Como $C$ es convexo y cerrado, es débilmente cerrado (el [Teorema 9.19](https://aaramirez.github.io/mate-analisis-funcional/09-topologias-debiles.html#af09-mazur)) y $x_*\in C$. Para cada $t>m$, los conjuntos de nivel $S_t=\{x\in C:\ \varphi(x)\le t\}$ son convexos (por la convexidad de $\varphi$) y cerrados en norma (por la continuidad), luego débilmente cerrados. Para $k$ grande, $x_{n_k}\in S_t$, y por tanto $x_*\in S_t$. Así $\varphi(x_*)\le t$ para todo $t>m$, o sea $\varphi(x_*)\le m$. Como $\varphi$ toma valores reales, $m>-\infty$ y $\varphi(x_*)=m$.
 
 ∎
 

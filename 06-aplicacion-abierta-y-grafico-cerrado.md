@@ -63,7 +63,7 @@ $$
 
 La serie $\sum x_k$ es absolutamente convergente, con $\sum\|x_k\|<\tfrac12+\tfrac12=1$ (la primera desigualdad es estricta). Como $X$ es de Banach, toda serie absolutamente convergente converge ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)): existe $x=\sum x_k$ y $\|x\|\le\sum\|x_k\|<1$, es decir, $x\in U_X$. Como $T$ es continua, $Tx=\lim_kT(x_1+\dots+x_k)=y$ por la [(6.3)](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#eq:af06-iteracion). Así $B_Y(0,\varepsilon/2)\subseteq T(U_X)$, que es la [(6.1)](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#eq:af06-bola) con $\delta=\varepsilon/2$.
 
-*Paso 3: $T$ es abierta.* Sea $U\subseteq X$ abierto y $x\in U$, con $B(x,r)\subseteq U$. Entonces $T(U)\supseteq Tx+T(B(0,r))=Tx+rT(U_X)\supseteq B_Y(Tx,r\delta)$. Cada punto de $T(U)$ tiene una bola dentro de $T(U)$, y $T(U)$ es abierto. $\blacksquare$
+*Paso 3: $T$ es abierta.* Sea $U\subseteq X$ abierto y $x\in U$, con $B(x,r)\subseteq U$. Entonces $T(U)\supseteq Tx+T(B(0,r))=Tx+rT(U_X)\supseteq B_Y(Tx,r\delta)$. Cada punto de $T(U)$ tiene una bola dentro de $T(U)$, y $T(U)$ es abierto.
 
 ∎
 
@@ -71,7 +71,7 @@ La serie $\sum x_k$ es absolutamente convergente, con $\sum\|x_k\|<\tfrac12+\tfr
 
 **Corolario 6.3** (preimágenes de tamaño controlado). Con las hipótesis del teorema, hay $M>0$ (basta $M=2/\delta$, con el $\delta$ del teorema) tal que para todo $y\in Y$ existe $x\in X$ con $Tx=y$ y $\|x\|\le M\|y\|$.
 
-**Demostración · [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada).** Si $y=0$, sirve $x=0$. Si $y\neq0$, sea $y'=\dfrac{\delta}{2\|y\|}\,y$, de norma $\delta/2<\delta$. Por el teorema hay $x'$ con $Tx'=y'$ y $\|x'\|<1$. Entonces $x=\dfrac{2\|y\|}{\delta}\,x'$ cumple $Tx=y$ y $\|x\|<\dfrac2\delta\|y\|$. $\blacksquare$
+**Demostración · [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada).** Si $y=0$, sirve $x=0$. Si $y\neq0$, sea $y'=\dfrac{\delta}{2\|y\|}\,y$, de norma $\delta/2<\delta$. Por el teorema hay $x'$ con $Tx'=y'$ y $\|x'\|<1$. Entonces $x=\dfrac{2\|y\|}{\delta}\,x'$ cumple $Tx=y$ y $\|x\|<\dfrac2\delta\|y\|$.
 
 ∎
 
@@ -83,7 +83,7 @@ Una biyección lineal siempre tiene una inversa lineal. Lo que no está garantiz
 
 **Teorema 6.5** (de la inversa acotada). Sean $X$ e $Y$ espacios de Banach y $T\in L(X,Y)$ biyectivo. Entonces $T^{-1}\in L(Y,X)$: es acotado, y hay $M$ con $\|T^{-1}y\|\le M\|y\|$ para todo $y$.
 
-**Demostración · [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada).** $T^{-1}$ es lineal. Dado $y$, el [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada) da un $x$ con $Tx=y$ y $\|x\|\le M\|y\|$; por la inyectividad ese $x$ es $T^{-1}y$. Así $\|T^{-1}y\|\le M\|y\|$. $\blacksquare$
+**Demostración · [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada).** $T^{-1}$ es lineal. Dado $y$, el [Corolario 6.3](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-preimagen-acotada) da un $x$ con $Tx=y$ y $\|x\|\le M\|y\|$; por la inyectividad ese $x$ es $T^{-1}y$. Así $\|T^{-1}y\|\le M\|y\|$.
 
 ∎
 
@@ -91,7 +91,7 @@ Otra forma de decirlo es que $T$ es un **homeomorfismo** (*homeomorphism*): una 
 
 **Corolario 6.6** (operadores acotados inferiormente). Sean $X$ e $Y$ de Banach y $T\in L(X,Y)$ inyectivo. Son equivalentes: (a) la imagen $\operatorname{im}T$ es cerrada; (b) existe $c>0$ con $\|Tx\|\ge c\|x\|$ para todo $x$ (se dice que $T$ está **acotado inferiormente**, *bounded below*).
 
-**Demostración · [Corolario 6.6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-acotado-inferior).** (a)⇒(b): $\operatorname{im}T$, cerrado en un Banach, es de Banach, y $T:X\to\operatorname{im}T$ es una biyección. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\|x\|=\|T^{-1}Tx\|\le M\|Tx\|$; sirve $c=1/M$. (b)⇒(a): sea $Tx_n\to y$. Entonces $\|x_n-x_m\|\le c^{-1}\|Tx_n-Tx_m\|$, y $(x_n)$ es de Cauchy; converge a algún $x$, y por la continuidad $Tx=y$. $\blacksquare$
+**Demostración · [Corolario 6.6](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-acotado-inferior).** (a)⇒(b): $\operatorname{im}T$, cerrado en un Banach, es de Banach, y $T:X\to\operatorname{im}T$ es una biyección. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\|x\|=\|T^{-1}Tx\|\le M\|Tx\|$; sirve $c=1/M$. (b)⇒(a): sea $Tx_n\to y$. Entonces $\|x_n-x_m\|\le c^{-1}\|Tx_n-Tx_m\|$, y $(x_n)$ es de Cauchy; converge a algún $x$, y por la continuidad $Tx=y$.
 
 ∎
 
@@ -171,7 +171,7 @@ Dos normas $\|\cdot\|_1$ y $\|\cdot\|_2$ en un espacio $X$ son **equivalentes** 
 
 **Proposición 6.7** (dos normas completas comparables). Sea $X$ un espacio vectorial con dos normas $\|\cdot\|_1$ y $\|\cdot\|_2$, ambas completas, y supón que existe $C$ con $\|x\|_2\le C\|x\|_1$ para todo $x$. Entonces las dos normas son equivalentes.
 
-**Demostración · [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables).** La identidad $I:(X,\|\cdot\|_1)\to(X,\|\cdot\|_2)$ es lineal, biyectiva y acotada, con $\|I\|\le C$. Los dos espacios son de Banach, así que por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada) su inversa también es acotada: hay $M$ con $\|x\|_1\le M\|x\|_2$. Juntas, $M^{-1}\|x\|_1\le\|x\|_2\le C\|x\|_1$. $\blacksquare$
+**Demostración · [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables).** La identidad $I:(X,\|\cdot\|_1)\to(X,\|\cdot\|_2)$ es lineal, biyectiva y acotada, con $\|I\|\le C$. Los dos espacios son de Banach, así que por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada) su inversa también es acotada: hay $M$ con $\|x\|_1\le M\|x\|_2$. Juntas, $M^{-1}\|x\|_1\le\|x\|_2\le C\|x\|_1$.
 
 ∎
 
@@ -189,7 +189,7 @@ El enunciado se usa casi siempre al revés: si una norma es completa y otra más
 
 **Corolario 6.9** (C[0, 1] con la norma de L¹ no es completo). La norma $\|f\|_1=\int_0^1|f|$ cumple $\|f\|_1\le\|f\|_\infty$, y no es equivalente a $\|\cdot\|_\infty$. Como $(C[0,1],\|\cdot\|_\infty)$ es completo, $(C[0,1],\|\cdot\|_1)$ no lo es.
 
-**Demostración · [Corolario 6.9](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-l1-no-completo).** La desigualdad es inmediata. Para ver que las normas no son equivalentes basta $f_n(x)=x^n$: $\|f_n\|_1=\tfrac1{n+1}\to0$, pero $\|f_n\|_\infty=1$, así que ninguna constante $c>0$ cumple $c\|f\|_\infty\le\|f\|_1$. Si la norma $\|\cdot\|_1$ fuera completa, la [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables) (con $\|\cdot\|_\infty$ en el papel de la primera norma y $\|\cdot\|_1$ en el de la segunda) obligaría a la equivalencia. $\blacksquare$
+**Demostración · [Corolario 6.9](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-l1-no-completo).** La desigualdad es inmediata. Para ver que las normas no son equivalentes basta $f_n(x)=x^n$: $\|f_n\|_1=\tfrac1{n+1}\to0$, pero $\|f_n\|_\infty=1$, así que ninguna constante $c>0$ cumple $c\|f\|_\infty\le\|f\|_1$. Si la norma $\|\cdot\|_1$ fuera completa, la [Proposición 6.7](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-normas-comparables) (con $\|\cdot\|_\infty$ en el papel de la primera norma y $\|\cdot\|_1$ en el de la segunda) obligaría a la equivalencia.
 
 ∎
 
@@ -213,7 +213,7 @@ Cuando $T$ es continua, $y=\lim Tx_n=Tx$ y el gráfico es cerrado. Lo no trivial
 
 **Lema 6.10** (el producto). Si $X$ e $Y$ son de Banach, $X\times Y$ con $\|(x,y)\|=\|x\|+\|y\|$ es de Banach.
 
-**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach).** Es una norma (la suma de dos seminormas, que se anula solo en $(0,0)$). Si $((x_n,y_n))$ es de Cauchy, $\|x_n-x_m\|\le\|(x_n,y_n)-(x_m,y_m)\|$ y lo mismo en $y$, así que $(x_n)$ y $(y_n)$ son de Cauchy, y convergen a $x$ e $y$. Entonces $\|(x_n,y_n)-(x,y)\|=\|x_n-x\|+\|y_n-y\|\to0$. $\blacksquare$
+**Demostración · [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach).** Es una norma (la suma de dos seminormas, que se anula solo en $(0,0)$). Si $((x_n,y_n))$ es de Cauchy, $\|x_n-x_m\|\le\|(x_n,y_n)-(x_m,y_m)\|$ y lo mismo en $y$, así que $(x_n)$ y $(y_n)$ son de Cauchy, y convergen a $x$ e $y$. Entonces $\|(x_n,y_n)-(x,y)\|=\|x_n-x\|+\|y_n-y\|\to0$.
 
 ∎
 
@@ -227,7 +227,7 @@ Cuando $T$ es continua, $y=\lim Tx_n=Tx$ y el gráfico es cerrado. Lo no trivial
 
 **Teorema 6.11** (del gráfico cerrado). Sean $X$ e $Y$ espacios de Banach y $T:X\to Y$ lineal con gráfico cerrado. Entonces $T$ es acotado.
 
-**Demostración · [Teorema 6.11](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-grafico-cerrado).** Por el [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach), $X\times Y$ es de Banach, y $G(T)$, cerrado, también lo es. Considera $\pi_1:G(T)\to X$, $\pi_1(x,Tx)=x$. Es lineal, biyectiva (a cada $x$ le corresponde el único punto $(x,Tx)$) y acotada: $\|\pi_1(x,Tx)\|=\|x\|\le\|x\|+\|Tx\|$. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\pi_1^{-1}:x\mapsto(x,Tx)$ es acotada: hay $C$ con $\|x\|+\|Tx\|\le C\|x\|$. En particular $\|Tx\|\le C\|x\|$. $\blacksquare$
+**Demostración · [Teorema 6.11](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-grafico-cerrado).** Por el [Lema 6.10](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-producto-banach), $X\times Y$ es de Banach, y $G(T)$, cerrado, también lo es. Considera $\pi_1:G(T)\to X$, $\pi_1(x,Tx)=x$. Es lineal, biyectiva (a cada $x$ le corresponde el único punto $(x,Tx)$) y acotada: $\|\pi_1(x,Tx)\|=\|x\|\le\|x\|+\|Tx\|$. Por el [Teorema 6.5](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-inversa-acotada), $\pi_1^{-1}:x\mapsto(x,Tx)$ es acotada: hay $C$ con $\|x\|+\|Tx\|\le C\|x\|$. En particular $\|Tx\|\le C\|x\|$.
 
 ∎
 
@@ -241,7 +241,7 @@ Los tres teoremas, aplicación abierta, inversa acotada y gráfico cerrado, son 
 
 *Gráfico cerrado ⇒ inversa acotada.* Sea $T\in L(X,Y)$ biyectivo. Entonces $G(T^{-1})=\{(Tx,x)\}$ es el gráfico de $T$ con las coordenadas cambiadas: cerrado, porque $T$ es continua. El gráfico cerrado aplicado a $T^{-1}$ lo hace acotado.
 
-*Inversa acotada ⇒ aplicación abierta.* Sea $T\in L(X,Y)$ sobre y $N=\ker T$, cerrado. El cociente $X/N$ es de Banach ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)) y $\tilde T:X/N\to Y$, $\tilde T(x+N)=Tx$, es lineal, acotado y biyectivo. Por la inversa acotada, $\tilde T$ es un homeomorfismo y, en particular, abierto. La proyección canónica $\pi:X\to X/N$ es abierta: con la norma cociente, $\pi(B(x,r))=B(\pi(x),r)$, porque $\|\pi(y)-\pi(x)\|\le\|y-x\|$ y, si $\|\pi(z)-\pi(x)\|<r$, hay $n\in N$ con $\|(z-n)-x\|<r$, de modo que $\pi(z)=\pi(z-n)$ con $z-n\in B(x,r)$. Así $\pi$ lleva bolas en bolas y abiertos (uniones de bolas) en abiertos. Entonces $T=\tilde T\circ\pi$ es abierto. $\blacksquare$
+*Inversa acotada ⇒ aplicación abierta.* Sea $T\in L(X,Y)$ sobre y $N=\ker T$, cerrado. El cociente $X/N$ es de Banach ([cap. 1](https://aaramirez.github.io/mate-analisis-funcional/01-espacios-normados-y-de-banach.html)) y $\tilde T:X/N\to Y$, $\tilde T(x+N)=Tx$, es lineal, acotado y biyectivo. Por la inversa acotada, $\tilde T$ es un homeomorfismo y, en particular, abierto. La proyección canónica $\pi:X\to X/N$ es abierta: con la norma cociente, $\pi(B(x,r))=B(\pi(x),r)$, porque $\|\pi(y)-\pi(x)\|\le\|y-x\|$ y, si $\|\pi(z)-\pi(x)\|<r$, hay $n\in N$ con $\|(z-n)-x\|<r$, de modo que $\pi(z)=\pi(z-n)$ con $z-n\in B(x,r)$. Así $\pi$ lleva bolas en bolas y abiertos (uniones de bolas) en abiertos. Entonces $T=\tilde T\circ\pi$ es abierto.
 
 ∎
 
@@ -251,7 +251,7 @@ En la práctica, el criterio se usa así: para demostrar que $T$ es acotada bast
 
 **Proposición 6.14** (la derivada es cerrada y no acotada). Sea $D:C^1[0,\pi]\to C[0,\pi]$, $Df=f'$, con $C^1[0,\pi]$ visto como subespacio de $(C[0,\pi],\|\cdot\|_\infty)$. Entonces $D$ tiene gráfico cerrado y no es acotado.
 
-**Demostración · [Proposición 6.14](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-D-cerrado).** Sean $f_n\in C^1[0,\pi]$ con $f_n\to f$ y $f_n'\to g$, ambas uniformes. Por el teorema fundamental del cálculo, $f_n(x)=f_n(0)+\int_0^xf_n'(t)\,dt$. Al pasar al límite (la convergencia uniforme permite pasar el límite dentro de la integral), $f(x)=f(0)+\int_0^xg(t)\,dt$. Como $g$ es continua (límite uniforme de continuas, [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html)), $f$ es de clase $C^1$ con $f'=g$. Así el gráfico es cerrado. Pero $D$ no es acotado: $\|\operatorname{sen}(nx)\|_\infty=1$ y $\|D\operatorname{sen}(nx)\|_\infty=n$. $\blacksquare$
+**Demostración · [Proposición 6.14](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-D-cerrado).** Sean $f_n\in C^1[0,\pi]$ con $f_n\to f$ y $f_n'\to g$, ambas uniformes. Por el teorema fundamental del cálculo, $f_n(x)=f_n(0)+\int_0^xf_n'(t)\,dt$. Al pasar al límite (la convergencia uniforme permite pasar el límite dentro de la integral), $f(x)=f(0)+\int_0^xg(t)\,dt$. Como $g$ es continua (límite uniforme de continuas, [cap. 3](https://aaramirez.github.io/mate-analisis-funcional/03-espacios-de-funciones-continuas.html)), $f$ es de clase $C^1$ con $f'=g$. Así el gráfico es cerrado. Pero $D$ no es acotado: $\|\operatorname{sen}(nx)\|_\infty=1$ y $\|D\operatorname{sen}(nx)\|_\infty=n$.
 
 ∎
 
@@ -279,7 +279,7 @@ Un **proyector** (*projection*) es un operador $P\in L(X)$ con $P^2=P$. Dos sube
 
 **Demostración · [Teorema 6.15](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-proyector).** Se aplica el gráfico cerrado a $P:X\to X$, que es lineal. Sea $x_n\to x$ con $Px_n\to y$. Como $Px_n\in M$ y $M$ es cerrado, $y\in M$. Como $x_n-Px_n\in N$ y $x_n-Px_n\to x-y$, y $N$ es cerrado, $x-y\in N$. Entonces $x=y+(x-y)$ con $y\in M$ y $x-y\in N$; por la unicidad de la descomposición, $Px=y$. El gráfico es cerrado y $P$ es acotado.
 
-Recíprocamente, $\ker P$ es cerrado por la continuidad de $P$, e $\operatorname{im}P=\ker(I-P)$ (si $x=Py$, entonces $Px=P^2y=x$; y si $Px=x$, $x\in\operatorname{im}P$), que también es cerrado. Y $x=Px+(x-Px)$ da $X=\operatorname{im}P\oplus\ker P$, con $\operatorname{im}P\cap\ker P=\{0\}$ ya que $Px=x$ y $Px=0$ dan $x=0$. $\blacksquare$
+Recíprocamente, $\ker P$ es cerrado por la continuidad de $P$, e $\operatorname{im}P=\ker(I-P)$ (si $x=Py$, entonces $Px=P^2y=x$; y si $Px=x$, $x\in\operatorname{im}P$), que también es cerrado. Y $x=Px+(x-Px)$ da $X=\operatorname{im}P\oplus\ker P$, con $\operatorname{im}P\cap\ker P=\{0\}$ ya que $Px=x$ y $Px=0$ dan $x=0$.
 
 ∎
 
@@ -289,7 +289,7 @@ La demostración es $m=Px$ y $n=x-Px=(I-P)x$. El número $\|P\|$ es la constante
 
 **Proposición 6.17** (la norma de un proyector de R²). Sean $M$ y $N$ dos rectas de $\mathbb R^2$ por el origen que forman un ángulo $\theta\in(0,\pi)$. Entonces el proyector $P$ sobre $M$ a lo largo de $N$ cumple $\|P\|_2=1/\operatorname{sen}\theta$.
 
-**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-norma-proyector).** Gira el plano para que $M$ sea el eje horizontal: $u=(1,0)$ y $N$ está generada por $v=(\cos\theta,\operatorname{sen}\theta)$. Si $x=(x_1,x_2)=au+bv$, entonces $x_2=b\operatorname{sen}\theta$ y $x_1=a+b\cos\theta$, así que $a=x_1-x_2\cot\theta$. Entonces $Px=au=(x_1-x_2\cot\theta,\,0)$: la matriz de $P$ tiene una sola fila no nula, $(1,-\cot\theta)$. La norma espectral de una matriz con una sola fila no nula es la norma euclídea de esa fila: $\|P\|_2=\sqrt{1+\cot^2\theta}=1/\operatorname{sen}\theta$. $\blacksquare$
+**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-analisis-funcional/06-aplicacion-abierta-y-grafico-cerrado.html#af06-norma-proyector).** Gira el plano para que $M$ sea el eje horizontal: $u=(1,0)$ y $N$ está generada por $v=(\cos\theta,\operatorname{sen}\theta)$. Si $x=(x_1,x_2)=au+bv$, entonces $x_2=b\operatorname{sen}\theta$ y $x_1=a+b\cos\theta$, así que $a=x_1-x_2\cot\theta$. Entonces $Px=au=(x_1-x_2\cot\theta,\,0)$: la matriz de $P$ tiene una sola fila no nula, $(1,-\cot\theta)$. La norma espectral de una matriz con una sola fila no nula es la norma euclídea de esa fila: $\|P\|_2=\sqrt{1+\cot^2\theta}=1/\operatorname{sen}\theta$.
 
 ∎
 

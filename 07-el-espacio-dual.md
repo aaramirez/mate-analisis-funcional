@@ -37,7 +37,7 @@ Como $\mathbb K$ es completo, el [cap. 2](https://aaramirez.github.io/mate-anali
 
 **Proposición 7.2** (una funcional es continua si y solo si su núcleo es cerrado). Sea $f:X\to\mathbb K$ lineal y no nula. Entonces $f$ es continua si y solo si $\ker f$ es cerrado.
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-nucleo-cerrado).** (⇒) $\ker f=f^{-1}(\{0\})$ es la preimagen de un cerrado por una continua. (⇐) Sea $x_0$ con $f(x_0)=1$ (existe, escalando). Como $x_0\notin\ker f$, que es cerrado, hay $r>0$ con $B(x_0,r)\cap\ker f=\varnothing$. Afirmo que $|f(u)|<1$ si $\|u\|<r$. Si no, hay $u$ con $\|u\|<r$ y $|f(u)|\ge1$; el vector $v=x_0-u/f(u)$ cumple $f(v)=1-1=0$, o sea $v\in\ker f$, y $\|x_0-v\|=\|u\|/|f(u)|<r$: contradice $B(x_0,r)\cap\ker f=\varnothing$. Luego $|f(u)|<1$ en la bola de radio $r$ y, por homogeneidad, $|f(x)|\le\|x\|/r$ para todo $x$: $f$ es acotada. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-nucleo-cerrado).** (⇒) $\ker f=f^{-1}(\{0\})$ es la preimagen de un cerrado por una continua. (⇐) Sea $x_0$ con $f(x_0)=1$ (existe, escalando). Como $x_0\notin\ker f$, que es cerrado, hay $r>0$ con $B(x_0,r)\cap\ker f=\varnothing$. Afirmo que $|f(u)|<1$ si $\|u\|<r$. Si no, hay $u$ con $\|u\|<r$ y $|f(u)|\ge1$; el vector $v=x_0-u/f(u)$ cumple $f(v)=1-1=0$, o sea $v\in\ker f$, y $\|x_0-v\|=\|u\|/|f(u)|<r$: contradice $B(x_0,r)\cap\ker f=\varnothing$. Luego $|f(u)|<1$ en la bola de radio $r$ y, por homogeneidad, $|f(x)|\le\|x\|/r$ para todo $x$: $f$ es acotada.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 
 Dividiendo (si la suma no es cero), $\big(\sum_{n\le N}|y_n|^q\big)^{1/q}\le\|f\|$ para todo $N$, y al hacer $N\to\infty$, $\|y\|_q\le\|f\|$.
 
-Ahora $f$ y $f_y$ coinciden en cada $e_n$ y por linealidad en $c_{00}$, las sucesiones finitas. Ese subespacio es denso en $\ell^p$ cuando $p<\infty$: $\|x-(x_1,\dots,x_N,0,\dots)\|_p^p=\sum_{n>N}|x_n|^p\to0$. Dos funciones continuas que coinciden en un denso son iguales: $f=f_y$. La unicidad de $y$ viene de $y_n=f(e_n)$. $\blacksquare$
+Ahora $f$ y $f_y$ coinciden en cada $e_n$ y por linealidad en $c_{00}$, las sucesiones finitas. Ese subespacio es denso en $\ell^p$ cuando $p<\infty$: $\|x-(x_1,\dots,x_N,0,\dots)\|_p^p=\sum_{n>N}|x_n|^p\to0$. Dos funciones continuas que coinciden en un denso son iguales: $f=f_y$. La unicidad de $y$ viene de $y_n=f(e_n)$.
 
 ∎
 
@@ -190,7 +190,7 @@ El paso de densidad del teorema anterior pide $p<\infty$ y falla para $\ell^\inf
 
 *Igualdad.* Sea $x^N=(\operatorname{sgn}y_1,\dots,\operatorname{sgn}y_N,0,0,\dots)$, que está en $c_0$ con $\|x^N\|_\infty\le1$. Entonces $f_y(x^N)=\sum_{n\le N}|y_n|$, que tiende a $\|y\|_1$ cuando $N\to\infty$: $\|f_y\|\ge\|y\|_1$.
 
-*Sobre.* Sea $f\in c_0^*$ y $y_n=f(e_n)$. Con los mismos $x^N$, $\sum_{n\le N}|y_n|=f(x^N)\le\|f\|$ para todo $N$, así que $y\in\ell^1$ con $\|y\|_1\le\|f\|$. Las funcionales $f$ y $f_y$ coinciden en $c_{00}$, que es denso en $c_0$: la cola $\sup_{n>N}|x_n|$ de una sucesión que va a $0$ tiende a $0$. Por continuidad, $f=f_y$. $\blacksquare$
+*Sobre.* Sea $f\in c_0^*$ y $y_n=f(e_n)$. Con los mismos $x^N$, $\sum_{n\le N}|y_n|=f(x^N)\le\|f\|$ para todo $N$, así que $y\in\ell^1$ con $\|y\|_1\le\|f\|$. Las funcionales $f$ y $f_y$ coinciden en $c_{00}$, que es denso en $c_0$: la cola $\sup_{n>N}|x_n|$ de una sucesión que va a $0$ tiende a $0$. Por continuidad, $f=f_y$.
 
 ∎
 
@@ -224,7 +224,7 @@ $$
 f(x)=Lf(\mathbb 1)+\sum_nf(e_n)(x_n-L)=L\Big(f(\mathbb 1)-\sum_nf(e_n)\Big)+\sum_nf(e_n)x_n=g_y(x).\tag{7.5}
 $$
 
-Así $f=g_y$, y $\|f\|=\|g_y\|=\|y\|_1$ por la igualdad ya probada. $\blacksquare$
+Así $f=g_y$, y $\|f\|=\|g_y\|=\|y\|_1$ por la igualdad ya probada.
 
 ∎
 
@@ -254,7 +254,7 @@ $$
 
 y como $\int_{E_n}|g|^q<\infty$, $\big(\int_{E_n}|g|^q\big)^{1/q}\le\|f\|$. Por convergencia monótona, $\|g\|_q\le\|f\|$.
 
-*Paso 4: cierre.* Las acotadas son densas en $L^p$ si $p<\infty$, y $f$ y $f_g$ son continuas ($|f_g(h)|\le\|g\|_q\|h\|_p$ por Hölder) y coinciden en ellas: $f=f_g$. Y $\|g\|_q\le\|f\|=\|f_g\|\le\|g\|_q$ da la igualdad de normas. Como $f_g$ es lineal e isométrica en $g$, $g$ es única. $\blacksquare$
+*Paso 4: cierre.* Las acotadas son densas en $L^p$ si $p<\infty$, y $f$ y $f_g$ son continuas ($|f_g(h)|\le\|g\|_q\|h\|_p$ por Hölder) y coinciden en ellas: $f=f_g$. Y $\|g\|_q\le\|f\|=\|f_g\|\le\|g\|_q$ da la igualdad de normas. Como $f_g$ es lineal e isométrica en $g$, $g$ es única.
 
 ∎
 
@@ -273,7 +273,7 @@ La sección 2 dejó fuera $p=\infty$, y con razón: $c_{00}$ no es denso en $\el
 
 *Una funcional que no es de ese tipo.* En el subespacio $c\subset\ell^\infty$ de las convergentes, el límite $\lim:c\to\mathbb K$ es lineal con $|\lim x|\le\|x\|_\infty$ y $\lim\mathbb 1=1$, de modo que tiene norma $1$. Por Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html), versión para normados) se extiende a una $f\in(\ell^\infty)^*$ con $\|f\|=1$. Entonces $f(e_n)=\lim e_n=0$ para todo $n$ y $f(\mathbb 1)=1$.
 
-*No es sobre.* Si $f=f_y$ con $y\in\ell^1$, entonces $y_n=f_y(e_n)=f(e_n)=0$ para todo $n$, o sea $y=0$ y $f=0$, en contradicción con $f(\mathbb 1)=1$. $\blacksquare$
+*No es sobre.* Si $f=f_y$ con $y\in\ell^1$, entonces $y_n=f_y(e_n)=f(e_n)=0$ para todo $n$, o sea $y=0$ y $f=0$, en contradicción con $f(\mathbb 1)=1$.
 
 ∎
 
@@ -285,13 +285,13 @@ Lo anterior dice que $y\mapsto f_y$ no es sobre. Falta decir que **ningún** iso
 
 **Lema 7.12** (dual separable implica espacio separable). Si $X^*$ es separable, $X$ es separable.
 
-**Demostración · [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep).** Sea $\{f_n\}$ denso en la esfera unitaria de $X^*$. Por la definición de norma, hay $x_n\in X$ con $\|x_n\|=1$ y $|f_n(x_n)|>\tfrac12$. Sea $M$ la clausura del subespacio generado por los $x_n$. Si $M\ne X$, hay $f\in X^*$ con $\|f\|=1$ y $f|_M=0$: se toma $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$, se define $f(m+tx_0)=td$ en $M\oplus\mathbb Kx_0$, que cumple $|f|\le\|\cdot\|$ porque $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d$, se extiende por Hahn-Banach y se normaliza. Elige $n$ con $\|f-f_n\|<\tfrac14$. Como $f(x_n)=0$, $|f_n(x_n)|=|(f_n-f)(x_n)|<\tfrac14$, que contradice $|f_n(x_n)|>\tfrac12$. Así $M=X$, y las combinaciones lineales de los $x_n$ con coeficientes racionales (numerables) son densas. $\blacksquare$
+**Demostración · [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep).** Sea $\{f_n\}$ denso en la esfera unitaria de $X^*$. Por la definición de norma, hay $x_n\in X$ con $\|x_n\|=1$ y $|f_n(x_n)|>\tfrac12$. Sea $M$ la clausura del subespacio generado por los $x_n$. Si $M\ne X$, hay $f\in X^*$ con $\|f\|=1$ y $f|_M=0$: se toma $x_0\notin M$ y $d=\operatorname{dist}(x_0,M)>0$, se define $f(m+tx_0)=td$ en $M\oplus\mathbb Kx_0$, que cumple $|f|\le\|\cdot\|$ porque $\|m+tx_0\|=|t|\,\|x_0+m/t\|\ge|t|d$, se extiende por Hahn-Banach y se normaliza. Elige $n$ con $\|f-f_n\|<\tfrac14$. Como $f(x_n)=0$, $|f_n(x_n)|=|(f_n-f)(x_n)|<\tfrac14$, que contradice $|f_n(x_n)|>\tfrac12$. Así $M=X$, y las combinaciones lineales de los $x_n$ con coeficientes racionales (numerables) son densas.
 
 ∎
 
 **Corolario 7.13** (ℓ¹ no es el dual de ℓ∞, ni siquiera salvo isomorfismo). $\ell^\infty$ no es separable, así que $(\ell^\infty)^*$ no es separable y no es isomorfo a $\ell^1$, que sí lo es.
 
-**Demostración · [Corolario 7.13](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-linf-no-l1).** Para $A\subseteq\mathbb N$, $\mathbb 1_A\in\ell^\infty$, y $\|\mathbb 1_A-\mathbb 1_B\|_\infty=1$ si $A\ne B$. Las bolas $B(\mathbb 1_A,\tfrac12)$ son disjuntas y hay tantas como subconjuntos de $\mathbb N$, una cantidad no numerable; un conjunto denso tiene un punto en cada una. Luego $\ell^\infty$ no es separable. Si $(\ell^\infty)^*$ fuera separable, el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) daría $\ell^\infty$ separable; no lo es. $\ell^1$ es separable (las sucesiones finitas con coeficientes racionales son densas), y un isomorfismo lineal continuo conserva la separabilidad. $\blacksquare$
+**Demostración · [Corolario 7.13](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-linf-no-l1).** Para $A\subseteq\mathbb N$, $\mathbb 1_A\in\ell^\infty$, y $\|\mathbb 1_A-\mathbb 1_B\|_\infty=1$ si $A\ne B$. Las bolas $B(\mathbb 1_A,\tfrac12)$ son disjuntas y hay tantas como subconjuntos de $\mathbb N$, una cantidad no numerable; un conjunto denso tiene un punto en cada una. Luego $\ell^\infty$ no es separable. Si $(\ell^\infty)^*$ fuera separable, el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) daría $\ell^\infty$ separable; no lo es. $\ell^1$ es separable (las sucesiones finitas con coeficientes racionales son densas), y un isomorfismo lineal continuo conserva la separabilidad.
 
 ∎
 
@@ -313,7 +313,7 @@ El espacio $X$ es **reflexivo** (*reflexive*) si $J$ es sobreyectiva, es decir, 
 
 **Proposición 7.15** (J es una isometría). $J$ es lineal y $\|Jx\|=\|x\|$ para todo $x$. En particular es inyectiva, y $J(X)$ es una copia de $X$ dentro de $X^{**}$.
 
-**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-J-isometria).** Linealidad: $(J(x+\lambda z))(f)=f(x)+\lambda f(z)$. Cota: $|(Jx)(f)|=|f(x)|\le\|f\|\|x\|$, luego $\|Jx\|\le\|x\|$. Igualdad: para $x\ne0$, Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)) da $f\in X^*$ con $\|f\|=1$ y $f(x)=\|x\|$; entonces $\|Jx\|\ge|(Jx)(f)|=\|x\|$. $\blacksquare$
+**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-J-isometria).** Linealidad: $(J(x+\lambda z))(f)=f(x)+\lambda f(z)$. Cota: $|(Jx)(f)|=|f(x)|\le\|f\|\|x\|$, luego $\|Jx\|\le\|x\|$. Igualdad: para $x\ne0$, Hahn-Banach ([cap. 4](https://aaramirez.github.io/mate-analisis-funcional/04-hahn-banach.html)) da $f\in X^*$ con $\|f\|=1$ y $f(x)=\|x\|$; entonces $\|Jx\|\ge|(Jx)(f)|=\|x\|$.
 
 ∎
 
@@ -331,7 +331,7 @@ $$
 \xi(f_y)=\sum x_ny_n=f_y(x)=(Jx)(f_y).\tag{7.8}
 $$
 
-Como todas las funcionales de $\ell^p$ son de la forma $f_y$, $\xi=Jx$. $\blacksquare$
+Como todas las funcionales de $\ell^p$ son de la forma $f_y$, $\xi=Jx$.
 
 ∎
 
@@ -341,7 +341,7 @@ Del otro lado quedan los que no son reflexivos, donde el bidual es estrictamente
 
 **Demostración · [Proposición 7.17](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-no-reflexivos).** *$c_0$.* Por el [Teorema 7.7](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-c0), $c_0^*=\ell^1$, y por la sección 2, $(\ell^1)^*=\ell^\infty$ con $z\in\ell^\infty$ actuando por $y\mapsto\sum z_ny_n$. Para $x\in c_0$, $(Jx)(f_y)=f_y(x)=\sum x_ny_n$: bajo estas identificaciones $Jx$ es la propia sucesión $x\in\ell^\infty$. Así $J(c_0)=c_0\subsetneq\ell^\infty=c_0^{**}$: la constante $\mathbb 1$ no es de la forma $Jx$.
 
-*$\ell^1$.* Es separable, y su dual $(\ell^1)^*=\ell^\infty$ no lo es (corolario de la sección 5). Si $\ell^1$ fuera reflexivo, $(\ell^1)^{**}\cong\ell^1$ sería separable, y el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) aplicado a $X=(\ell^1)^*$ daría $(\ell^1)^*$ separable: contradicción. $\blacksquare$
+*$\ell^1$.* Es separable, y su dual $(\ell^1)^*=\ell^\infty$ no lo es (corolario de la sección 5). Si $\ell^1$ fuera reflexivo, $(\ell^1)^{**}\cong\ell^1$ sería separable, y el [Lema 7.12](https://aaramirez.github.io/mate-analisis-funcional/07-el-espacio-dual.html#af07-dual-sep) aplicado a $X=(\ell^1)^*$ daría $(\ell^1)^*$ separable: contradicción.
 
 ∎
 
